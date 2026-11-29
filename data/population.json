@@ -1,7 +1,7 @@
 {
  "source": "World Bank Open Data (World Development Indicators, based on UN World Population Prospects)",
  "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
- "fetched": "2026-11-28T18:32:19.424142+00:00",
+ "fetched": "2026-11-29T07:19:08.855832+00:00",
  "world": {
   "pop": {
    "value": 8215424893,
