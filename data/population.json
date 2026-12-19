@@ -1,30 +1,30 @@
 {
  "source": "World Bank Open Data (World Development Indicators, based on UN World Population Prospects)",
  "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
- "fetched": "2026-12-17T20:50:16.396909+00:00",
+ "fetched": "2026-12-19T13:13:35.005079+00:00",
  "world": {
   "pop": {
-   "value": 8215424893,
+   "value": 8216360214,
    "year": 2025
   },
   "growth": {
-   "value": 0.911303701154864,
+   "value": 0.908146572905147,
    "year": 2025
   },
   "birth_rate": {
-   "value": 16.2730070969907,
+   "value": 16.271879653994,
    "year": 2024
   },
   "death_rate": {
-   "value": 7.55065418868631,
+   "value": 7.55079269158808,
    "year": 2024
   },
   "life_exp": {
-   "value": 73.4818184164654,
+   "value": 73.4830732048507,
    "year": 2024
   },
   "urban_pct": {
-   "value": 57.8251158115221,
+   "value": 57.8257423217951,
    "year": 2025
   }
  },
