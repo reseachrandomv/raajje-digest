@@ -1,45 +1,965 @@
 {
- "updated": "2026-12-20T23:28:00.899187+00:00",
+ "updated": "2026-12-21T02:38:23.506987+00:00",
  "items": [
   {
-   "title": "\"ކާނި ތޫފާނަށް ފަހު ކަނޑުތަކުގެ ކިލަނބުކަން ބޮޑު\"",
-   "link": "https://sun.mv/232268",
-   "source": "Sun.mv",
+   "title": "Middle East War: Houthis attack Saudi port as two ships hit in Strait of Hormuz",
+   "link": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905",
+   "source": "Gulf News",
+   "country": "UAE",
+   "category": "Top stories",
+   "summary": "",
+   "image": "https://media.assettype.com/gulfnews/2026-12-21/4bj6rbxq/StraitofHormuz5197-8f608-Read-Only.jpg?w=280",
+   "published": "2026-12-21T02:29:55+00:00",
+   "title_dv": "މެދުއިރުމަތީ ހަނގުރާމަ: ހޫތީން ސައުދީ ބަނދަރަށް ހަމަލާދީ ދެ ބޯޓެއް ސްޓްރޭޓް އޮފް ހޮރްމުޒް އަށް އަރައިފި އެވެ"
+  },
+  {
+   "title": "UAE weather: Light rain, temperatures as low as 5°C and winds of up to 45km/h expected",
+   "link": "https://gulfnews.com/uae/weather/uae-weather-light-rain-temperatures-as-low-as-5c-and-winds-of-up-to-45kmh-expected-1.500790888",
+   "source": "Gulf News",
+   "country": "UAE",
+   "category": "Top stories",
+   "summary": "",
+   "image": "https://media.assettype.com/gulfnews/2026-12-21/m491l8g8/Rainy-weather.avif?w=280",
+   "published": "2026-12-21T02:25:34+00:00",
+   "title_dv": "ޔޫއޭއީގެ މޫސުން: ބޯކޮށް ވާރޭވެހި، 5 ޑިގްރީ ސެލްސިއަސް އާއި ހަމައަށް ފިނިހޫނުމިން ދަށްވެ، ގަޑިއަކު 45 ކިލޯމީޓަރުގެ ބާރުމިނުގައި ވައިޖެހޭނެ ކަމަށް ލަފާކުރެވެ އެވެ"
+  },
+  {
+   "title": "Families of Nottingham rampage victims 'will spend Christmas fighting killer's release'",
+   "link": "https://www.dailymail.com/news/article-16383993/Families-Nottingham-rampage-victims-spend-Christmas-fighting-killers-release.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "Relatives of Grace O'Malley-Kumar, 19, Barnaby Webber, 19, and Ian Coates, 65, have been asked to submit victim impact statements ahead of a mental health tribunal.",
+   "image": "https://i.dailymail.com/1s/2026/12/20/20/113198625-0-image-m-29_1797798927809.jpg",
+   "published": "2026-12-21T02:25:23+00:00",
+   "title_dv": "ނޮޓިންހަމް ރޭމްޕޭޖްގެ ޝިކާރައަކަށް ވެފައިވާ އާއިލާތަކުން 'ކްރިސްމަސް ހޭދަކުރާނީ ގާތިލަކު ދޫކޮށްލުމާ ދެކޮޅަށް ހަނގުރާމަ ކުރަމުން'",
+   "summary_dv": "ގްރޭސް އޯމަލީ-ކުމާރ، 19، ބާނާބީ ވެބަރ، 19، އަދި އިއަން ކޯޓްސް، 65، ގެ ގާތްތިމާގެ މީހުންނަށް ނަފްސާނީ ސިއްހަތުގެ ޓްރައިބިއުނަލެއްގެ ކުރިން ވިކްޓިމް އިމްޕެކްޓް ސްޓޭޓްމަންޓް ހުށަހެޅުމަށް އެދިއްޖެ އެވެ."
+  },
+  {
+   "title": "India coal mine disaster puts spotlight on worker safety",
+   "link": "https://gulfnews.com/world/asia/india/india-coal-mine-disaster-puts-spotlight-on-worker-safety-1.500790904",
+   "source": "Gulf News",
+   "country": "UAE",
+   "category": "Top stories",
+   "summary": "India coal mine disaster puts spotlight on worker safety",
+   "image": "https://media.assettype.com/gulfnews/2026-12-15/2utj80l9/newsml_afp_com_20261215T091844Z_doc_e2jk2ul.jpeg?w=280",
+   "published": "2026-12-21T02:24:37+00:00",
+   "title_dv": "އިންޑިއާގެ ކޯލް މައިން ކާރިސާގެ ސަބަބުން މަސައްކަތްތެރިންގެ ސަލާމަތަށް ސަމާލުކަން ދެ އެވެ",
+   "summary_dv": "އިންޑިއާގެ ކޯލް މައިން ކާރިސާގެ ސަބަބުން މަސައްކަތްތެރިންގެ ސަލާމަތަށް ސަމާލުކަން ދެ އެވެ"
+  },
+  {
+   "title": "Cambridge dons turn on vice-chancellor after she was accused of trying to oust her superior to distract from Jason Arday crisis",
+   "link": "https://www.dailymail.com/news/article-16383395/Cambridge-dons-turn-vice-chancellor-accused-trying-oust-superior-distract-Jason-Arday-crisis.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "Professor Deborah Prentice was accused of presiding over a dysfunctional leadership team and was told by academics she should consider her position.",
+   "image": "https://i.dailymail.com/1s/2026/12/20/12/113194137-0-image-m-23_1797770784331.jpg",
+   "published": "2026-12-21T02:24:22+00:00",
+   "title_dv": "ޖޭސަން އާޑޭގެ ކްރައިސިސް އިން ސަމާލުކަން ނަގާލުމަށް އޭނާގެ އިސްވެރިޔާ މަގާމުން ދުރުކުރަން މަސައްކަތް ކުރި ކަމަށް ތުހުމަތު ކުރެވުމުން ކެމްބްރިޖް ޑޮންސް ވައިސް ޗާންސެލާ އަށް އަމާޒުވެ އެވެ",
+   "summary_dv": "ޕްރޮފެސަރު ޑެބޮރާ ޕްރެންޓިސް އަކީ ޑިސްފެންޝަނަލް ލީޑަޝިޕް ޓީމެއްގެ ރިޔާސަތު ބަލަހައްޓަވާ ކަމަށް ތުހުމަތު ކުރެވި، އޭނާގެ މަގާމަށް ވިސްނަން ޖެހޭ ކަމަށް އެކަޑަމިކްސް އިން ބުނެ އެވެ."
+  },
+  {
+   "title": "DAILY MAIL COMMENT: The grandiose plans of an arrogant PM - after announcing his intention to abolish the House of Lords, now Burnham wants to get rid of our voting system...",
+   "link": "https://www.dailymail.com/news/article-16383939/DAILY-MAIL-COMMENT-grandiose-plans-arrogant-PM-announcing-intention-abolish-House-Lords-Burnham-wants-rid-voting-system.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "For a man who should still be pinching himself in disbelief at his elevated position, Andy Burnham's arrogance is growing by the day.",
+   "image": "https://i.dailymail.com/1s/2026/12/20/18/113188527-0-image-m-14_1797791900039.jpg",
+   "published": "2026-12-21T02:22:14+00:00",
+   "title_dv": "ޑެއިލީ މެއިލް ކޮމެންޓް: ކިބުރުވެރި ޕީއެމްއެއްގެ ބޮޑު ރޭވުންތައް - ހައުސް އޮފް ލޯޑްސް އުވާލަން ނިންމާފައިވާކަން އިއުލާން ކުރެއްވުމަށްފަހު، މިހާރު ބާންހަމް ބޭނުންވަނީ އަޅުގަނޑުމެންގެ ވޯޓުލުމުގެ ނިޒާމުން ސަލާމަތްވާން...",
+   "summary_dv": "އަދިވެސް އޭނާގެ މަތިވެރި މަގާމުގައި ކުފުރުގެ ތެރޭގައި ފިއްތާލަން ޖެހޭ މީހަކަށް އެންޑީ ބާންހަމްގެ ކިބުރުވެރިކަން ދުވަހެއް ދުވަހަކަށް ދަނީ ބޮޑުވަމުންނެވެ."
+  },
+  {
+   "title": "Shehbaz takes 170 firms to Oman for business forum",
+   "link": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum",
+   "source": "Dawn",
+   "country": "Pakistan",
+   "category": "Top stories",
+   "summary": "• PM to hold talks with Sultan Haitham bin Tariq • MoUs expected in agriculture, textiles, IT and other sectors • Representatives of 170 companies to explore export opportunities ISLAMABAD: Prime Minister Shehbaz Sharif…",
+   "image": "https://i.dawn.com/thumbnail/2025/09/26190103c858b22.webp",
+   "published": "2026-12-21T02:21:02+00:00",
+   "title_dv": "ޝެހްބާޒް ވިޔަފާރި ފޯރަމަށް 170 ފަރުމާއެއް އޮމާނަށް ގެންދެ އެވެ",
+   "summary_dv": "• ސުލްޠާން ހައިތަމް ބިން ޠާރިޤާ އެކު ޕީއެމް މަޝްވަރާ ކުރައްވާނެ • ދަނޑުވެރިކަމާއި ޓެކްސްޓައިލްސް، އައިޓީ އަދި އެހެނިހެން ދާއިރާތަކުން އެމްއޯޔޫތަކެއް ހެދުމަށް ލަފާކުރެވޭ • އެކްސްޕޯޓްގެ ފުރުސަތުތައް ހޯދުމަށް 170 ކުންފުންޏެއްގެ މަންދޫބުން އިސްލާމްއާބާދު: ބޮޑުވަޒީރު ޝެހްބާޒް ޝަރީފް..."
+  },
+  {
+   "title": "Man admits to killing woman who disappeared 24 years ago",
+   "link": "https://www.abc.net.au/news/2026-12-21/john-mislov-pleads-guilty-to-manslaughter-of-susan-goodwin/107523836",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "John Mislov has pleaded guilty to the manslaughter of Susan Goodwin, whose remains were found in a Port Lincoln backyard more than two decades after she went missing.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/71f5264a8066dc08aa179b085aba1901?impolicy=wcms_crop_resize&cropH=579&cropW=434&xPos=0&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T02:17:45+00:00",
+   "title_dv": "މީގެ 24 އަހަރު ކުރިން ގެއްލުނު އަންހެނަކު މަރާލި ކަމަށް މީހަކު އެއްބަސްވެއްޖެ އެވެ",
+   "summary_dv": "ޖޯން މިސްލޯވް ވަނީ ސޫޒަން ގުޑްވިން ގެއްލުނުތާ ދެ ދިހަ އަހަރަށް ވުރެ ގިނަ ދުވަސް ފަހުން ޕޯޓް ލިންކަންގެ ފަހަތު ގޯތިތެރެއިން ފެނުނު ގަސްތުގައި މަރާލި މައްސަލައަށް އިއުތިރާފުވެފަ އެވެ."
+  },
+  {
+   "title": "Royal Variety Performance is lauded as a 'welcome break from soaps and quizzes' by viewers as host Jason Manford pokes fun at Number 10 North and quips 'Buckingham Palace will be next'",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16384051/Royal-Variety-Performance-lauded-viewers-Jason-Manford.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "King Charles and Queen Camilla were among the big names in attendance for the annual event at London's Royal Albert Hall, which featured stars including James Blunt, Steps and Andrea Bocelli.",
+   "image": "https://i.dailymail.com/1s/2026/12/20/21/113199757-0-image-a-4_1797803703726.jpg",
+   "published": "2026-12-21T02:16:00+00:00",
+   "title_dv": "ރޯޔަލް ވެރައިޓީ ޕާފޯމަންސް އަށް 'ވެލްކަމް ބްރޭކް ފްރޮމް ސޮޕްސް އެންޑް ކުއިޒްސް' ގެ ގޮތުގައި ބެލުންތެރިން ތައުރީފު ކުރަނީ ހޯސްޓް ޖޭސަން މެންފޯޑް ނަމްބަރު 10 ނޯތު އަށް މަލާމާތްކޮށް 'ބަކިންހަމް ޕެލަސް ދެން އޮންނާނީ' ކަމަށް ކުއިޕް ކޮށްލަމުންނެވެ.",
+   "summary_dv": "ލަންޑަންގެ ރޯޔަލް އަލްބަޓް ހޯލުގައި ބާއްވާ އަހަރީ އިވެންޓުގައި ޖޭމްސް ބްލަންޓް، ސްޓެޕްސް އަދި އެންޑްރިއާ ބޮސެލީ ފަދަ ތަރިން ބައިވެރިވި ބޮޑެތި ނަންތަކުގެ ތެރޭގައި ކިންގް ޗާލްސް އާއި ކުއީން ކެމިލާ ހިމެނެ އެވެ."
+  },
+  {
+   "title": "IMF pushes govt for sweeping tax reforms",
+   "link": "https://www.dawn.com/news/2052711/imf-pushes-govt-for-sweeping-tax-reforms",
+   "source": "Dawn",
+   "country": "Pakistan",
+   "category": "Top stories",
+   "summary": "• Fund calls for end to tax exemptions on solar panels, fertiliser • Seeks uniform GST regime across Centre and provinces • Urges equal income tax rates for salaried, non-salaried individuals • Tajir Dost scheme falls…",
+   "image": "https://i.dawn.com/thumbnail/2024/05/140947274e4036e.jpg",
+   "published": "2026-12-21T02:15:05+00:00",
+   "title_dv": "އައިއެމްއެފް އިން ޓެކްސް ބޮޑު އިސްލާހުތަކެއް ގެނައުމަށް ސަރުކާރަށް ބާރުއަޅަނީ",
+   "summary_dv": "• ސޯލާ ޕެނަލް، ފަރުދާގެ ޓެކްސް އިސްތިސްނާކުރުން ނިމުމަކަށް ގެނައުމަށް ފަންޑުން ގޮވާލައިފި • މަރުކަޒާއި އަތޮޅުތެރޭގައި އެއްގޮތަކަށް ޖީއެސްޓީ ނިޒާމެއް ގާއިމް ކުރުމަށް އެދިއްޖެ • މުސާރަ ލިބޭ، މުސާރަ ނުލިބޭ ފަރާތްތަކަށް އިންކަމް ޓެކްސް ރޭޓް ހަމަހަމަ ކުރުމަށް އިލްތިމާސްކޮށްފި • ތާޖިރު ޑޯސްޓް ސްކީމް ވެއްޓިއްޖެ..."
+  },
+  {
+   "title": "Five no-bake desserts worthy of the Christmas table",
+   "link": "https://www.abc.net.au/news/2026-12-21/no-bake-desserts-you-can-make-ahead-christmas/107489654",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "Desserts don't need to be difficult to be impressive. These easy make-ahead options will be a welcome addition to any gathering.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/9998c0933ca7bc021325e35593df8e52?impolicy=wcms_crop_resize&cropH=2000&cropW=1500&xPos=750&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T02:13:25+00:00",
+   "title_dv": "ކްރިސްމަސް މޭޒުމައްޗަށް ވާވަރުގެ ފަސް ނޯ ބެކް ޑެސަރޓެވެ",
+   "summary_dv": "ޑެސަރޓްތައް އިންޕްރެސް ވާން އުނދަގޫ ވާކަށް ނުޖެހެއެވެ. މި ފަސޭހަ މެކް އެހެޑް އޮޕްޝަންތަކަކީ ކޮންމެ ޖަލްސާއަކަށް ވެސް މަރުހަބާ ކިޔާ އިތުރުވުމަކަށް ވާނެ އެވެ."
+  },
+  {
+   "title": "US military diverts 174 commercial ships, disables 7 violating Iran blockade",
+   "link": "https://timesofindia.indiatimes.com/world/middle-east/174-ships-turned-back-7-disabled-us-steps-up-naval-blockade-of-iran/articleshow/136908274.cms",
+   "source": "Times of India",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "",
+   "image": "https://static.toiimg.com/photo/msid-136908331,imgsize-167402.cms",
+   "published": "2026-12-21T02:12:14+00:00",
+   "title_dv": "އެމެރިކާގެ އަސްކަރިއްޔާއިން 174 ވިޔަފާރި ބޯޓު ޑައިވަރޓްކޮށް، އީރާން ބްލޮކޭޑާ ހިލާފު 7 ބޯޓު ނުކުޅެދުންތެރިކޮށްލައިފި އެވެ"
+  },
+  {
+   "title": "US braces for storm that could bring Christmas travel disruption",
+   "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Science",
+   "country": "Science",
+   "category": "UK",
+   "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
+   "published": "2026-12-21T02:09:25+00:00",
+   "title_dv": "ކްރިސްމަސް ދުވަހުގެ ދަތުރުފަތުރަށް ބުރޫ އަރާފާނެ ތޫފާނަކަށް އެމެރިކާ އިން ތައްޔާރުވެއްޖެ އެވެ",
+   "summary_dv": "ކްރިސްމަސް އަށް އެތައް މިލިއަން ބަޔަކު ދަތުރުކުރާއިރު އެމެރިކާއަށް މި ހަފްތާގައި ވާރޭވެހުމާއި ސްނޯއާއި ބާރު ވައިރޯޅިތައް އުޑުމަތީގައި އެބަހުއްޓެވެ."
+  },
+  {
+   "title": "Nerve-racking moment hero cop rescues six-year-old girl from frigid waters of NYC river",
+   "link": "https://www.dailymail.com/news/article-16384307/New-York-City-police-rescue-girl-Harlem-River.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "Heart-stopping body camera footage caught the moment a heroic New York City police officer rescued a six-year-old girl from the Harlem River on November 27.",
+   "image": "https://i.dailymail.com/1s/2026/12/21/00/113201243-0-image-m-28_1797811370645.jpg",
+   "published": "2026-12-21T02:08:58+00:00",
+   "title_dv": "ނާރުތައް ފަޅައިގެންދާ ވަގުތުކޮޅެއްގެ ތެރޭގައި ބަޠަލު ފުލުހެއް NYC ކޯރުގެ ފިނި ފެންގަނޑުން ހަ އަހަރުގެ އަންހެން ކުއްޖަކު ސަލާމަތްކޮށްފި އެވެ",
+   "summary_dv": "ހިތް ހުއްޓުވާލާ ބޮޑީ ކެމެރާ ފޫޓޭޖްތަކުން ނަގާފައިވަނީ ނިއުޔޯކް ސިޓީގެ ބަޠަލާ ފުލުހަކު ނޮވެމްބަރު 27 ވަނަ ދުވަހު ހާލެމް ކޯރުން ހަ އަހަރުގެ އަންހެން ކުއްޖަކު ސަލާމަތްކުރި ވަގުތެވެ."
+  },
+  {
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "source": "The Verge",
+   "country": "Tech",
+   "category": "Gadgets",
+   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
+   "image": null,
+   "published": "2026-12-21T02:08:49+00:00",
+   "title_dv": "އޯޕަންއޭއައި އިން ބުނާ ގޮތުގައި އެކްސްޕެރިމެންޓަލް އެއައި މޮޑެލްއަކުން ހީވެސް ނުކުރާ ގޮތަކަށް ‘ދަރިއަކު’ ތަމްރީނުކޮށް ޅެން ލިޔުނެވެ",
+   "summary_dv": "އޯޕަންއޭއައި އިން އޭއައި މޮޑެލްތައް ޓެސްޓްކުރުމުގެ ސެކިއުރިޓީ ކޮންޓްރޯލްތައް އަލުން ބަދަލުކުރިތާ މަސްތަކެއް ފަހުން އެ ކުންފުނީގެ އެއް ޕްރޮޖެކްޓަކުން ހަގިން ފޭސް އާއި އެހެނިހެން ޕްރޮޖެކްޓްތައް ހެކް ކުރިތާ މަސްތަކެއް ފަހުން އެ ކުންފުނިން ހުކުރު ދުވަހުގެ ހަވީރު ބުނީ އިތުރު ތަޖުރިބާކާރު އެތެރޭގެ މޮޑެލް އީއައިއެމް1 އަކީ..."
+  },
+  {
+   "title": "Arrogant Burnham is acting like a vandal, says top Tory as critics demand probe into briefings against King and source close to No10 says 'we're unconcerned' by row",
+   "link": "https://www.dailymail.com/news/article-16384335/Arrogant-Burnham-vandal-Tory-critics-probe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "The Tories demanded to know if the 'arrogant' Prime Minister would sack anyone found to have leaked incendiary remarks about the King.",
+   "image": "https://i.dailymail.com/1s/2026/12/20/23/113201193-0-image-m-9_1797810906831.jpg",
+   "published": "2026-12-21T02:05:11+00:00",
+   "title_dv": "ކިންގް އާއި ދެކޮޅަށް ބްރީފިންގްސް ދިނުމުގެ މައްސަލަ ތަހުގީގު ކުރުމަށް ފާޑުކިޔާ މީހުން ޑިމާންޑް ކުރަމުންދާއިރު ކިންގް އާއި 10 ވަނައާ ގާތް މަސްދަރަކުން 'އަހަރެމެން ކަންބޮޑު ނުވާ' ކަމަށް ޓޮރީ ޓޯރީން ބުނެފި އެވެ",
+   "summary_dv": "ޓޯރީސް އިން ޑިމާންޑް ކުރީ ރަސްގެފާނާ ބެހޭ ގޮތުން އަލިފާން ރޯކޮށްލާ ވާހަކަތައް ލީކުކޮށްފައިވާ ކަމަށް ފެންނަ މީހަކު 'ކިބުރުވެރި' ބޮޑުވަޒީރު މަގާމުން ވަކި ކުރައްވާނެތޯ އެނގެން ކަމަށެވެ."
+  },
+  {
+   "title": "STEPHEN GLOVER: Burnham is an autocrat - and an unambitious one at that. He is the last man in the world who could solve Britain's many ills",
+   "link": "https://www.dailymail.com/opinion/uk/article-16384151/STEPHEN-GLOVER-Burnham-autocrat-man-world-Britain-ills.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "Andy Burnham wants us to think that he is an open-minded sort of fellow who likes knocking about ideas in an open discussion before arriving at a consensus. This is a travesty of the truth.",
+   "image": "https://i.dailymail.com/1s/2026/12/20/21/113199289-0-image-m-12_1797801726825.jpg",
+   "published": "2026-12-21T02:04:33+00:00",
+   "title_dv": "ސްޓެފަން ގްލޯވަރ: ބާންހަމް އަކީ ޚުދުމުޚުތާރު ވެރިއެއް - އަދި އެކަމުގައި ޝައުގުވެރިކަމެއް ނެތް މީހެކެވެ. އޭނާއަކީ އިނގިރޭސިވިލާތުގެ އެތައް ބަލިމަޑުކަމެއް ހައްލުކުރެވޭނެ ދުނިޔޭގައި އެންމެ ފަހު މީހާއެވެ",
+   "summary_dv": "އެންޑީ ބާންހަމް ބޭނުންވަނީ އޭނާއަކީ އިއްތިފާގަކަށް އައުމުގެ ކުރިން ފާޅުކަން ބޮޑު ގޮތެއްގައި މަޝްވަރާއެއްގައި ޚިޔާލުތަކުގައި ޓަކި ޖަހަން ލޯބިކުރާ އޯޕަން މައިންޑް ސޯރޓް އޮފް ފެލޯއެއް ކަމަށް އަހަރެމެން ހީކުރުމަށެވެ. މިއީ ހަގީގަތުގެ ޓްރެވަސްޓީއެކެވެ."
+  },
+  {
+   "title": "People smugglers are offering illegal migrants 'club class' yacht passages to the UK: Social media ads offer safe passage for £16,000 with Albanians docking in private harbours to avoid detection",
+   "link": "https://www.dailymail.com/news/article-16384327/smugglers-illegal-migrants-yacht.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "The 'luxury' trips, which at a cost of up to £16,000 are more than ten times the price of crossing the Channel by dinghy, promise travel in 'maximum comfort' and 'safety and reliability'.",
+   "image": "https://i.dailymail.com/1s/2026/12/20/23/113200495-0-image-m-34_1797808517151.jpg",
+   "published": "2026-12-21T02:03:45+00:00",
+   "title_dv": "މީހުން ސްމާގްލަރުން ގަވާއިދާ ހިލާފަށް ހިޖުރަކުރާ މީހުންނަށް އިނގިރޭސިވިލާތަށް 'ކްލަބް ކްލާސް' ޔޮޓް ޕޭސޭޖްތައް ހުށަހަޅަނީ: ސޯޝަލް މީޑިއާގެ އިޝްތިހާރުތަކުގައި 16،000 ޕައުންޑަށް ރައްކާތެރި ޕޭސޭޖެއް ލިބޭއިރު އަލްބޭނިއާގެ މީހުން އަމިއްލަ ބަނދަރުތަކުގައި ބަނދަރުކޮށްފައިވެ އެވެ",
+   "summary_dv": "16،000 ޕައުންޑާ ހަމައަށް ޚަރަދުވާ މި 'ލަގްޒަރީ' ދަތުރުތަކަކީ ޑިންގީއަކުން ޗެނަލް ހުރަސްކުރުމުގެ އަގުގެ ދިހަ ގުނައަށް ވުރެ ބޮޑު އަގެއް ކަމަށްވާއިރު، 'މެކްސިމަމް ކޮމްފޯޓް' އާއި 'ސޭފްޓީ އެންޑް ރިލަޔަބިލިޓީ' ގައި ދަތުރުކުރާނެ ކަމަށް ވައުދުވެ އެވެ."
+  },
+  {
+   "title": "'Bhaag gaddar': Mahua's taunt as Kirti Azad gets new LS seat after defying TMC whip",
+   "link": "https://timesofindia.indiatimes.com/india/kirti-azad-gets-new-lok-sabha-seat-after-defying-tmc-whip-mahua-takes-bhaag-gaddar-jab/articleshow/136908165.cms",
+   "source": "Times of India",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "",
+   "image": "https://static.toiimg.com/photo/msid-136908192,imgsize-121750.cms",
+   "published": "2026-12-21T02:03:33+00:00",
+   "title_dv": "'ބާގް ގައްދާރު': ޓީއެމްސީގެ ވިޕަށް ފުރައްސާރަ ކުރުމަށް ފަހު ކިރްތީ އަޒާދަށް އާ އެލްއެސް ގޮނޑިއެއް ލިބުމުން މަހުއާގެ ޖެއްސުން"
+  },
+  {
+   "title": "Ifuru Island Maldives to unveil new guest experiences",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbUR4Qm1Sbm9wbWJUV3c2QTFjNDIxUjdDY0JCYXE2Tk5INDZGZWNROUtiT1BNZkhxWlF0Z2tiWEhoLS01QlFzTmVjTTJSc1F5RGFYUFpmYTgzSkU2QnVIMk9MRlRQRjdwbERzV0lVdGNtaDZpMVlWRTBJZHlSZS1YSkgyc0FpNzlfZ1JhSXlnYjFDSFk?oc=5",
+   "source": "TTG Asia",
    "country": "Maldives",
    "category": "Top stories",
    "summary": "",
-   "image": "https://d20joaeer27cgs.cloudfront.net/uploads/l_179778523521POuz.jpg",
-   "published": "2026-12-20T23:27:52.123540+00:00"
+   "image": null,
+   "published": "2026-12-21T02:02:49+00:00",
+   "title_dv": "އިފުރު އައިލެންޑް މޯލްޑިވްސް އިން އާ މެހެމާނުންގެ ތަޖުރިބާތައް ދައްކާލައިފި އެވެ"
   },
   {
-   "title": "Retired octogenarian accountant enjoying second innings driving bobcats",
+   "title": "FIR against Sonia Gandhi based on conjecture, not evidence: Congress",
+   "link": "https://www.thehindu.com/news/national/fir-against-sonia-gandhi-congress-press-conference-voter-list-row-on-december-20-2026/article71837699.ece",
+   "source": "The Hindu",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "Party accuses BJP of reviving a 47-year-old controversy to divert attention from pressing issues; says no forged document has been produced",
+   "image": "https://th-i.thgim.com/public/news/national/2btzmd/article71837704.ece/alternates/LANDSCAPE_1200/Singhvi.jpg",
+   "published": "2026-12-21T02:02:42+00:00",
+   "title_dv": "ސޯނިއާ ގާންދީއާ ދެކޮޅަށް އެފްއައިއާރު ހެކިތަކެއް ނޫން، ހީކުރުމުގެ މައްޗަށް ބިނާކޮށް: ކޮންގްރެސް",
+   "summary_dv": "ޕާޓީން ތުހުމަތު ކުރަނީ ބީޖޭޕީން 47 އަހަރު ކުރިން އުފެދުނު މައްސަލަ އަލުން ދިރުވައި، ޕްރެޝަރު މައްސަލަތަކުން ސަމާލުކަން އެއްކިބާ ކުރުމަށް؛ ބުނަނީ ވަގު ލިޔުމެއް ހާޒިރުކޮށްފައި ނުވާ ކަމަށެވެ"
+  },
+  {
+   "title": "Frosty winter session of Parliament to begin today: Key Bills & flashpoints",
+   "link": "https://timesofindia.indiatimes.com/india/frosty-winter-session-of-parliament-to-begin-today-key-bills-flashpoints/articleshow/136907886.cms",
+   "source": "Times of India",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "Parliament’s Winter Session opens on December 21, with lawmakers set to consider taxation, banking, anti-doping and corporate bills. The government will seek supplementary grants, while opposition parties plan to press…",
+   "image": "https://static.toiimg.com/photo/msid-136908148,imgsize-154668.cms",
+   "published": "2026-12-21T02:00:43+00:00",
+   "title_dv": "ރައްޔިތުންގެ މަޖިލީހުގެ ފްރޮސްޓީ ވިންޓަރ ސެޝަން މިއަދު ފެށޭނެ: ކީ ބިލްސް & ފްލެޝްޕޮއިންޓްސް",
+   "summary_dv": "މަޖިލީހުގެ ވިންޓާ ސެޝަން ޑިސެމްބަރު 21 ގައި ފަށާއިރު، ޓެކްސް ނެގުމާއި ބޭންކިން އާއި އެންޓި ޑޯޕިން އަދި ކޯޕަރޭޓް ބިލްތަކަށް ގާނޫނު ހަދާ މަޖިލީހުގެ މެމްބަރުން ވިސްނަން ވަނީ ހަމަޖެހިފަ އެވެ. ސަރުކާރުން ސަޕްލިމެންޓަރީ ގްރާންޓް ހޯދާއިރު، އިދިކޮޅު ޕާޓީތަކުން ޕްރެސް ކުރަން ރާވާފައި ވަނީ..."
+  },
+  {
+   "title": "How to protect your money and maintain access to it during cyber attacks",
+   "link": "https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "Experts recommend increasing account security, monitoring transactions, keeping cash on hand, and diversifying banks for peace of mind.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/ff5d06ef0baacdfdecf516bbf8472371?impolicy=wcms_crop_resize&cropH=3337&cropW=2503&xPos=687&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T02:00:41+00:00",
+   "title_dv": "ސައިބަރ އެޓޭކްތަކުގެ ތެރޭގައި ތިމާގެ ފައިސާ ރައްކާތެރިކޮށް އެ ފައިސާ ލިބޭނެ ގޮތް ދެމެހެއްޓޭނެ ގޮތް",
+   "summary_dv": "އެކައުންޓް ސެކިއުރިޓީ އިތުރުކުރުމާއި، މުއާމަލާތްތައް މޮނިޓަރކުރުމާއި، ފައިސާ އަތުގައި ބެހެއްޓުމާއި، ސިކުނޑިއަށް ހަމަޖެހުމަށްޓަކައި ބޭންކުތައް ތަފާތުކުރުމަށް ތަޖުރިބާކާރުން ލަފާދެއެވެ."
+  },
+  {
+   "title": "Breaking: Ryan Bayldon-Lumsden acquitted of stepfather's murder",
+   "link": "https://www.abc.net.au/news/2026-12-21/ryan-bayldon-lumsden-murder-trial-verdict-not-guilty/107514506",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "Former Gold Coast city councillor Ryan Bayldon-Lumsden has been acquitted of his abusive stepfather's murder.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/91f9a09f4e538dc39ab482b44a4074aa?impolicy=wcms_crop_resize&cropH=2813&cropW=2110&xPos=1445&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T01:59:01+00:00",
+   "title_dv": "ބްރޭކިން: ރަޔަން ބެއިލްޑަން-ލަމްސްޑެން އެއްބަނޑު އެއްބަފާ ބައްޕަގެ މަރުގެ ކުށުން ބަރީއަވެއްޖެ އެވެ",
+   "summary_dv": "ގޯލްޑް ކޯސްޓްގެ ކުރީގެ ސިޓީ ކައުންސިލަރު ރަޔަން ބެއިލްޑަން-ލަމްސްޑެން އޭނާގެ އަނިޔާވެރި ފިރިހެން ބައްޕަ މަރާލި މައްސަލައިން ބަރީއަވެއްޖެ އެވެ."
+  },
+  {
+   "title": "Hezbollah draws massive crowds in Beirut, warns of 'no limits' to protests - watch",
+   "link": "https://timesofindia.indiatimes.com/world/middle-east/hezbollah-draws-massive-crowds-in-beirut-warns-of-no-limits-to-protests-watch/articleshow/136908066.cms",
+   "source": "Times of India",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "",
+   "image": "https://static.toiimg.com/photo/msid-136908205,imgsize-12210967.cms",
+   "published": "2026-12-21T01:57:16+00:00",
+   "title_dv": "ހިޒްބުالله އިން ބެއިރޫތުގައި ގިނަ ބަޔަކު އެއްވެ، މުޒާހަރާތަކަށް 'ހައްދެއް ނެތް' ކަމުގެ އިންޒާރު ދީފި - ބައްލަވާށެވެ"
+  },
+  {
+   "title": "Moment phone thief hijacks live TV broadcast after stealing reporter's device",
+   "link": "https://www.dailymail.com/news/article-16384143/moment-phone-thief-hijacks-live-TV-broadcast-stealing-reporters-device.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "Bruna Carvalho was just beginning a live report about a criminal investigation when a man on a motorcycle appeared in shot behind her to her left.",
+   "image": "https://i.dailymail.com/1s/2026/12/21/01/113202077-0-image-a-27_1797816730117.jpg",
+   "published": "2026-12-21T01:57:06+00:00",
+   "title_dv": "މޮމެންޓް ފޯނު ވަގުން ރިޕޯޓަރުގެ ޑިވައިސް ވަގަށް ނަގައިގެން ލައިވް ޓީވީ ބްރޯޑްކާސްޓް ހައިޖެކްކޮށްފި އެވެ",
+   "summary_dv": "ބްރޫނާ ކާވަލްހޯ ޖިނާއީ ތަހުގީގަކާ ބެހޭ ގޮތުން ލައިވް ރިޕޯޓެއް ފަށަން އުޅެނިކޮށް އޭނާގެ ފަހަތުން ކަނާތްފަރާތުން ބަޑިޖަހައި ސައިކަލެއްގައި ދުއްވާ މީހަކު ފެނިގެން ދިޔަ އެވެ."
+  },
+  {
+   "title": "Kyiv claims to have halted all railway traffic to Crimea after hitting Putin's bridge",
+   "link": "https://timesofindia.indiatimes.com/world/europe/russia-ukraine-war-kyiv-claims-to-have-halted-all-railway-traffic-to-crimea-after-hitting-putins-bridge/articleshow/136908087.cms",
+   "source": "Times of India",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "",
+   "image": "https://static.toiimg.com/photo/msid-136908105,imgsize-129098.cms",
+   "published": "2026-12-21T01:56:37+00:00",
+   "title_dv": "ޕޫޓިންގެ ބްރިޖުގައި ޖެހުމަށްފަހު ކްރައިމިއާއަށް ދަތުރުކުރާ ހުރިހާ ރޭލު ދަތުރުފަތުރު ހުއްޓުވާފައިވާ ކަމަށް ކިއެވް އިން ބުނެއެވެ"
+  },
+  {
+   "title": "Spinner joins growing Australian Test injury list",
+   "link": "https://www.abc.net.au/news/2026-12-21/matt-kuhnemann-misses-bbl-with-hamstring-soreness/107523838",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "Spinner Matt Kuhnemann has been added to the ever-growing injury list in Australia's Test squad.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/fed4819db6e36bb9fa1f16eb5d8a143f?impolicy=wcms_crop_resize&cropH=3191&cropW=2393&xPos=1303&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T01:55:21+00:00",
+   "title_dv": "އޮސްޓްރޭލިއާގެ ޓެސްޓް އިންޖަރީ ލިސްޓުގައި ކުރިއަރަމުން އަންނަ ސްޕިނަރ ގުޅިއްޖެއެވެ",
+   "summary_dv": "އޮސްޓްރޭލިއާގެ ޓެސްޓް ސްކޮޑުގައި އަބަދުވެސް އިތުރުވަމުން އަންނަ އަނިޔާގެ ލިސްޓަށް ސްޕިނަރ މެޓް ކުނޭމަން އިތުރުވެއްޖެއެވެ."
+  },
+  {
+   "title": "More than two medicine shortages a week have hit England this year - putting patient safety at 'high risk'",
+   "link": "https://www.dailymail.com/news/article-16384279/More-two-medicine-shortages-week-hit-England-year-putting-patient-safety-high-risk.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "Almost one in ten of these were likely to carry a high safety risk and included shortages of drugs used to manage the side-effects of chemotherapy.",
+   "image": "https://i.dailymail.com/1s/2026/12/20/22/113200221-0-image-m-11_1797806539128.jpg",
+   "published": "2026-12-21T01:51:51+00:00",
+   "title_dv": "ހަފްތާއަކު ދެފަހަރަށް ވުރެ ގިނަ ބޭހުގެ ދަތިކަން މި އަހަރު އިނގިރޭސިވިލާތަށް ކުރިމަތިވެފައި - ބަލިމީހާގެ ސަލާމަތަށް 'ހައި ރިސްކް' އަށް އަރައިފި އެވެ.",
+   "summary_dv": "މީގެ ތެރެއިން ގާތްގަނޑަކަށް ކޮންމެ ދިހައިން އެކަކު ސަލާމަތީ ގޮތުން ބޮޑު ނުރައްކަލެއް ކުރިމަތިވުމުގެ ފުރުސަތު ބޮޑު ކަމަށާއި އޭގެ ތެރޭގައި ކީމޯތެރަޕީގެ ނޭދެވޭ އަސަރުތައް މެނޭޖް ކުރުމަށް ބޭނުންކުރާ ބޭސްތަކުގެ ދަތިކަން ހިމެނެ އެވެ."
+  },
+  {
+   "title": "'William Tyrrell is dead': Devastating verdict 12 years after disappearance as foster mum is cleared",
+   "link": "https://www.dailymail.com/news/article-16384173/William-tyrrell-findings.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "The long-awaited findings come more than 12 years after William Tyrrell vanished from his foster grandmother's home on the NSW Mid North Coast.",
+   "image": "https://i.dailymail.com/1s/2026/12/20/22/113200267-0-image-a-1_1797806696735.jpg",
+   "published": "2026-12-21T01:48:20+00:00",
+   "title_dv": "'ވިލިއަމް ޓައިރެލް މަރުވެއްޖެ': ފޮސްޓަރ މަމްގެ ގޮތުގައި ގެއްލުނުތާ 12 އަހަރު ފަހުން ފަނާކުރަނިވި ހުކުމެއް",
+   "summary_dv": "ގިނަ ބަޔަކު އިންތިޒާރު ކުރަމުން އައި މި ހޯދުންތައް ލިބިފައިވަނީ އެންއެސްޑަބްލިއު މީޑް ނޯތު ކޯސްޓްގައި ހުންނަ އޭނާގެ ބެލެހެއްޓި ކާފަގެ ގެއިން ވިލިއަމް ޓައިރެލް ގެއްލުނުތާ 12 އަހަރަށް ވުރެ ގިނަ ދުވަސް ފަހުންނެވެ."
+  },
+  {
+   "title": "Meet Mr Porky, the picky pufferfish who will only eat M&S scallops",
+   "link": "https://www.dailymail.com/news/article-16384489/Mr-Porky-picky-pufferfish-eat-M-S-scallops.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "The picky-eater was given to Sea Life in Weymouth, Dorset after its previous owner could no longer care for it.",
+   "image": "https://i.dailymail.com/1s/2026/12/21/01/113201969-0-image-m-15_1797815274682.jpg",
+   "published": "2026-12-21T01:47:35+00:00",
+   "title_dv": "ހަމައެކަނި އެމް އެންޑް އެސް ސްކަލޮޕްސް ކާނެ ޕިކީ ޕަފަރފިޝް މިސްޓަރ ޕޯކީ އާއި ބައްދަލުކޮށްލައްވާށެވެ",
+   "summary_dv": "ޕިކީ އީޓާ ޑޯސެޓްގެ ވޭމައުތުގައި ހުންނަ ސީ ލައިފަށް ދީފައި ވަނީ ކުރީގެ ވެރިފަރާތަށް ދެން އަޅާނުލެވޭތީ އެވެ."
+  },
+  {
+   "title": "US Senate passes chip export controls amid Nvidia scandal",
+   "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "country": "World",
+   "category": "World",
+   "summary": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+   "image": null,
+   "published": "2026-12-21T01:46:28+00:00",
+   "title_dv": "އެންވީޑިއާގެ މައްސަލައިގެ ތެރޭގައި އެމެރިކާގެ ސެނެޓުން ޗިޕް އެކްސްޕޯޓް ކޮންޓްރޯލް ކުރުމުގެ ކަންކަން ފާސްކޮށްފި އެވެ",
+   "summary_dv": "މި ބިލްތަކުގެ ސަބަބުން ކޮންގްރެސްއަށް ކުރިއަރާފައިވާ ޗިޕް އެކްސްޕޯޓްކުރުމުގެ ބާރު ލިބި، ވިޔަފާރިތަކަށް ޗިޕްތައް ޓްރެކް ކުރުމަށް އާ ގަވާއިދުތަކެއް ކަނޑައެޅިގެންދާނެ އެވެ."
+  },
+  {
+   "title": "The Morning Poll: Are you worried about your Christmas parcels arriving in time?",
+   "link": "https://www.dailymail.com/news/article-16384407/The-Morning-Poll-you-worried-Christmas-parcels-arriving-time.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "How are you feeling about the imminent online shopping bonanza? Vote now and find the results in tomorrow's Morning Mail newsletter.",
+   "image": "https://i.dailymail.com/1s/2026/12/21/00/113201325-0-image-m-18_1797811220390.jpg",
+   "published": "2026-12-21T01:45:37+00:00",
+   "title_dv": "ދަ މޯނިން ޕޯލް: ކްރިސްމަސް ޕާރުސަލްތައް ވަގުތުން އައުމުން ކަންބޮޑުވޭ ހެއްޔެވެ؟",
+   "summary_dv": "ކުރިއަށް އޮތް އޮންލައިން ޝޮޕިން ބޮނަންޒާއާ މެދު ތިބާއަށް ހީވަނީ ކިހިނެއް ހެއްޔެވެ؟ މިހާރު ވޯޓު ދެއްވައި ނަތީޖާ ހޯއްދަވާ މާދަމާގެ މޯނިންގ މެއިލް ނިއުސްލެޓަރ އިން."
+  },
+  {
+   "title": "Trolls told mother of little Preston Davey he 'deserved to die' because of her own killer past",
+   "link": "https://www.dailymail.com/news/article-16384445/trolls-mother-Preston-Davey-deserved-die-killer-past.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "Preston's mother Sarah Davey, 42, was found guilty of murdering 71-year-old Lily Lilley in Failsworth, Oldham, when she was 14 in 1998.",
+   "image": "https://i.dailymail.com/1s/2026/12/21/00/109302211-0-image-m-34_1797814369729.jpg",
+   "published": "2026-12-21T01:39:58+00:00",
+   "title_dv": "ޓްރޯލްސް ކުޑަކުޑަ ޕްރެސްޓަން ޑޭވީގެ މަންމަ ގާތު ބުނީ އޭނާއަށް 'މަރު ހައްގު' ކަމަށާއި އެއީ އޭނާގެ އަމިއްލަ ޤާތިލު މާޒީގެ ސަބަބުން ކަމަށެވެ",
+   "summary_dv": "ޕްރެސްޓަންގެ މަންމަ ސާރާ ޑޭވީ، 42، ގެ މައްޗަށް ސާބިތުވީ 1998 ވަނަ އަހަރު އުމުރުން 14 އަހަރުގައި އޮލްޑަމްގެ ފެއިލްސްވޯތުގައި އުމުރުން 71 އަހަރުގެ ލިލީ ލިލީ މަރާލި މައްސަލައިގަ އެވެ."
+  },
+  {
+   "title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
+   "link": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
+   "source": "The Hindu",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "‘Next 25 years crucial for BJP,’ says Prime Minister Modi as he urges party to embrace new ideas; calls trade agreements an opportunity for Indian economy to grow multifold in coming years",
+   "image": "https://th-i.thgim.com/public/incoming/qzczdz/article71839011.ece/alternates/LANDSCAPE_1200/20261220301L.jpg",
+   "published": "2026-12-21T01:37:51+00:00",
+   "title_dv": "އަންހެނުންގެ ރިޒާވޭޝަން އަދި ވިޔަފާރީގެ ޑީލްތަކާ އެކު އިންޑިއާ ތާރީހީ ދަނޑިވަޅެއްގައި: ޕީއެމް މޯދީ",
+   "summary_dv": "‘ބީޖޭޕީއަށް ކުރިއަށް އޮތް 25 އަހަރު މުހިންމު،’ ޕާޓީއަށް އާ ޚިޔާލުތައް ގަބޫލުކުރުމަށް އިލްތިމާސް ކުރައްވަމުން ބޮޑުވަޒީރު މޯދީ ވިދާޅުވި އެވެ؛ ވިޔަފާރީގެ އެއްބަސްވުންތަކަކީ ކުރިއަށް އޮތް އަހަރުތަކުގައި އިންޑިއާގެ އިގްތިސާދު އެތައް ގުނައަކަށް ކުރިއަރާނެ ފުރުސަތެއް ކަމަށް ބުނެ އެވެ"
+  },
+  {
+   "title": "Trial and error",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
+   "source": "The Hindu",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. Despite repeated appeals from human rights organisations for urgent medical intervention…",
+   "image": "https://th-i.thgim.com/public/incoming/g5anck/article71837811.ece/alternates/LANDSCAPE_1200/02_Vishal_Singh.jpg",
+   "published": "2026-12-21T01:36:00+00:00",
+   "title_dv": "ޓްރައިލް އެންޑް އެރޯރ",
+   "summary_dv": "ޑޮކިއުމެންޓްރީ ފިލްމު އުފެއްދި ވިޝާލް ސިންގް މަރުވީ މައުމޫންގެ ރޭވުންތެރިކަމުގެ ތުހުމަތު ކުރެވޭ މައްސަލައެއްގެ ޝަރީއަތެއްގެ ގޮތުގައި 17 މަސް ފަހުން ޝަރުއީ ބަންދުގަ އެވެ. އިންސާނީ ހައްގުތަކާ ބެހޭ ޖަމިއްޔާތަކުން އަވަސް މެޑިކަލް އިންޓަރވެންޝަނެއް ހޯދުމަށް ތަކުރާރުކޮށް އިލްތިމާސް ކުރި ނަމަވެސް..."
+  },
+  {
+   "title": "Moto Razr Flex pictured next to iPhone Duo, vivo S70 arrives, Week 51 in review",
+   "link": "https://www.gsmarena.com/moto_razr_flex_pictured_next_to_iphone_duo_vivo_s70_arrives_week_51_in_review-news-75985.php",
+   "source": "GSMArena",
+   "country": "Tech",
+   "category": "Phones",
+   "summary": "One week to go before the big two-seven; let's go! Motorola confirmed that its upcoming wide-screen foldable, rumored to be called the Razr Flex 27, will debut on January 6 at CES 2027. Leaked hands-on images showed the…",
+   "image": "https://fdn.gsmarena.com/imgroot/news/26/12/week-51/-184x111/gsmarena_000.jpg",
+   "published": "2026-12-21T01:32:02+00:00",
+   "title_dv": "އައިފޯން ޑިއޯގެ ކައިރީގައި ފޮޓޯ ނަގާފައިވާ މޮޓޯ ރޭޒްރ ފްލެކްސް، ވިވޯ އެސް70 އަންނަނީ، ހަފްތާ 51 ރިވިއު ކުރަމުންނެވެ",
+   "summary_dv": "ބޮޑު ޓޫ-ސެވަން އަށް އެއް ހަފްތާ ބާކީ އޮތީ؛ ހިނގާ ދާން! މޮޓޯރޯލާއިން ކަށަވަރުކޮށްދިން ގޮތުގައި ކުރިއަށް އޮތް ވައިޑް ސްކްރީން ފޯލްޑަބަލްގެ ނަމަކީ ރެޒްރ ފްލެކްސް 27 ކަމަށް އަޑު ފެތުރިފައިވާ ފޯލްޑަބަލް ޖެނުއަރީ މަހުގެ ހަ ވަނަ ދުވަހު ސީއީއެސް 2027 ގައި ތައާރަފްކުރާނެ ކަމަށާއި ލީކުވި އަތުން ނަގާފައިވާ ތަސްވީރުތަކުން ފެންނަނީ..."
+  },
+  {
+   "title": "Maine court clears hotel of liability after woman dies on coastal trail",
+   "link": "https://timesofindia.indiatimes.com/world/us/two-sisters-visiting-maine-took-a-coastal-trail-promoted-by-their-hotel-in-2022-where-one-fell-to-her-death-the-states-highest-court-has-now-ruled-the-hotel-was-not-liable-because-it-did-not-control-the-trail/articleshow/136889295.cms",
+   "source": "Times of India",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "Maine’s Supreme Judicial Court has ruled that an inn was not responsible for a guest who died after falling from a cliff while hiking with her sister. Ramona Gowens’s estate argued that the hotel’s promotional materials…",
+   "image": "https://static.toiimg.com/photo/msid-136889319,imgsize-1815667.cms",
+   "published": "2026-12-21T01:31:00+00:00",
+   "title_dv": "އައްސޭރިފަށުގެ ޓްރެއިލްގައި އަންހެނަކު މަރުވުމުން މެއިން ކޯޓުން ހޮޓަލުގެ ޒިންމާއިން ސާފުކޮށްފި އެވެ",
+   "summary_dv": "މައިންގެ ސުޕްރީމް ޖުޑީޝަލް ކޯޓުން ނިންމާފައި ވަނީ ކޮއްކޮއާއެކު ހިނގާފައި ދަނިކޮށް ފަރުބަދައަކުން ވެއްޓި މަރުވި މެހެމާނެއްގެ ޒިންމާ އިންނަކުން ނުނަގާ ކަމަށެވެ. ރަމޯނާ ގޯވެންސްގެ އެސްޓޭޓުން ބުނީ އެ ހޮޓަލުގެ ޕްރޮމޯޝަނަލް މެޓީރިއަލްސް..."
+  },
+  {
+   "title": "Woman says hybrid working makes employees more productive",
+   "link": "https://timesofindia.indiatimes.com/life-style/relationships/work/hybrid-office-is-the-most-productive-work-model-woman-calls-for-a-two-day-office-week-in-cities-with-long-commutes/articleshow/136899395.cms",
+   "source": "Times of India",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "Responding to the strain of urban commuting, Aishwarya Barve made the case for hybrid schedules as a practical way to sustain productivity. She highlighted how journeys across Mumbai, Gurgaon and Bengaluru can wear down…",
+   "image": "https://static.toiimg.com/photo/msid-136899499,imgsize-72064.cms",
+   "published": "2026-12-21T01:31:00+00:00",
+   "title_dv": "އަންހެނަކު ބުނާ ގޮތުގައި ހައިބްރިޑް މަސައްކަތް ކުރުމުން މުވައްޒަފުން އުފެއްދުންތެރިކަން އިތުރުވެގެންދެއެވެ",
+   "summary_dv": "އާބަން ކޮމިއުޓިންގެ ބުރައަށް ރައްދު ދެއްވަމުން އައިޝްވާރިޔާ ބާވޭ ވަނީ އުފެއްދުންތެރިކަން ދެމެހެއްޓުމަށް އަމަލީ ގޮތެއްގެ ގޮތުގައި ހައިބްރިޑް ޝެޑިއުލްތަކުގެ މައްސަލަ ހުށަހެޅުއްވި އެވެ. އޭނާ ވަނީ މުމްބާއީ، ގުރްގާއޯން އަދި ބެންގަލޫރު ހުރަސްކޮށް ކުރާ ދަތުރުތައް ވަރުބަލިވެދާނެ ގޮތްތަކަށް އަލިއަޅުވާލައްވާފައެވެ..."
+  },
+  {
+   "title": "5 important Microsoft 365 security settings you should set up",
+   "link": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
+   "source": "Engadget",
+   "country": "Tech",
+   "category": "Gadgets",
+   "summary": "Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.",
+   "image": "https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg",
+   "published": "2026-12-21T01:30:00+00:00",
+   "title_dv": "މައިކްރޮސޮފްޓް 365 ގެ މުހިންމު 5 ސެކިއުރިޓީ ސެޓިންގްސް ސެޓްއަޕް ކުރަންވާނެއެވެ",
+   "summary_dv": "އެއައި ޕަވަރޑް ފިޝިންގ އިން ކްލައުޑް ޑޭޓާ ރައްކާތެރިކުރުން. އޮންލައިންކޮށް ރައްކާތެރިކަމާއެކު ހުރުމަށްޓަކައި މިހާރު ކޮންފިގްރޭޓް ކުރަން ޖެހޭނީ ކޮން ފަސް މައިކްރޮސޮފްޓް 365 ސެކިއުރިޓީ ސެޓިންގްސް ކަމެއް ދަސްކޮށްލައްވާށެވެ."
+  },
+  {
+   "title": "Alleged mistreatment of Tasmanian racing animals referred for investigation",
+   "link": "https://www.abc.net.au/news/2026-12-21/tasracing-investigation-alleged-mistreatment-of-animals/107523436",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "Tasmania's racing integrity commissioner has referred evidence of alleged animal mistreatment across all three racing codes to Tasracing's Integrity Unit.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/be3764679a6da5920dad20a3375a412e?impolicy=wcms_crop_resize&cropH=1953&cropW=1465&xPos=1057&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T01:27:32+00:00",
+   "title_dv": "ޓެސްމަނިއާގެ ރޭސިން ޖަނަވާރުތަކާ މެދު ގޯސްކޮށް އަމަލުކުރި ކަމަށް ތުހުމަތު ކުރެވޭ މައްސަލަ ތަހުގީގަށް ރިފަރ ކުރި އެވެ",
+   "summary_dv": "ޓެސްމަނިއާގެ ރޭސިން އިންޓެގްރިޓީ ކޮމިޝަނަރު ވަނީ ރޭސިންގެ ތިން ކޯޑުގައި ވެސް ޖަނަވާރުތަކަށް އަނިޔާކުރާ ކަމަށް ތުހުމަތު ކުރެވޭ ހެކިތައް ޓާސްރޭސިންގެ އިންޓެގްރިޓީ ޔުނިޓަށް ފޮނުވައިފަ އެވެ."
+  },
+  {
+   "title": "'I asked my wife if she still loved me. \"Of course I do,\" she replied': Husband's moving account of caring for his dementia-stricken spouse",
+   "link": "https://www.dailymail.com/news/article-16371239/wife-love-replied-Husbands-moving-account-caring-dementia-stricken-spouse.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "David Millward looked after his wife Jackie at home for two years. But he had to face up to the brutal truth that he could no longer keep her safe after she fell for the third time in 24 hours.",
+   "image": "https://i.dailymail.com/1s/2026/12/20/22/113100185-0-David_Millward_looked_after_his_wife_Jackie_at_home_for_two_year-m-2_1797804908229.jpg",
+   "published": "2026-12-21T01:23:15+00:00",
+   "title_dv": "'އަހަރެން އަނބިމީހާ ގާތު އަދިވެސް އަހަރެންދެކެ ލޯބިވޭތޯ އަހާލީ. \"ހަމަ ޔަގީނުންވެސް އަހަރެން ކުރާނަން،\" ޖަވާބު ދިނީ': ޑިމެންޝިއާ ޖެހިފައިވާ އަނބިމީހާއަށް އަޅާލުމާ ބެހޭ ގޮތުން ފިރިމީހާގެ ހިތްދަތި ވާހަކައެވެ",
+   "summary_dv": "ޑޭވިޑް މިލްވާޑް އޭނާގެ އަންހެނުން ޖެކީ ބަލަހައްޓަމުން ދިޔައީ ގޭގައި ދެ އަހަރު ދުވަހު އެވެ. އެކަމަކު އޭނާއަށް ކުރިމަތިލާން ޖެހުނީ 24 ގަޑިއިރުގެ ތެރޭގައި ތިން ވަނަ ފަހަރަށް ވެއްޓުނު ފަހުން އޭނާއަށް ސަލާމަތުން ދެން ނުބެހެއްޓޭނެ ކަމުގެ އަނިޔާވެރި ހަގީގަތާ އެވެ."
+  },
+  {
+   "title": "Lebanon PM dares Hezbollah: Let the people decide on your weapons",
+   "link": "https://gulfnews.com/world/mena/lebanon-pm-dares-hezbollah-let-the-people-decide-on-your-weapons-1.500790876",
+   "source": "Gulf News",
+   "country": "UAE",
+   "category": "Top stories",
+   "summary": "",
+   "image": "https://media.assettype.com/gulfnews/2026-11-27/m869c3bj/preview.jpg?w=280",
+   "published": "2026-12-21T01:21:53+00:00",
+   "title_dv": "ލުބުނާނުގެ ޕީއެމް ހިޒްބުالله އަށް ކެރޭ: ތިޔަބޭފުޅުންގެ ހަތިޔާރާ މެދު ރައްޔިތުން ނިންމަން ދޫކޮށްލައްވާ"
+  },
+  {
+   "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+   "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+   "source": "Al Jazeera",
+   "country": "World",
+   "category": "World",
+   "summary": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January.",
+   "image": null,
+   "published": "2026-12-21T01:19:57+00:00",
+   "title_dv": "ޖީއޯޕީގެ އަޣުލަބިއްޔަތު ގެއްލުމުގެ ކުރިން އެމެރިކާގެ ސެނެޓުން ޓްރަމްޕްގެ 100 އަށް ވުރެ ގިނަ ނޮމިނޭޓުން ކަށަވަރުކޮށްދީފި އެވެ",
+   "summary_dv": "ރިޕަބްލިކަން ޕާޓީގެ އަޣުލަބިއްޔަތު އޮންނަ ސެނެޓުން މަގާމުތައް ފުރުމަށް ރޭސް ޖަހަނީ ޑިމޮކްރެޓުން ޖެނުއަރީ މަހު ކޮންގްރެސްގެ ކޮންޓްރޯލް ހޯދުމުގެ ކުރިންނެވެ."
+  },
+  {
+   "title": "Roosters captain Tedesco signs contract extension",
+   "link": "https://www.abc.net.au/news/2026-12-21/sydney-roosters-captain-james-tedesco-contract-extension/107523636",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "Sydney Roosters captain James Tedesco has signalled his intent to play on until at least age 35, signing a one-year contract extension.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/a3b6cf25fd51a4af2dacf96448ba042a?impolicy=wcms_crop_resize&cropH=3333&cropW=2500&xPos=1375&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T01:13:59+00:00",
+   "title_dv": "ރޫސްޓާސްގެ ކެޕްޓަން ޓެޑެސްކޯ ކޮންޓްރެކްޓް އިތުރުކުރުމަށް ސޮއިކޮށްފި އެވެ",
+   "summary_dv": "ސިޑްނީ ރޫސްޓާސްގެ ކެޕްޓަން ޖޭމްސް ޓެޑެސްކޯ ވަނީ މަދުވެގެން އުމުރުން 35 އަހަރާ ހަމައަށް ކުޅެން ނިންމާފައިވާކަން އިޝާރާތްކޮށް، އެއް އަހަރަށް ކޮންޓްރެކްޓް އިތުރުކޮށްފަ އެވެ."
+  },
+  {
+   "title": "Mathematics sits between the sciences and humanities, says Fields Medal winner Akshay Venkatesh",
+   "link": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece",
+   "source": "The Hindu",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "In the wake of AI companies being credited with solving major open problems, the professor emphasises the importance of understanding the purpose of a mathematical proof. He will be the featured speaker at the second…",
+   "image": "https://th-i.thgim.com/public/incoming/71n9b0/article71838709.ece/alternates/LANDSCAPE_1200/DSC_4134.jpg",
+   "published": "2026-12-21T01:06:31+00:00",
+   "title_dv": "ހިސާބު އިށީނދެގެން އިންނަނީ ސައިންސް އާއި ހިއުމަނިޓީސް އާއި ދެމެދުގައި ކަމަށް ފީލްޑްސް މެޑަލް ހޯދި އަކްޝޭ ވެންކަޓޭޝް ބުނެފި އެވެ",
+   "summary_dv": "ބޮޑެތި އޯޕަން މައްސަލަތައް ހައްލުކުރުމުގެ ޝަރަފު އޭއައި ކުންފުނިތަކަށް ލިބުމާ ގުޅިގެން، ހިސާބުގެ ހެއްކެއްގެ މަގުސަދު ދެނެގަތުމުގެ މުހިންމުކަމަށް ޕްރޮފެސަރު ފާހަގަކުރައްވައެވެ. ދެވަނަ..."
+  },
+  {
+   "title": "Can global citizenship actually be taught?",
+   "link": "https://gulfnews.com/opinion/op-eds/can-global-citizenship-actually-be-taught-1.500790631",
+   "source": "Gulf News",
+   "country": "UAE",
+   "category": "Top stories",
+   "summary": "",
+   "image": "https://media.assettype.com/gulfnews/2026-12-20/3nkb3x0r/stokpic-hand-6004971280.jpg?w=280",
+   "published": "2026-12-21T01:05:00+00:00",
+   "title_dv": "ދުނިޔޭގެ ރައްޔިތެއްކަން ހަގީގަތުގައި ކިޔަވައިދެވިދާނެ ހެއްޔެވެ؟"
+  },
+  {
+   "title": "Efforts initiated to strengthen air cargo infrastructure in Coimbatore",
+   "link": "https://www.thehindu.com/news/cities/Coimbatore/efforts-initiated-to-strengthen-air-cargo-infrastructure-in-coimbatore/article71839040.ece",
+   "source": "The Hindu",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "For the benefit of industries across Coimbatore, Tiruppur, Erode, the Nilgiris and Karur districts, there is a need to develop Coimbatore International Airport as a major regional air cargo gateway for South India,…",
+   "image": "https://th-i.thgim.com/public/incoming/geov2u/article71839058.ece/alternates/LANDSCAPE_1200/2085_20_12_2026_19_31_25_1_444.JPG",
+   "published": "2026-12-21T01:02:47+00:00",
+   "title_dv": "ކޮއިމްބަތޫރުގައި އެއާ ކާގޯ އިންފްރާސްޓްރަކްޗާ ހަރުދަނާ ކުރުމަށް ފެށި މަސައްކަތްތައް",
+   "summary_dv": "ކޮއިމްބަތޫރު، ތިރުޕޫރު، އެރޯޑް، ނިލްގިރީސް އަދި ކަރޫރު ޑިސްޓްރިކްޓްތަކުގެ ސިނާއަތްތަކުގެ ފައިދާއަށްޓަކައި، ދެކުނު އިންޑިއާއަށް ބޮޑު ސަރަހައްދީ އެއާ ކާގޯ ގޭޓްވޭއެއްގެ ގޮތުގައި ކޮއިމްބަތޫރު އިންޓަނޭޝަނަލް އެއާޕޯޓް ތަރައްގީ ކުރުމުގެ ބޭނުން އެބައޮތް،..."
+  },
+  {
+   "title": "Taiwanese lychees could extend summer harvest",
+   "link": "https://www.abc.net.au/news/2026-12-21/taiwanese-lychees-could-extend-harvest-season/107506658",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "Growers say the lychees are easier to open and can extend the season for the fruit.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/9836706d8dc34b2039025e00cbc85acc?impolicy=wcms_crop_resize&cropH=2813&cropW=2110&xPos=1445&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T01:02:41+00:00",
+   "title_dv": "ޓައިވާނުގެ ލިޗީތަކުގެ ސަބަބުން ހޫނު މޫސުމުގައި ދަނޑުވެރިކަން އިތުރުވެދާނެ އެވެ",
+   "summary_dv": "ގަސް އިންދާ މީހުން ބުނާ ގޮތުގައި މި ލިޗީ އަކީ ހުޅުވަން ފަސޭހަ އަދި މޭވާގެ ސީޒަން ދިގުކޮށްދޭ އެއްޗެކެވެ."
+  },
+  {
+   "title": "Venezuela court overhaul to pave way for 2027 elections: opposition negotiator",
+   "link": "https://gulfnews.com/world/americas/venezuela-court-overhaul-to-pave-way-for-2027-elections-opposition-negotiator-1.500790851",
+   "source": "Gulf News",
+   "country": "UAE",
+   "category": "Top stories",
+   "summary": "Venezuela court overhaul to pave way for 2027 elections: opposition negotiator",
+   "image": "https://media.assettype.com/gulfnews/import/2021/03/12/STOCK-Caracas--Venezuela_1782516c8f6_large.jpg?w=280",
+   "published": "2026-12-21T01:00:03+00:00",
+   "title_dv": "ވެނެޒުއެލާގެ ކޯޓު އޯވަހޯލް ކޮށްގެން 2027 ވަނަ އަހަރުގެ އިންތިހާބަށް މަގުފަހިވާނެ: އިދިކޮޅު މުއާމަލާތް ކުރާ ފަރާތް",
+   "summary_dv": "ވެނެޒުއެލާގެ ކޯޓު އޯވަހޯލް ކޮށްގެން 2027 ވަނަ އަހަރުގެ އިންތިހާބަށް މަގުފަހިވާނެ: އިދިކޮޅު މުއާމަލާތް ކުރާ ފަރާތް"
+  },
+  {
+   "title": "This website sells Apple products you can't buy from Apple itself",
+   "link": "https://www.engadget.com/2345214/apple-unsold-products/",
+   "source": "Engadget",
+   "country": "Tech",
+   "category": "Gadgets",
+   "summary": "AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store.",
+   "image": "https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg",
+   "published": "2026-12-21T01:00:00+00:00",
+   "title_dv": "މި ވެބްސައިޓުގައި އެޕަލްގެ އުފެއްދުންތައް ވިއްކަނީ ޚުދު އެޕަލް އިން ވެސް ނުގަނެވޭނެ އެވެ",
+   "summary_dv": "އެޕަލްއަންސޯލްޑުން އަލުން ވިއްކަނީ އެޕަލް ސްޓޯރަކުން ފެނިފައިވާ ސްޓޭންޑްތަކާއި ޗާޖަރުތަކާއި ޑިސްޕްލޭތަކެވެ."
+  },
+  {
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "source": "TechCrunch",
+   "country": "Tech",
+   "category": "Tech",
+   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "image": null,
+   "published": "2026-12-21T01:00:00+00:00",
+   "title_dv": "އިންޑިއާގައި އެސްޓްރޮލޮޖީ އެޕްތަކުން ޑޭޓިން އެޕްތައް ފަހަތަށް ޖައްސާފައިވާއިރު، އޭއައިގެ ކުރިއެރުމެއް ލިބިފައިވެ އެވެ",
+   "summary_dv": "ޖެނުއަރީ އާއި ނޮވެމްބަރު މަހުގެ ތެރޭގައި އިންޑިއާގައި އެސްޓްރޮލޮޖީ އެޕް ޑައުންލޯޑް ކުރާ މިންވަރު އަހަރުން އަހަރަށް %100 އަށް ވުރެ އިތުރުވެފައިވާއިރު، ޑޭޓިން އެޕް ޑައުންލޯޑް ކުރާ މިންވަރު ވަނީ %15 ދަށްވެފައެވެ."
+  },
+  {
+   "title": "Russia behind Serbia's deadly factory blasts, US intelligence finds",
+   "link": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "A US intelligence assessment points to Russia’s military intelligence service as being behind last week’s deadly explosions at a Serbian explosives plant that killed 17 and injured 1,700.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/0b494b13b0438477fd46d556705d2aab?impolicy=wcms_crop_resize&cropH=1950&cropW=1463&xPos=1684&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T00:58:53+00:00",
+   "title_dv": "ސާބިއާގެ ފެކްޓްރީ ގޮވުންތަކުގެ ފަހަތުގައި އޮތް ރަޝިޔާ ކަމަށް އެމެރިކާގެ ޖާސޫސީ އިދާރާއިން ބުނެފި އެވެ",
+   "summary_dv": "އެމެރިކާގެ ޖާސޫސީ ތަހުލީލަކުން ދައްކާ ގޮތުގައި މިދިޔަ ހަފްތާގައި ސާބިއާގެ ގޮވާތަކެތި އުފައްދާ ޕްލާންޓެއްގައި 17 މީހުން މަރުވެ 1،700 މީހުން ޒަހަމްވި ނުރައްކާތެރި ގޮވުންތަކުގެ ފަހަތުގައި ވަނީ ރަޝިޔާގެ އަސްކަރީ ޖާސޫސީ ޚިދުމަތެވެ."
+  },
+  {
+   "title": "ތެލާއި ގޭހަށް ދަތިވެ އީރާނުގެ ސަރުކާރުގެ އޮފީސްތައް މާދަމާ ބަންދުކުރަނީ",
+   "link": "https://mihaaru.com/world/163994",
+   "source": "Mihaaru",
+   "country": "Maldives",
+   "category": "Top stories",
+   "summary": "",
+   "image": null,
+   "published": "2026-12-21T00:55:27+00:00"
+  },
+  {
+   "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+   "source": "Al Jazeera",
+   "country": "World",
+   "category": "World",
+   "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+   "image": null,
+   "published": "2026-12-21T00:51:23+00:00",
+   "title_dv": "ހިޒްބުاللهގެ އިސްވެރިޔާ ނާއިމް ޤާސިމް ވިދާޅުވެފައިވަނީ އިސްރާއީލުން 10،000 މީހުން މަރާލާފައިވާ ކަމަށެވެ",
+   "summary_dv": "ހިޒްބުاللهގެ ލީޑަރު ނާއިމް ޤާސިމް ވިދާޅުވެފައިވަނީ ދެ އަހަރު ނުވަނީސް 10،000 މީހުން މަރުވެ މަދުވެގެން 30،000 މީހުން ޒަޚަމްވެފައެވެ."
+  },
+  {
+   "title": "ގާޒީ ބަލިކޮށް، 22 އަހަރުގެ ޔުންގް \"ބިގް ބޮސް 20\"ގެ ތަށި އުފުލާލައިފި",
+   "link": "https://mihaaru.com/entertainment/163999",
+   "source": "Mihaaru",
+   "country": "Maldives",
+   "category": "Top stories",
+   "summary": "",
+   "image": null,
+   "published": "2026-12-21T00:38:30+00:00"
+  },
+  {
+   "title": "އެމްޑީޕީގެ އަނގަ ބަންދުކުރަން އުޅެނީ ކާކު؟ ޗެއަރޕާސަންގެ މެސެޖުތަކުން މުޅި ޕާޓީ ހޫނުވެއްޖެ",
+   "link": "https://raajje.mv/195167",
+   "source": "Raajje.mv",
+   "country": "Maldives",
+   "category": "Top stories",
+   "summary": "",
+   "image": "https://dyncz33htw1ec.cloudfront.net/posts-thumbnails/e8f6eae4-c4f0-4176-b431-7bb9163efe69.png",
+   "published": "2026-12-21T00:38:18.997641+00:00"
+  },
+  {
+   "title": "\"ކްރިޝް\" ވަނީ ރިތިކްގެ ލެޔާ ގުޅިފައި: ރާކޭޝް ރޯޝަން",
+   "link": "https://mihaaru.com/entertainment/164000",
+   "source": "Mihaaru",
+   "country": "Maldives",
+   "category": "Top stories",
+   "summary": "",
+   "image": null,
+   "published": "2026-12-21T00:37:59+00:00"
+  },
+  {
+   "title": "Cyberattack targets Libya’s government websites, disrupts services",
+   "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+   "source": "Al Jazeera",
+   "country": "World",
+   "category": "World",
+   "summary": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
+   "image": null,
+   "published": "2026-12-21T00:37:47+00:00",
+   "title_dv": "ސައިބަރ އެޓޭކް އަމާޒުކޮށް ލީބިޔާގެ ސަރުކާރުގެ ވެބްސައިޓްތަކަށް، ޚިދުމަތްތަކަށް ބުރޫއަރާ",
+   "summary_dv": "ލީބިޔާގެ ސަރވަރތަކަށް ދިން ސައިބަރ ހަމަލާގެ އަސްލާއި ފުރިހަމަ އަސަރު އަދިވެސް ސާފު ނުވާތީ ޓެކްނިކަލް ޓީމުތަކުން ދަނީ ތަހުގީގު ކުރަމުންނެވެ."
+  },
+  {
+   "title": "How you can give your old Apple Watch a new purpose around your home",
+   "link": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
+   "source": "Engadget",
+   "country": "Tech",
+   "category": "Gadgets",
+   "summary": "Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.",
+   "image": "https://www.engadget.com/img/gallery/how-you-can-give-your-old-apple-watch-a-new-purpose-around-your-home/l-intro-1796841349.jpg",
+   "published": "2026-12-21T00:30:00+00:00",
+   "title_dv": "ގޭގެ ވަށައިގެން ތިމާގެ ކުރީގެ އެޕަލް ވޮޗަށް އާ މަގުސަދެއް ދޭނެ ގޮތް",
+   "summary_dv": "ދަބަހެއްގައި މުސްކުޅި އެޕަލް ވޮޗެއް ލިބިއްޖެތަ؟ ގޭތެރޭގައި މަސައްކަތް ކުރަން ފަސޭހަ ގޮތްތަކެއް ހުރިއިރު، އޭގެ އިތުރުން ފުރަތަމަ އެނގެން ޖެހޭ މަދު ލިމިޓްތަކެއް ވެސް ހުރެ އެވެ."
+  },
+  {
+   "title": "Gujarati bizman arrested in Europe after faking US robbery for wife's visa",
+   "link": "https://timesofindia.indiatimes.com/city/ahmedabad/visa-drama-guj-bizman-arrested-in-europe-after-faking-us-robbery/articleshow/136903954.cms",
+   "source": "Times of India",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "Gujarati businessman Chirag Khandavi was arrested at a European airport while fleeing the United States for India. He allegedly arranged a staged robbery at his Kentucky store to help his wife apply for a U visa. A…",
+   "image": "https://static.toiimg.com/photo/msid-136907837,imgsize-1748394.cms",
+   "published": "2026-12-21T00:24:00+00:00",
+   "title_dv": "އަނބިމީހާގެ ވިސާއަށް އެމެރިކާއިން ފޭރިގަނެގެން ފޭކްކޮށްގެން ޔޫރަޕުން ގުޖުރާތީ ބިޒްމަން ހައްޔަރުކޮށްފި އެވެ",
+   "summary_dv": "ގުޖުރާތުގެ ވިޔަފާރިވެރިޔާ ޗިރާގް ޚަންދާވީ އެމެރިކާއިން ފިލައިގެން އިންޑިއާއަށް ދާން އުޅެނިކޮށް ޔޫރަޕްގެ އެއާޕޯޓެއްގައި ހައްޔަރުކޮށްފި އެވެ. އޭނާ ވަނީ އޭނާގެ އަންހެނުން ޔޫ ވިސާއަށް އެދި ހުށަހެޅުމަށް އެހީތެރިވުމަށްޓަކައި އޭނާގެ ކެންޓަކީ ފިހާރައިން ސްޓޭޖް ފޭރިއެއް ހަމަޖައްސައިދީފަ އެވެ. އޭ..."
+  },
+  {
+   "title": "Underworld figure Mick Gatto charged with fraud, weapons offences",
+   "link": "https://www.abc.net.au/news/2026-12-21/mick-gatto-charged-with-fraud-weapons-offences/107523470",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "Victoria Police has charged self-described construction industry \"mediator and arbitrator\" Mick Gatto and his wife Cheryl with a series of offences.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/a24fd1add24a74c60a93224b754511b2?impolicy=wcms_crop_resize&cropH=3332&cropW=2499&xPos=1251&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T00:23:47+00:00",
+   "title_dv": "އަންޑަރވޯލްޑް ފިގަރ މިކް ގަޓޯގެ މައްޗަށް އުފުލާފައި ވަނީ މަކަރާއި ހީލަތާއި ހަތިޔާރުގެ ކުށުގެ ދައުވާ އެވެ",
+   "summary_dv": "ވިކްޓޯރިއާ ޕޮލިހުން ވަނީ އަމިއްލައަށް ކޮންސްޓްރަކްޝަން އިންޑަސްޓްރީގެ \"މެޑިއޭޓަރ އެންޑް އާބިޓްރޭޓަރު\" ކަމަށް ބުނާ މިކް ގަޓޯ އާއި އޭނާގެ އަންހެނުން ޗެރިލްގެ މައްޗަށް ސިލްސިލާ ކުށްތަކެއް އުފުލާފަ އެވެ."
+  },
+  {
+   "title": "Napoli held by Atalanta as pressure mounts on Allegri",
+   "link": "https://gulfnews.com/sport/football/napoli-held-by-atalanta-as-pressure-mounts-on-allegri-1.500790853",
+   "source": "Gulf News",
+   "country": "UAE",
+   "category": "Top stories",
+   "summary": "Napoli held by Atalanta as pressure mounts on Allegri",
+   "image": "https://media.assettype.com/gulfnews/2026-12-21/3b4c6dnt/Hojlund.png?w=280",
+   "published": "2026-12-21T00:21:15+00:00",
+   "title_dv": "އެލެގްރީއަށް ޕްރެޝަރު ބޮޑުވަމުން އަންނައިރު އެޓަލާންޓާގެ އަތުގައި އޮތް ނަޕޯލީ އެވެ",
+   "summary_dv": "އެލެގްރީއަށް ޕްރެޝަރު ބޮޑުވަމުން އަންނައިރު އެޓަލާންޓާގެ އަތުގައި އޮތް ނަޕޯލީ އެވެ"
+  },
+  {
+   "title": "US Senate passes export-control bill amid Nvidia concerns",
+   "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "source": "The Guardian",
+   "country": "World",
+   "category": "World",
+   "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack…",
+   "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=140&quality=85&auto=format&fit=max&s=7102d49f307366955474cc6e67f33602",
+   "published": "2026-12-21T00:19:42+00:00",
+   "title_dv": "އެންވީޑިއާގެ ކަންބޮޑުވުންތަކުގެ ތެރޭގައި އެމެރިކާގެ ސެނެޓުން އެކްސްޕޯޓް ކޮންޓްރޯލް ކުރުމުގެ ބިލް ފާސްކޮށްފި އެވެ",
+   "summary_dv": "އެމެރިކާގެ ކުރިއަރާފައިވާ ޗިޕްތައް ޗައިނާއަށް ލިބޭނެ ގޮތް ހުއްޓުވުމަށް ޕްރެޝަރު ބޮޑުވަމުން ދަނިކޮށް ގާނޫނު ހަދާ މަޖިލީހުގެ މެމްބަރުން ހައުސްއަށް ގާނޫނުތައް ފޮނުވައިފި އެމެރިކާގެ ސެނެޓުން އެކްސްޕޯޓް ކޮންޓްރޯލް ކުރުމުގެ ގާނޫނު ފާސްކުރީ އާދީއްތަ ދުވަހުގެ ވަގުތެއްގަ އެވެ."
+  },
+  {
+   "title": "Woman fatally stabbed in Melbourne's west",
+   "link": "https://www.abc.net.au/news/2026-12-21/woman-fatally-stabbed-in-st-albans-melbournes-west/107523230",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "Homicide detectives are investigating a fatal stabbing of a woman on a street in St Albans last night.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/9d7bbfba2387c200042077fc140362e2?impolicy=wcms_crop_resize&cropH=1080&cropW=810&xPos=555&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T00:18:44+00:00",
+   "title_dv": "މެލްބަންގެ ހުޅަނގުން އަންހެނަކު ވަޅިން ހަމަލާދީ މަރާލައިފި އެވެ",
+   "summary_dv": "ސެއިންޓް އަލްބަންސްގެ މަގެއްގައި ރޭ އަންހެނަކަށް ވަޅިން ހަމަލާދީ މަރާލި މައްސަލައެއް ހޮމިސައިޑް ޑިޓެކްޓިވުން ދަނީ ތަހުގީގު ކުރަމުންނެވެ."
+  },
+  {
+   "title": "Inside the dangerous missions to evacuate Ukraine's civilians",
+   "link": "https://www.abc.net.au/news/2026-12-21/inside-donbas-humanitarian-missions-under-russian-attack/107499410",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "In Ukraine's frontline cities and towns, humanitarian organisations are coming under \"constant attack\" from Russia's military.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/274f259c4090f081a7931937ce328378?impolicy=wcms_crop_resize&cropH=960&cropW=720&xPos=280&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T00:16:53+00:00",
+   "title_dv": "ޔޫކްރޭންގެ އާންމުން ނެރުމަށް ހިންގާ ނުރައްކާތެރި މިޝަންތަކުގެ ތެރޭގައި",
+   "summary_dv": "ޔޫކްރޭންގެ ފްރަންޓްލައިން ސިޓީތަކާއި ޓައުންތަކުގައި އިންސާނީ އެހީތެރިކަން ފޯރުކޮށްދޭ ޖަމިއްޔާތަކަށް ރަޝިޔާގެ އަސްކަރިއްޔާގެ \"ދާއިމީ ހަމަލާ\"ތަކެއް އަންނަނީ އަންނަމުންނެވެ."
+  },
+  {
+   "title": "8 popular '90s gadgets you can still experience today",
+   "link": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
+   "source": "Engadget",
+   "country": "Tech",
+   "category": "Gadgets",
+   "summary": "There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.",
+   "image": "https://www.engadget.com/img/gallery/8-popular-90s-gadgets-you-can-still-experience-today/l-intro-1797271722.jpg",
+   "published": "2026-12-21T00:15:00+00:00",
+   "title_dv": "މިއަދުވެސް ތަޖުރިބާ ކުރެވޭނެ 90 ގެ އަހަރުތަކުގެ މަޝްހޫރު 8 ގެޖެޓް",
+   "summary_dv": "90 ގެ އަހަރުތަކުގެ ޓެކް އަށް ވަރަށް ބޮޑަށް ނޮސްޓަލްޖިއާ ހުރި ނަމަވެސް އެއީ ހަމައެކަނި ސެންޓިމެންޓަލިޓީއެއް ނޫން - މިއީ ބްރޭކެއް ލިބިދާނެ އަދި ވަރަށް ބޭނުންވާ ކޮންމެވެސް ސާދާ ކަމެއް."
+  },
+  {
+   "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+   "link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "country": "World",
+   "category": "World",
+   "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+   "image": null,
+   "published": "2026-12-21T00:10:26+00:00",
+   "title_dv": "މަހާމީދު އަރަބިން ނައިޖަރުން ފިލައިގެން ނައިޖީރިއާއަށް ދާން އުޅެނީ ކީއްވެގެން ހެއްޔެވެ",
+   "summary_dv": "ނައިޖީރިއާގެ އިރުއުތުރުގައި ހިޔާވަހިކަން ހޯދަމުންދާ އާއިލާތަކުން ބުނަނީ އެމީހުންގެ ގެދޮރާއި ދިރިއުޅުން ދޫކޮށްލަން މަޖުބޫރުވި ކަމަށެވެ."
+  },
+  {
+   "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+   "source": "NPR",
+   "country": "USA",
+   "category": "Top stories",
+   "summary": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
+   "image": null,
+   "published": "2026-12-21T00:08:55+00:00",
+   "title_dv": "އެމެރިކާގެ ގިނަ ބަޔަކު އާ ޕޯލެއްގައި އޭއައި އަށް ބާކް ކުރަނީ؛ ޓިމޮތީ ޗަލަމެޓް އެމީހުންނާއެކު ހަމަ އެތަނުގައި އެބަހުއްޓެވެ",
+   "summary_dv": "އެކްޓަރު ވަނީ ސެޓަރޑޭ ނައިޓް ލައިވްގައި އޭއައި ގާޑްރޭލްސް އަށް އާދޭސްކޮށްފަ އެވެ. ހުކުރު ދުވަހު ވޮޝިންޓަން ޕޯސްޓް އިޕްސޯސް އިން ކުރި ސާވޭއަކުން ދައްކާ ގޮތުގައި އެމެރިކާގެ %70 މީހުން ގަބޫލުކުރާ ގޮތުގައި އޭއައި އިން ޤިޔާމަތުގެ ހާދިސާއަކަށް މަގުފަހިވެދާނެ އެވެ."
+  },
+  {
+   "title": "އެމްއެސްއެސްގެ ބޯޓު މާލެއަށް އައިތާ ހަފްތާއެއްވެއްޖެ، މިހާރު އޮތީ ފުރަން ތައްޔާރުވެފައި: ސަރުކާރު",
+   "link": "https://raajje.mv/195174",
+   "source": "Raajje.mv",
+   "country": "Maldives",
+   "category": "Top stories",
+   "summary": "",
+   "image": null,
+   "published": "2026-12-21T00:08:18.997661+00:00"
+  },
+  {
+   "title": "Live: Clayton dismissed in bizarre scenes as Black Caps hunt famous win",
+   "link": "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320",
+   "source": "ABC News AU",
+   "country": "Australia",
+   "category": "Top stories",
+   "summary": "Jack Clayton is the second Australian to fall on day five after an enormous lapse in judgement sees him out LBW with lunch fast approaching. Follow live.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/d4ecc45b737b0270bd49c0066384f595?impolicy=wcms_crop_resize&cropH=3376&cropW=2532&xPos=1538&yPos=0&width=862&height=1149",
+   "published": "2026-12-21T00:00:31+00:00",
+   "title_dv": "ލައިވް: ބްލެކް ކެޕްސް އިން މަޝްހޫރު މޮޅެއް ޝިކާރަ ކުރަމުން ދަނިކޮށް ބިޒީ މަންޒަރުތަކެއްގައި ކްލޭޓަން ވަކިކޮށްފި އެވެ",
+   "summary_dv": "ޖެކް ކްލޭޓަން އަކީ ފަސް ވަނަ ދުވަހު ވެއްޓުނު ދެވަނަ އޮސްޓްރޭލިއާ ކުޅުންތެރިޔާ އެވެ. ލައިވްކޮށް ފޮލޯ ކުރާށެވެ."
+  },
+  {
+   "title": "How to back up your Android phone files to a USB flash drive",
+   "link": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/",
+   "source": "Engadget",
+   "country": "Tech",
+   "category": "Gadgets",
+   "summary": "Here's where to find your photos, videos and downloads.",
+   "image": "https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg",
+   "published": "2026-12-21T00:00:00+00:00",
+   "title_dv": "އެންޑްރޮއިޑް ފޯނުގެ ފައިލްތައް ޔޫއެސްބީ ފްލެޝް ޑްރައިވަކަށް ބެކަޕް ކުރާނެ ގޮތް",
+   "summary_dv": "މިއީ ފޮޓޯތަކާއި ވީޑިއޯތަކާއި ޑައުންލޯޑްތައް ހޯދޭނެ ތަންތަނެވެ."
+  },
+  {
+   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "country": "World",
+   "category": "World",
+   "summary": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+   "image": null,
+   "published": "2026-12-21T00:00:00+00:00",
+   "title_dv": "އީރާން ހަނގުރާމަ ލައިވް: އެމެރިކާއިން ދަތިކުރުމުގެ ފިޔަވަޅުތައް އަޅާފައިވީ ނަމަވެސް އީރާނުގެ ރައްޔިތުން ކުޑަކަކޫ ނުޖަހާނެ ކަމަށް އަރާގްޗީ ވިދާޅުވެއްޖެއެވެ",
+   "summary_dv": "ޓޮޕް ޑިޕްލޮމެޓް މިހެން ވިދާޅުވެފައި މިވަނީ، ހޮރްމުޒް ސްޓްރޭޓްގައި އިތުރު ދެ ޓޭންކަރު މައިންތަކުގައި ޖެހި އަލިފާން ރޯވެފައިވާ ކަމަށް އީރާނުގެ ސިފައިން ބުނި ދަނޑިވަޅެއްގައެވެ."
+  },
+  {
+   "title": "Students narrowly escape university fire in Hama, Syria",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "country": "World",
+   "category": "World",
+   "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+   "image": null,
+   "published": "2026-12-20T23:46:22+00:00",
+   "title_dv": "ސީރިއާގެ ހަމާގައި ޔުނިވާސިޓީގެ އަލިފާނުގެ ހާދިސާތަކުން ދަރިވަރުން ހަނިކޮށް ސަލާމަތްވެއްޖެ އެވެ",
+   "summary_dv": "ސީރިއާގެ ހަމާގައި ހުންނަ ޔުނިވާސިޓީ ހައުސިން ކޮމްޕްލެކްސްއެއްގައި ރޯވި އަލިފާނުގެ ހާދިސާގައި ދަރިވަރުން ސަލާމަތްވި ހަލަބޮލިކަން ވީޑިއޯތަކުން ފެނެ އެވެ."
+  },
+  {
+   "title": "UKMTO reports projectile strike on bulk carrier in Strait of Hormuz, fire breaks out",
+   "link": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+   "source": "Gulf News",
+   "country": "UAE",
+   "category": "Top stories",
+   "summary": "",
+   "image": "https://media.assettype.com/gulfnews/2026-12-20/dtfj9oq3/Screenshot-2026-12-21-at-7.34.58-AM.png?w=280",
+   "published": "2026-12-20T23:46:20+00:00",
+   "title_dv": "ޔޫކޭއެމްޓީއޯ އިން ރިޕޯޓްކުރާ ގޮތުގައި ސްޓްރޭޓް އޮފް ހޮރްމުޒްގައި ބަލްކް ކެރިއާ އަށް ޕްރޮޖެކްޓައިލް ސްޓްރައިކް ކޮށްފައި، އަލިފާން ރޯވެއްޖެ އެވެ"
+  },
+  {
+   "title": "The year AI got better, and the backlash got worse",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "source": "The Verge",
+   "country": "Tech",
+   "category": "Gadgets",
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…",
+   "image": null,
+   "published": "2026-12-20T23:34:02+00:00"
+  },
+  {
+   "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+   "source": "Al Jazeera",
+   "country": "World",
+   "category": "World",
+   "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+   "image": null,
+   "published": "2026-12-20T23:32:15+00:00",
+   "title_dv": "ހިޒްބުاللهގެ މުޒާހަރާގައި ބަޑިޖަހައި މަރާލުމަށްފަހު ލުބުނާނުގެ ޕީއެމް ރިއެކްޓް ކުރައްވަނީ",
+   "summary_dv": "ލުބުނާނުގެ ބޮޑުވަޒީރު ނަވާފް ސަލާމް ގައުމީ އެއްބައިވަންތަކަމަށް ގޮވާލެއްވީ ބެއިރޫތުގައި ހިޒްބުاللهގެ ސަޕޯޓަރުންނަށް ބަޑިޖަހާފައި ވަނިކޮށެވެ."
+  },
+  {
+   "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+   "link": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+   "source": "Al Jazeera",
+   "country": "World",
+   "category": "World",
+   "summary": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+   "image": null,
+   "published": "2026-12-20T23:31:06+00:00",
+   "title_dv": "ބްރެޒިލްގެ ދެން ޚާރިޖީ ވަޒީރު ކަމަށް ލޫލާ އައްޔަން ކުރައްވަނީ ގާތް މުޝީރު އޮޑޯ ފަލޭރޯ އެވެ",
+   "summary_dv": "ބްރެޒިލްގެ ރައީސަށް އަލުން އިންތިހާބުވެވަޑައިގެން ކެބިނެޓްގެ އިތުރު ތިން މެންބަރުން އައްޔަން ކުރައްވައި، އެ އެންމެންނަކީ ވެސް މިހާރުގެ ވަޒީރުންނެވެ."
+  },
+  {
+   "title": "Which automakers are planning to use CarPlay Ultra?",
+   "link": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
+   "source": "Engadget",
+   "country": "Tech",
+   "category": "Gadgets",
+   "summary": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.",
+   "image": "https://www.engadget.com/img/gallery/which-automakers-are-planning-to-use-carplay-ultra/l-intro-1797015025.jpg",
+   "published": "2026-12-20T23:30:00+00:00",
+   "title_dv": "ކާޕްލޭ އަލްޓްރާ ބޭނުން ކުރަން ރާވަނީ ކޮން އޮޓޯ އުފެއްދުންތެރިންތަކެއް ހެއްޔެވެ؟",
+   "summary_dv": "އެސްޓަން މާޓިން އަކީ ކާޕްލޭ އަލްޓްރާ ބޭނުންކުރާ ފުރަތަމަ އަދި ހަމައެކަނި އޮޓޯ އުފައްދާ ކުންފުންޏެވެ."
+  },
+  {
+   "title": "Now Maldives makes a Chagos claim... based on a letter from 1560!",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSTJHdkJuejlIa3JIZ3pWRlVSb0JraEhJNXdNdnY0aUNQbjloWkQ2bmdMdlh3YTN1cE5hRHJ6SWZibkFpV0JteTJsVGpFS0QtM2pGT1VZNU1oOHYtUnF3LTd4QWRXVkZWY0pMX3d3TTBQRWJDZ216a1FycThzdXZXZEZTdVg3MzBQRUxfVERuemduSFlwOWRpMGh1VE1qUjZCcV9DNg?oc=5",
+   "source": "Daily Mail",
+   "country": "Maldives",
+   "category": "Top stories",
+   "summary": "",
+   "image": null,
+   "published": "2026-12-20T23:15:58+00:00",
+   "title_dv": "މިހާރު މޯލްޑިވްސް އިން ޗާގޯސް ކްލޭމް... 1560 ގެ ސިޓީއަކަށް ބިނާކޮށް!"
+  },
+  {
+   "title": "Retired octogenarian accountant enjoys second innings driving bobcats",
    "link": "https://www.abc.net.au/news/2026-12-21/golden-years-look-a-little-dustier-in-the-grain-harvest/107499008",
    "source": "ABC News AU",
    "country": "Australia",
    "category": "Top stories",
-   "summary": "The Perth man is working his fourth harvest season with Western Australia's biggest grain handler, the CBH Group.",
+   "summary": "A Perth man is working his fourth harvest season with Western Australia's biggest grain handler, the CBH Group.",
    "image": "https://live-production.wcms.abc-cdn.net.au/8926f44744259655acede5e5efe4f449?impolicy=wcms_crop_resize&cropH=1200&cropW=900&xPos=350&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T23:13:50+00:00"
+   "published": "2026-12-20T23:13:50+00:00",
+   "title_dv": "ރިޓަޔާޑް އޮކްޓޯޖެނަރިއަން އެކައުންޓެންޓަކަށް ދެވަނަ އިންނިންގްސްގައި ބޮބްކެޓް ދުއްވުމުގެ އުފާ ލިބެ އެވެ",
+   "summary_dv": "ޕާތުގެ މީހަކު އޭނާގެ ހަތަރު ވަނަ ހާރވޭސް ސީޒަން މަސައްކަތް ކުރަމުންދަނީ ހުޅަނގު އޮސްޓްރޭލިއާގެ އެންމެ ބޮޑު ދަނޑުވެރިކަމުގެ ދަނޑުވެރިކަން ކުރާ ކުންފުނި ސީބީއެޗް ގްރޫޕާ އެކުގަ އެވެ."
   },
   {
-   "title": "\"ކާނީގެ އެހީއަށް ލިބުނު ތަކެތި ބަހާނީ ރަށްރަށަށް\"",
-   "link": "https://sun.mv/232271",
-   "source": "Sun.mv",
+   "title": "End of the Academic Year and the Start of the Long Holiday",
+   "link": "https://edition.mv/gallery/3679",
+   "source": "Edition.mv",
    "country": "Maldives",
    "category": "Top stories",
    "summary": "",
-   "image": "https://d20joaeer27cgs.cloudfront.net/uploads/live_1797791096370nqk.png",
-   "published": "2026-12-20T23:12:52.123558+00:00"
-  },
-  {
-   "title": "Cyclists run riot in Oxford Street's new £150million 'pedestrian-only' zone: Data reveals 250 reckless riders a week are REFUSING to stop when confronted - with Sadiq Khan's dream of a 'greener,…",
-   "link": "https://www.dailymail.com/news/article-16379579/Cyclists-run-riot-Oxford-Streets-new-150million-pedestrian-zone-Data-reveals-250-reckless-riders-week-REFUSING-stop-confronted-Sadiq-Khans-dream-greener-safer-world-class-destination-fraught-danger.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "More than 250 reckless riders a week are ignoring requests to stop from Transport for London (TfL) enforcement officers as they ride through the new traffic-free section of the iconic shopping street.",
-   "image": "https://i.dailymail.com/1s/2026/12/18/17/104090525-0-The_plans_have_gone_ahead_despite_fears_from_residents_that_the_-a-9_1797613267655.jpg",
-   "published": "2026-12-20T23:08:19+00:00"
+   "image": null,
+   "published": "2026-12-20T23:08:18.446213+00:00",
+   "title_dv": "ދިރާސީ އަހަރު ނިމުމާއި ދިގު ޗުއްޓީ ފެށުން"
   },
   {
    "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
@@ -49,7 +969,9 @@
    "category": "World",
    "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and…",
    "image": "https://i.guim.co.uk/img/media/e44905997f5cadb38f09f93a87fc8f2f8d371861/74_0_4006_3207/master/4006.jpg?width=140&quality=85&auto=format&fit=max&s=b6a2b12afea94fdfae2d6bbc2e3d77ac",
-   "published": "2026-12-20T23:07:02+00:00"
+   "published": "2026-12-20T23:07:02+00:00",
+   "title_dv": "ޓްރަމްޕް ދައުވާ ކުރެއްވީ ލޭކް އޮންޓޭރިއޯގެ ނަން ‘ލޭކް އެމެރިކާ’ އަށް ބަދަލުކުރުމާ ގުޅިގެން ފިޓް އޮފް ޕިކޭ އެވެ",
+   "summary_dv": "ނިއުޔޯކުގެ އުތުރު ސަރަހައްދުގެ ސަރުކާރުތަކުން އިންޑިޖެންސް އިން އުފެދިފައިވާ ނަން އުކާލުމާ ‘ކުދިކުދި، ޤާނޫނާ ޚިލާފު’ ކަމަށް ބުނާ ގޮތާ ދެކޮޅު ހަދައެވެ."
   },
   {
    "title": "Mbappe shines with brace as Real Madrid triumphs 3-0 over Deportivo",
@@ -59,17 +981,9 @@
    "category": "Top stories",
    "summary": "Mbappé double secures Real Madrid win at Depor",
    "image": "https://media.assettype.com/gulfnews/2026-12-20/t8dfcvbu/newsml_afp_com_20261220T214610Z_doc_e3428r3.jpeg?w=280",
-   "published": "2026-12-20T23:03:12+00:00"
-  },
-  {
-   "title": "Rogue Republican Thomas Massie says he's 'speculating' that there's a Melania Trump bombshell in Epstein files after first lady challenged him to find evidence to back up his 'baseless lies'",
-   "link": "https://www.dailymail.com/news/article-16383877/Rogue-Republican-Thomas-Massie-speculating-Melania-Trump-Epstein-files.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "Outgoing Republican Congressman Thomas Massie made an uncomfortable admission about First Lady Melania Trump, and attacks that he has thrown her way relating to Jeffery Epstein.",
-   "image": "https://i.dailymail.com/1s/2026/12/20/18/113197385-0-image-m-10_1797791924588.jpg",
-   "published": "2026-12-20T23:03:05+00:00"
+   "published": "2026-12-20T23:03:12+00:00",
+   "title_dv": "ޑިޕޯޓިވޯ އަތުން 3-0 އިން ރެއާލް މެޑްރިޑް މޮޅުވުމުން އެމްބާޕޭ ބްރޭސް އާއި އެކު ވިދާލައެވެ",
+   "summary_dv": "އެމްބާޕޭ ޑަބަލް އިން ރެއާލް މެޑްރިޑް ޑިޕޯރ އަތުން މޮޅުވެއްޖެއެވެ"
   },
   {
    "title": "Why Windows updates take so long (and how to make the next one faster)",
@@ -79,27 +993,9 @@
    "category": "Gadgets",
    "summary": "Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.",
    "image": "https://www.engadget.com/img/gallery/why-windows-updates-take-so-long-and-how-to-make-the-next-one-faster/l-intro-1797011491.jpg",
-   "published": "2026-12-20T23:00:00+00:00"
-  },
-  {
-   "title": "Strictly host Johannes Radebe has to be dragged off the stage by pals as Tabby Stoecker and Mark Karmalita celebrate their win with wild afterparty",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16383545/Strictly-Johannes-Radebe-dragged-stage-Tabby-Stoecker-Mark-Karmalita-afterparty.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "The dancer wrapped his debut season as the new presenter of the BBC show alongside Emma Willis and Josh Widdicombe, with the trio earning a mixed reception from viewers.",
-   "image": "https://i.dailymail.com/1s/2026/12/20/15/113195765-0-image-a-1_1797781764102.jpg",
-   "published": "2026-12-20T22:58:59+00:00"
-  },
-  {
-   "title": "އިންނަމާދޫގައި ފުޓްސެލް މެޗަކަށްފަހު މާރާމާރީއެއް",
-   "link": "https://sun.mv/232277",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://d20joaeer27cgs.cloudfront.net/uploads/live_179779364651mMdY.jpg",
-   "published": "2026-12-20T22:57:52.123561+00:00"
+   "published": "2026-12-20T23:00:00+00:00",
+   "title_dv": "ވިންޑޯޒް އަޕްޑޭޓްތަކަށް އެހާ ގިނަ ވަގުތު ނަގާ ސަބަބު (އަދި ދެން އަންނަ އަޕްޑޭޓް އަވަސް ކުރާނެ ގޮތް)",
+   "summary_dv": "ވިންޑޯޒް އަޕްޑޭޓްތަކުގެ ސަބަބުން މަސައްކަތު ދުވަސް މެދުކެނޑިގެން ވަރުބަލިވެއްޖެތަ؟ ސެޓިންގްސް އޮޕްޓިމައިޒް ކުރާނެ ގޮތާއި، ރީސްޓާޓް ޝެޑިއުލް ކުރާނެ ގޮތާއި، ޑައުންލޯޑް ކުރާ ވަގުތު އަވަސް ކުރާނެ ގޮތް ދަސްކޮށްލައްވާށެވެ."
   },
   {
    "title": "Hormuz mine claims: Is Iran using fear to control global oil shipping?",
@@ -109,61 +1005,8 @@
    "category": "Top stories",
    "summary": "",
    "image": "https://media.assettype.com/gulfnews/2026-12-15/sfn7l9d4/newsml_afp_com_20261215T150656Z_doc_e2kp3hb.jpeg?w=280",
-   "published": "2026-12-20T22:57:30+00:00"
-  },
-  {
-   "title": "Strictly viewers baffled as hosts, judges and dancers all break down in tears as drama-plagued series ends with an over-wrought finale",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16383345/Strictly-viewers-baffled-hosts-judges-dancers-break-tears-drama-plagued-series-ends-wrought-finale.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "Strictly Come Dancing 2026 drew to an emotional close on Saturday night, ending the watershed year for the BBC show.",
-   "image": "https://i.dailymail.com/1s/2026/12/20/09/113191801-0-image-a-13_1797758733384.jpg",
-   "published": "2026-12-20T22:47:40+00:00"
-  },
-  {
-   "title": "The terrifying potential for destruction of Putin's Satan 2 nuke: Russia's apocalypse superweapon with 15 warheads is put on combat duty",
-   "link": "https://www.dailymail.com/news/article-16370857/The-terrifying-potential-destruction-Putins-Satan-2-nuke-Russias-apocalypse-superweapon-15-warheads-combat-duty.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "Known to NATO as Satan II, it weighs more than 200 tonnes and can 'carry up to 15 independently targeted nuclear warheads', each capable of striking a different city.",
-   "image": "https://i.dailymail.com/1s/2026/12/18/15/113100707-0-image-a-16_1797607507925.jpg",
-   "published": "2026-12-20T22:47:19+00:00"
-  },
-  {
-   "title": "Ukraine strikes Putin's prized £3billion Crimea bridge in another attack as more than 200 drones and missiles batter pivotal crossing",
-   "link": "https://www.dailymail.com/news/article-16383407/Ukraine-strikes-Putins-prized-3billion-Crimea-bridge-attack-200-drones-missiles-batter-pivotal-crossing.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "More than 200 drones and missiles thundered down on the vital £3billion Crimean Bridge overnight, the main 12-mile lifeline between Russia and the annexed Black Sea peninsula.",
-   "image": "https://i.dailymail.com/1s/2026/12/20/12/113162441-0-Damage_is_seen_to_the_bridge_after_an_attack_in_November_collaps-a-26_1797768101508.jpg",
-   "published": "2026-12-20T22:46:33+00:00",
-   "title_dv": "ޔޫކްރޭނުން ޕޫޓިންގެ އަގުހުރި ތިން ބިލިއަން ޕައުންޑްގެ ކްރައިމިއާ ބްރިޖަށް އަނެއްކާވެސް ހަމަލާއެއް ދީފި އެވެ",
-   "summary_dv": "ރަޝިޔާ އާއި ގުޅިފައިވާ ކަޅު ކަނޑުގެ ޕެނިންސުލާއާ ދެމެދު 12 މޭލު ދިގު ލައިފްލައިން ކަމަށްވާ 3 ބިލިއަން ޕައުންޑްގެ މުހިންމު ކްރައިމިއަން ބްރިޖުގައި 200 އަށް ވުރެ ގިނަ ޑްރޯން އާއި މިސައިލް ރޭގަނޑުގެ ތެރޭގައި ގުގުމާލި އެވެ."
-  },
-  {
-   "title": "ޕޮލިސް ޝިޔާމްގެ މައްސަލަ ސުޕްރީމް ކޯޓުގައި ފަށަނީ",
-   "link": "https://sun.mv/232266",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://d20joaeer27cgs.cloudfront.net/uploads/live_179777709334Coju.jpg",
-   "published": "2026-12-20T22:42:52.123564+00:00"
-  },
-  {
-   "title": "Eamonn Holmes' girlfriend Katie Alexander heads out on coffee run as it's revealed late TV star had secretly proposed and was planning on giving her 'the perfect ring'",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16383825/Eamonn-Holmes-girlfriend-Katie-Alexander-coffee-run-secretly-proposed-perfect-ring.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "The 45-year-old flew to Belfast last week to visit the presenter's grave, after she decided not to attend his funeral, instead she watched the service on a live stream at her home in Yorkshire.",
-   "image": "https://i.dailymail.com/1s/2026/12/20/17/113196701-0-image-a-1_1797786437904.jpg",
-   "published": "2026-12-20T22:39:08+00:00",
-   "title_dv": "އީމަން ހޯމްސްގެ ލޯބިވެރިޔާ ކޭޓީ އެލެގްޒެންޑަރ ކޮފީ ރަން އަށް ނިކުންނައިރު، މަރުވެފައިވާ ޓީވީ ތަރި ސިއްރުން ޕްރޮޕޯސްކޮށް، އޭނާއަށް 'ފުރިހަމަ އަނގޮޓި' ދިނުމަށް ރާވާފައިވާކަން ހާމަވެއްޖެ އެވެ.",
-   "summary_dv": "އުމުރުން 45 އަހަރުގެ ޕްރެޒެންޓަރުގެ ގަބުރަށް ޒިޔާރަތް ކުރުމަށް މިދިޔަ ހަފްތާގައި ބެލްފާސްޓަށް ފުރީ، އޭނާގެ ޖަނާޒާގައި ބައިވެރި ނުވުމަށް ނިންމުމުން، އޭގެ ބަދަލުގައި ޔޯކްޝަޔަރގައި ހުންނަ އޭނާގެ ގެއިން ލައިވް ސްޓްރީމްގައި ޚިދުމަތް ބަލާފައިވެ އެވެ."
+   "published": "2026-12-20T22:57:30+00:00",
+   "title_dv": "ހޮރްމުޒް މައިން ބުނާ ގޮތުގައި: ދުނިޔޭގެ ތެލުގެ ޝިޕިން ކޮންޓްރޯލް ކުރުމަށް އީރާނުން ބިރުވެރިކަން ބޭނުން ކުރަނީ ހެއްޔެވެ؟"
   },
   {
    "title": "Farmer who is 'not the best swimmer' becomes first to conquer Darling River",
@@ -173,27 +1016,20 @@
    "category": "Top stories",
    "summary": "Victorian farmer Scott Gladman was greeted by friends and family as he became the first person to swim the length of the Darling River, raising funds for MND and Parkinson's.",
    "image": "https://live-production.wcms.abc-cdn.net.au/d35b003972fe1b0b837ebff253aeaf31?impolicy=wcms_crop_resize&cropH=3072&cropW=2304&xPos=1330&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T22:39:07+00:00"
+   "published": "2026-12-20T22:39:07+00:00",
+   "title_dv": "'އެންމެ މޮޅު ފެތުންތެރިޔާ ނޫން' ދަނޑުވެރިއަކަށް ވެގެން ދަނީ ޑާލިން ރިވަރ ފަތަހަކުރާ ފުރަތަމަ މީހަކަށެވެ",
+   "summary_dv": "ވިކްޓޯރިއާގެ ދަނޑުވެރިޔާ ސްކޮޓް ގްލެޑްމަން އަކީ އެމްއެންޑީ އާއި ޕާކިންސަންސް އަށް ފައިސާ ހޯދައިގެން ޑާލިން ކޯރުގެ ދިގުމިނަށް ފަތަން ފުރަތަމަ މީހާ ކަމަށް ވުމުން ރައްޓެހިންނާއި އާއިލާއިން ސަލާމް ކުރި އެވެ."
   },
   {
-   "title": "US Senate passes sweeping bill to tighten chip exports to China amid Nvidia scrutiny",
-   "link": "https://timesofindia.indiatimes.com/world/us/us-senate-passes-sweeping-bill-to-tighten-chip-exports-to-china-amid-nvidia-scrutiny/articleshow/136906971.cms",
-   "source": "Times of India",
-   "country": "India",
+   "title": "BML launches promo with MVR 150,000 grand prize",
+   "link": "https://edition.mv/business/56664",
+   "source": "Edition.mv",
+   "country": "Maldives",
    "category": "Top stories",
-   "summary": "A new Senate-approved package aims to curb China’s access to advanced chips by tightening export oversight and urging US allies to restrict sales of semiconductor-making equipment. The legislation calls for shipment…",
-   "image": "https://static.toiimg.com/photo/msid-136906983,imgsize-187302.cms",
-   "published": "2026-12-20T22:37:51+00:00"
-  },
-  {
-   "title": "Greaves's stunning comeback equals best world championship result by female",
-   "link": "https://www.abc.net.au/news/2026-12-21/beau-greaves-defeats-gabriel-clemens-pdc-world-darts-champ/107522924",
-   "source": "ABC News AU",
-   "country": "Australia",
-   "category": "Top stories",
-   "summary": "Rising darts star Beau Greaves has produced a stunning comeback to win her second-round match at the PDC World Darts Championship, equalling the best result from a female at the marquee event.",
-   "image": "https://live-production.wcms.abc-cdn.net.au/b0be6fb481c290cee81ec1ba44f7d430?impolicy=wcms_crop_resize&cropH=3308&cropW=2481&xPos=1260&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T22:34:01+00:00"
+   "summary": "",
+   "image": "https://edition.mv/cdn-cgi/image/width=719,height=464,fit=cover,format=webp/https://images.mihaaru.com/photos/2026/12/17/453713_3_f237457daf33e4829762599668cea6b1db5f84a3_large.jpeg",
+   "published": "2026-12-20T22:38:18.446235+00:00",
+   "title_dv": "އެމްވީއާރު 150،000 ގެ ބޮޑު އިނާމާއެކު ބީއެމްއެލް އިން ޕްރޮމޯ ލޯންޗުކޮށްފި އެވެ"
   },
   {
    "title": "Deals: Samsung Galaxy S26 Ultra and Z Flip8 are on sale, Apple AirPods Max 2 are 27% off",
@@ -203,7 +1039,9 @@
    "category": "Phones",
    "summary": "Last week, we featured a Galaxy S26 offer at $705 for a 12/256GB unit. It was a good deal, but a short-lived one – Walmart is already out of stock, Amazon has units but is asking $850 for them, while Samsung.com’s price…",
    "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-us-18/-184x111/gsmarena_us1.jpg",
-   "published": "2026-12-20T22:31:02+00:00"
+   "published": "2026-12-20T22:31:02+00:00",
+   "title_dv": "ޑީލްސް: ސެމްސަންގް ގެލެކްސީ އެސް26 އަލްޓްރާ އަދި ޒެޑް ފްލިޕް8 ވިއްކަމުން އަންނައިރު، އެޕަލް އެއާޕޮޑްސް މެކްސް 2 އަށް %27 ޑިސްކައުންޓް ލިބެއެވެ",
+   "summary_dv": "މިދިޔަ ހަފްތާގައި އަޅުގަނޑުމެން ގެނެސްދިނީ 12/256ޖީބީ ޔުނިޓަކަށް 705 ޑޮލަރަށް ގެލެކްސީ އެސް26 ގެ އޮފާއެކެވެ. އެއީ ރަނގަޅު ޑީލެއް ނަމަވެސް ކުރު މުއްދަތެއްގެ ޑީލެއް – ވޯލްމާޓްގެ ސްޓޮކް މިހާރުވެސް ހުސްވެފައިވާއިރު، އެމެޒޯނުން ޔުނިޓްތައް ހުރި ނަމަވެސް އެކަމަށް 850 ޑޮލަރު އެދެމުންދާއިރު، ސެމްސަންގް ޑޮޓްކޮމްގެ އަގު..."
   },
   {
    "title": "'Absolute devastation' as victims of Derry house fire named",
@@ -225,17 +1063,9 @@
    "category": "Gadgets",
    "summary": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
    "image": "https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg",
-   "published": "2026-12-20T22:30:00+00:00"
-  },
-  {
-   "title": "Lockheed offers India C-130J production line, tech transfer",
-   "link": "https://timesofindia.indiatimes.com/defence/news/lockheed-offers-india-c-130j-production-line-tech-transfer/articleshow/136904507.cms",
-   "source": "Times of India",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "Lockheed Martin has offered India domestic C-130J-30 production, technology transfers, and a role as an export hub. The proposal accompanies its bid for a 60-aircraft medium transport contract worth Rs 1 lakh crore. The…",
-   "image": "https://static.toiimg.com/photo/msid-136907110,imgsize-324796.cms",
-   "published": "2026-12-20T22:29:51+00:00"
+   "published": "2026-12-20T22:30:00+00:00",
+   "title_dv": "ޓެސްލާގެ ސައިބަރޓްރަކްގެ އުފެއްދުންތެރިކަން ދަށްވި ނަމަވެސް ބޭނުންކޮށްފައިވާ މާކެޓުގައި ތައްޔާރުވަމުން އަންނަ ކަމަށް ވެސް ބުންޏެވެ",
+   "summary_dv": "ޚިޔާލުތަފާތުވުން ބޮޑު ޓެސްލާ ސައިބަރޓްރަކްގެ ދުވަސްވަރު ގުނާލެވިދާނެ ނަމަވެސް ބޭނުންކޮށްފައިވާ ގަންނަ ފަރާތްތަކުން ދަނީ ބާޒާރުގައި ހުރި އެހެން ޕިކަޕަކަށް ވުރެ އަވަހަށް އެ ޓްރަކްތައް ސްނެޕް ކުރަމުންނެވެ."
   },
   {
    "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
@@ -245,27 +1075,9 @@
    "category": "World",
    "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
    "image": null,
-   "published": "2026-12-20T22:28:58+00:00"
-  },
-  {
-   "title": "2018ގެ އެކްސިޑެންޓުގައި މީހަކު މަރުވުން: ކުށް ސާބިތުވެއްޖެ",
-   "link": "https://sun.mv/232265",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T22:27:52.123566+00:00"
-  },
-  {
-   "title": "Royal Variety Performance is lauded as a 'welcome break from soaps and quizzes' by viewers as host Jason Manford pokes fun at Number 10 North and quips 'Buckingham Palace will be next'",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16384051/Royal-Variety-Performance-lauded-viewers-Jason-Manford.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "King Charles and Queen Camilla were among the big names in attendance for the annual event at London's Royal Albert Hall, which featured stars including James Blunt, Steps and Andrea Bocelli.",
-   "image": "https://i.dailymail.com/1s/2026/12/20/21/113199757-0-image-a-4_1797803703726.jpg",
-   "published": "2026-12-20T22:27:17+00:00"
+   "published": "2026-12-20T22:28:58+00:00",
+   "title_dv": "އިންޑިއާގެ މައިން ގޮވުމުގައި މަރުވި މީހުންގެ އަދަދު 50 އަށް އަރައިފި އެވެ",
+   "summary_dv": "ހުޅަނގު ބެންގަލްގައި ކޯލް މައިން ގޮވިތާ ހަފްތާއެއް ފަހުން ގެއްލިގެން ހޯދަމުންދާ މައިން ކުރާ މީހުންގެ އާއިލާތަކަށް އެންމެ ގޯސް ހާލަތަށް ތައްޔާރުވުމަށް ކަމާބެހޭ ފަރާތްތަކުން އިލްތިމާސް ކުރި އެވެ."
   },
   {
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -280,64 +1092,27 @@
    "summary_dv": "ބްރިޖު ހުރަސްކޮށް ދޭ ހިދުމަތްތައް މެދުކަނޑާލާފައި ވަނީ އޮފިޝަލުން ސްޓްރަކްޗާއަށް ގެއްލުން ހުރިތޯ ބަލާ ފާސްކުރަމުންނެވެ."
   },
   {
-   "title": "SA braces for record temperatures, total fire bans",
-   "link": "https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708",
-   "source": "ABC News AU",
-   "country": "Australia",
-   "category": "Top stories",
-   "summary": "South Australians will endure hot days and warm nights leading up to Christmas, with Adelaide expecting to reach its highest temperature since January.",
-   "image": "https://live-production.wcms.abc-cdn.net.au/45ce8497024bd15dd576c6de82b9bfb5?impolicy=wcms_crop_resize&cropH=834&cropW=626&xPos=307&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T22:18:29+00:00"
-  },
-  {
-   "title": "Two million viewers waltz away from Strictly: Presenting shakeup fails to deliver ratings revival as 2026 finale attracts lowest-ever audience numbers",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16383667/Strictlys-presenting-shakeup-fails-deliver-ratings-revival-2026-finale-attracts-lowest-audience-numbers-BBC.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "Strictly Come Dancing has been plunged into a fresh crisis after the audience for the season finale shrank by nearly two million to produce the show's lowest-ever final audience.",
-   "image": "https://i.dailymail.com/1s/2026/12/20/14/113194797-0-image-m-12_1797776664350.jpg",
-   "published": "2026-12-20T22:17:59+00:00"
-  },
-  {
-   "title": "ސްޓެލްކޯގެ މުވައްޒަފުންގެ އަދަދު 8000 އިން މައްޗަށް",
-   "link": "https://sun.mv/232262",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T22:12:52.123568+00:00"
-  },
-  {
    "title": "Rubio says Strait of Hormuz '80% restored', credits Trump and US military",
    "link": "https://gulfnews.com/world/mena/rubio-says-strait-of-hormuz-80-restored-credits-trump-and-us-military-1.500789084",
    "source": "Gulf News",
    "country": "UAE",
    "category": "Top stories",
    "summary": "At least 200 ship attacks in Hormuz since start of war: AFP tally",
-   "image": "https://media.assettype.com/gulfnews/2026-11-22/g7bwmcqm/Hormuz.jpg?w=280",
-   "published": "2026-12-20T22:09:00+00:00"
+   "image": "https://media.assettype.com/gulfnews/2026-12-20/limlpoax/Marco-Rubio-HOrmuz.jpg?w=280",
+   "published": "2026-12-20T22:09:00+00:00",
+   "title_dv": "ރޫބިއޯ ބުނާ ގޮތުގައި ސްޓްރޭޓް އޮފް ހޯރމުޒް '80% ރިސްޓޯރޑް'، ކްރެޑިޓް ޓްރަމްޕާއި އެމެރިކާގެ އަސްކަރިއްޔާއަށް",
+   "summary_dv": "ހަނގުރާމަ ފެށުނު ފަހުން ހޮރްމުޒްގައި މަދުވެގެން 200 ބޯޓަކަށް ހަމަލާ ދީފައިވޭ: އޭއެފްޕީގެ އަދަދު"
   },
   {
-   "title": "Remote drug seizures spike as police crack down on suppliers",
-   "link": "https://www.abc.net.au/news/2026-12-21/illicit-drug-seizures-spike-broome-wa-north/107506976",
-   "source": "ABC News AU",
-   "country": "Australia",
+   "title": "MTCC completes 143 requests from 89 islands after Cyclone",
+   "link": "https://edition.mv/business/56619",
+   "source": "Edition.mv",
+   "country": "Maldives",
    "category": "Top stories",
-   "summary": "After seizing methylamphetamine and cocaine worth almost half a million dollars from a Broome property, police are putting those supplying the illicit drugs under increasing scrutiny.",
-   "image": "https://live-production.wcms.abc-cdn.net.au/00ecdff030b9fc1ce802438c4fa1d08e?impolicy=wcms_crop_resize&cropH=540&cropW=405&xPos=335&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T22:03:33+00:00"
-  },
-  {
-   "title": "Want to know where your festive parcels are...? NICK FAGGE spent two weeks undercover as a Royal Mail postman and found the nightmare before Christmas",
-   "link": "https://www.dailymail.com/news/article-16377809/Unfortunately-massive-nightmare-Moment-Royal-Mails-ENTIRE-sorting-crashes-sparking-piles-parcels-chaos-delays-millions-Christmas-gifts.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "The Daily Mail sent an undercover reporter to work for the Royal Mail to investigate exactly what is going wrong with the UK's postal service.",
-   "image": "https://i.dailymail.com/1s/2026/12/18/15/113165961-0-The_Mail_sent_a_reporter_to_work_in_a_Royal_Mail_depot_to_invest-a-1_1797609118075.jpg",
-   "published": "2026-12-20T22:01:35+00:00"
+   "summary": "",
+   "image": "https://edition.mv/cdn-cgi/image/width=270,height=174,fit=cover,format=webp/https://images.mihaaru.com/photos/2026/12/15/453564_3_0a2981226d4d60544d7bf96a1f0cc12fb0254432_large.jpeg",
+   "published": "2026-12-20T22:08:18.446255+00:00",
+   "title_dv": "ސައިކްލޯން އަށް ފަހު 89 ޖަޒީރާއަކުން 143 ރިކުއެސްޓް އެމްޓީސީސީން ފުރިހަމަކޮށްފި އެވެ"
   },
   {
    "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico",
@@ -347,7 +1122,9 @@
    "category": "Discoveries",
    "summary": "An SMU-led research team has more than doubled the number of earthquakes detected in a seismically active zone north of Puerto Rico and the Virgin Islands by combining several existing machine learning tools. Many of…",
    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/puerto-rico-trench.jpg",
-   "published": "2026-12-20T22:00:02+00:00"
+   "published": "2026-12-20T22:00:02+00:00",
+   "title_dv": "މެޝިން ލާނިން އިން ޕުއެރްޓޯ ރީކޯގެ ކަނޑުގެ އައްސޭރީގައި ކުރިން ފާހަގަ ނުކުރެވި ހުރި އެތައް ހާސް ބިންހެލުންތަކެއް ފެނިއްޖެ އެވެ",
+   "summary_dv": "އެސްއެމްޔޫ އިސްވެ އޮވެ އުފައްދާފައިވާ ރިސާޗް ޓީމަކުން މިހާރު ހުރި ބައެއް މެޝިން ލާނިން ޓޫލްތައް އެއްކޮށްލައިގެން ޕުއެރްޓޯ ރީކޯ އާއި ވާޖިން އައިލެންޑްސްގެ އުތުރުގައި ސެއިސްމިކް އެކްޓިވް ޒޯނަކަށް ފެންނަ ބިންހެލުންތަކުގެ އަދަދު ދެގުނައަށް ވުރެ އިތުރުކޮށްފި އެވެ. ގިނަ ބަޔަކު..."
   },
   {
    "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
@@ -357,59 +1134,20 @@
    "category": "Gadgets",
    "summary": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
    "image": "https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg",
-   "published": "2026-12-20T22:00:00+00:00"
+   "published": "2026-12-20T22:00:00+00:00",
+   "title_dv": "އައިއޯއެސް އިން ތިބާގެ އެއައި އެޑިޓްކޮށްފައިވާ ފޮޓޯތަކުގައި ނުފެންނަ ވޯޓަރމާކެއް ފޮރުވަނީ ކީއްވެގެން ހެއްޔެވެ؟",
+   "summary_dv": "އެޕަލްގެ އެއައި ފޮޓޯ ޓޫލްސް އިން ކުދިކުދި އެޑިޓްތަކަށް ފަހު ވެސް ތިބާގެ ތަސްވީރުތަކުގައި ނުފެންނަ ނިޝާނެއް ދޫކޮށްލަމުންދާ ކަމަށް ވެދާނެ އެވެ. މިއީ އޭގެ މާނައަކީ ކޮބައިކަމާއި އެކަން ހޯދިދާނެ ގޮތެވެ."
   },
   {
-   "title": "In 1863, Lincoln's 10-year-old son reportedly saved a turkey from Christmas dinner",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-white-house-turkey-named-jack-was-reportedly-saved-from-christmas-dinner-after-abraham-lincolns-10-year-old-son-pleaded-for-its-life-in-1863/articleshow/136843259.cms",
-   "source": "Times of India",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://static.toiimg.com/photo/msid-136845199,imgsize-466540.cms",
-   "published": "2026-12-20T22:00:00+00:00"
-  },
-  {
-   "title": "Georgia Toffolo is pregnant! Made In Chelsea star reveals she's expecting her first child with husband James Watt after sharing their year-long struggle to conceive",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16383959/Georgia-Toffolo-pregnant-husband-James-Watt-struggle-conceive.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "The former Made In Chelsea star, 32, shared the happy news in a post on Instagram, after sharing with her followers their emotional journey to conceive for the first time.",
-   "image": "https://i.dailymail.com/1s/2026/12/20/21/113199707-0-image-a-45_1797803498483.jpg",
-   "published": "2026-12-20T21:59:58+00:00",
-   "title_dv": "ޖޯޖިއާ ޓޮފޮލޯ ބަނޑުބޮޑު! މެޑް އިން ޗެލްސީގެ ތަރި ފިރިމީހާ ޖޭމްސް ވޮޓް އާއި އެކު ފުރަތަމަ ދަރިއަކު ލިބޭނެ ކަމަށް އުންމީދު ކުރާ ކަމަށް ބުނެފި އެވެ",
-   "summary_dv": "މެޑް އިން ޗެލްސީގެ ކުރީގެ ތަރި، 32، އިންސްޓަގްރާމްގައި ކުރި ޕޯސްޓެއްގައި މި އުފާވެރި ޚަބަރު ހިއްސާކުރީ، ފުރަތަމަ ފަހަރަށް ބަލިވެ އިނުމަށް ކުރި ޖަޒުބާތީ ދަތުރު ފޮލޯވަރުންނާ ހިއްސާކުރުމަށް ފަހު އެވެ."
-  },
-  {
-   "title": "Flights cancelled as QantasLink pilots strike ahead of Christmas",
-   "link": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
-   "source": "ABC News AU",
-   "country": "Australia",
-   "category": "Top stories",
-   "summary": "More than 30 flights through major Australian cities are cancelled as hundreds of QantasLink pilots walk off the job.",
-   "image": "https://live-production.wcms.abc-cdn.net.au/379a1aed3e6bc3039888eae3b1155d11?impolicy=wcms_crop_resize&cropH=1252&cropW=939&xPos=555&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T21:59:51+00:00"
-  },
-  {
-   "title": "ލަންކާ މަތީގައި އޮތް ކޮޅިގަނޑުގެ އަސަރު ރާއްޖެއަށް",
-   "link": "https://sun.mv/232261",
-   "source": "Sun.mv",
+   "title": "Newcastle run riot after Brentford's Kelleher sees red",
+   "link": "https://edition.mv/sports/56718",
+   "source": "Edition.mv",
    "country": "Maldives",
    "category": "Top stories",
    "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T21:57:52.123569+00:00"
-  },
-  {
-   "title": "Live: Rally against promised axing of Treaty as Victorian parliament returns",
-   "link": "https://www.abc.net.au/news/2026-12-21/victoria-parliament-treaty-rally-live-updates-blog/107521738",
-   "source": "ABC News AU",
-   "country": "Australia",
-   "category": "Top stories",
-   "summary": "Thousands of Victorians are expected to rally in protest of the Wilson government's decision to repeal Australia's first Treaty.",
-   "image": "https://live-production.wcms.abc-cdn.net.au/f9632b9c94a199cbbc53c6212315a8ed?impolicy=wcms_crop_resize&cropH=1079&cropW=809&xPos=555&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T21:51:55+00:00"
+   "image": "https://edition.mv/cdn-cgi/image/width=719,height=464,fit=cover,format=webp/https://images.mihaaru.com/photos/2026/12/19/453771_3_b850c069ee86c30298463091fa6b597eafbbe916_large.jpg",
+   "published": "2026-12-20T21:53:18.446258+00:00",
+   "title_dv": "ބްރެންޓްފޯޑްގެ ކެލެހެއާ އަށް ރަތްކުލަ ފެނުމުން ނިއުކާސަލް އިން ހަމަނުޖެހުން ހިންގަ އެވެ"
   },
   {
    "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -419,59 +1157,41 @@
    "category": "Tech",
    "summary": "\"If it replaces human creativity, then there's a problem.\"",
    "image": null,
-   "published": "2026-12-20T21:48:42+00:00"
+   "published": "2026-12-20T21:48:42+00:00",
+   "title_dv": "‘ޑޫން’ ގެ ޑައިރެކްޓަރު ބުނަނީ ‘ފިލްމުގައި އޭއައިއެއް ނެތް’",
+   "summary_dv": "\"އެއީ އިންސާނާގެ އުފެއްދުންތެރިކަމުގެ ބަދަލުގައި ކުރާ ކަމެއް ނަމަ ދެން މައްސަލައެއް އެބައޮތް.\""
   },
   {
-   "title": "Moment luxurious Mayfair private members club is raided by police in riot gear and shut down - as man is arrested on drugs offences",
-   "link": "https://www.dailymail.com/news/article-16383331/Mayfair-private-club-raided-police-riot-gear-drugs.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "Met officers in helmets were seen sprinting into the venue to the shock of onlookers on Jermyn Street at 10.30pm on Friday.",
-   "image": "https://i.dailymail.com/1s/2026/12/20/15/113195357-0-image-m-15_1797779614183.jpg",
-   "published": "2026-12-20T21:47:33+00:00",
-   "title_dv": "މޮމެންޓް ލަގްޒަރީ މޭފޭއާ ޕްރައިވެޓް މެމްބަރުންގެ ކްލަބަށް ފުލުހުން ވަދެ ރިއަޓް ގިއާގައި ވަދެ ބަންދުކޮށްފައި - މަސްތުވާތަކެތީގެ ކުށްތަކުގައި މީހަކު ހައްޔަރު ކުރާތީ އެވެ",
-   "summary_dv": "ޖަރމިން ސްޓްރީޓްގައި ހުކުރު ދުވަހުގެ ރޭ 10.30 ހާއިރު ހެލްމެޓް އަޅައިގެން ތިބި މެޓް އޮފިސަރުން ދުވެފައި ގޮސް ބެލުންތެރިން ސިއްސައިގެން ދިޔަތަން ފެނިފައިވެ އެވެ."
-  },
-  {
-   "title": "ރަސްފަންނު ސަރަަހައްދުގައި މާރާމާރީ ހިންގި މައްސަލަ ބަލަނީ",
-   "link": "https://sun.mv/232267",
-   "source": "Sun.mv",
+   "title": "Pedri, Espart set to return for Barcelona: Flick",
+   "link": "https://edition.mv/world/56703",
+   "source": "Edition.mv",
    "country": "Maldives",
    "category": "Top stories",
    "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T21:42:52.123571+00:00"
+   "image": "https://edition.mv/cdn-cgi/image/width=270,height=174,fit=cover,format=webp/https://images.mihaaru.com/photos/2026/12/18/453740_3_e0e052c334aa8cd9690f03a8f9e8dba88cf43115_large.jpg",
+   "published": "2026-12-20T21:38:18.446261+00:00",
+   "title_dv": "ޕެޑްރީ، އެސްޕާޓް ބާސެލޯނާއަށް އެނބުރި އަންނަން ތައްޔާރުވެއްޖެ: ފްލިކް"
   },
   {
-   "title": "Bigg Boss 20: Yung DSA beats Qazi Touqeer; Salman faces backlash over remark",
-   "link": "https://gulfnews.com/entertainment/bollywood/bigg-boss-20-yung-dsa-beats-qazi-touqeer-salman-faces-backlash-over-remark-1.500790840",
-   "source": "Gulf News",
-   "country": "UAE",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://media.assettype.com/gulfnews/2026-12-20/9v2he5yj/Salman-Khan-presents-the-Bigg-Boss-20-trophy-to-winner-Yung-DSA?w=280",
-   "published": "2026-12-20T21:37:09+00:00"
-  },
-  {
-   "title": "Geelong's south is epicentre of disability housing oversupply",
-   "link": "https://www.abc.net.au/news/2026-12-21/armstrong-creek-epicentre-of-disability-housing-oversupply/107510322",
-   "source": "ABC News AU",
-   "country": "Australia",
-   "category": "Top stories",
-   "summary": "Specialist disability accommodation built by private investors is sitting vacant across the country, with supply outweighing demand in many greenfield areas. None more so than a growth corridor on the outskirts of…",
-   "image": "https://live-production.wcms.abc-cdn.net.au/a126eb3fb54415e991a22fff6a439116?impolicy=wcms_crop_resize&cropH=1333&cropW=1000&xPos=76&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T21:31:52+00:00"
-  },
-  {
-   "title": "ޔުނައިޓެޑު ރެލިގޭޓެއް ނުވާނެ: ބްރޫނޯ ފެނާންޑޭސް",
-   "link": "https://sun.mv/232280",
-   "source": "Sun.mv",
+   "title": "Spaniard Cabrera takes charge of New Radiant as coach",
+   "link": "https://edition.mv/sports/56674",
+   "source": "Edition.mv",
    "country": "Maldives",
    "category": "Top stories",
    "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T21:27:52.123572+00:00"
+   "image": "https://edition.mv/cdn-cgi/image/width=270,height=174,fit=cover,format=webp/https://images.mihaaru.com/photos/2023/10/12/378084_3_59516457b7bc330f2fca0723aa4ed9c21e72c254_large.jpg",
+   "published": "2026-12-20T21:23:18.446263+00:00",
+   "title_dv": "ސްޕެއިންގެ ކަބްރޭރާ ނިއު ރޭޑިއަންޓްގެ ކޯޗުކަމާ ހަވާލުވެއްޖެ އެވެ"
+  },
+  {
+   "title": "ރަސްމީ ރިޒާވު އިތުރު، ނޮވެންބަރު މަހު 603.8 މިލިޔަން ޑޮލަރަށް",
+   "link": "https://psmnews.mv/195126",
+   "source": "PSM News",
+   "country": "Maldives",
+   "category": "Top stories",
+   "summary": "",
+   "image": null,
+   "published": "2026-12-20T21:23:14.577918+00:00"
   },
   {
    "title": "What will the end of the UN mission in Lebanon mean?",
@@ -481,59 +1201,19 @@
    "category": "World",
    "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
    "image": null,
-   "published": "2026-12-20T21:16:55+00:00"
+   "published": "2026-12-20T21:16:55+00:00",
+   "title_dv": "ލުބުނާނުގައި އދ.ގެ މިޝަން ނިމުނީ ކޮން މާނައެއް ހެއްޔެވެ؟",
+   "summary_dv": "އދ."
   },
   {
-   "title": "Man critically injured in axe attack north of Sunshine Coast",
-   "link": "https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618",
-   "source": "ABC News AU",
-   "country": "Australia",
-   "category": "Top stories",
-   "summary": "A 38-year-old man was flown to a Brisbane hospital with life-threatening injuries to his head, shoulder and arm.",
-   "image": "https://live-production.wcms.abc-cdn.net.au/c4114f7771a1cab4ecd6b8cfa0c647a2?impolicy=wcms_crop_resize&cropH=3024&cropW=2268&xPos=1546&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T21:13:04+00:00"
-  },
-  {
-   "title": "ޔުނައިޓެޑު ފުލަށް ވައްޓާލުމަށްފަހު އާސެނަލަށް ލީޑެއް",
-   "link": "https://sun.mv/232279",
-   "source": "Sun.mv",
+   "title": "މިއަހަރު މިހާތަނަށް އެފްއެސްއެމްއިން 400 މިލިޔަން ލީޓަރުގެ ތެޔޮ ފޯރުކޮށްދީފި",
+   "link": "https://psmnews.mv/195120",
+   "source": "PSM News",
    "country": "Maldives",
    "category": "Top stories",
    "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T21:12:52.123574+00:00"
-  },
-  {
-   "title": "Government takes $500 from man's bank account to pay someone else's fine",
-   "link": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824",
-   "source": "ABC News AU",
-   "country": "Australia",
-   "category": "Top stories",
-   "summary": "The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong?",
-   "image": "https://live-production.wcms.abc-cdn.net.au/55e6c3b9676ec45d1a3487c2f9fee336?impolicy=wcms_crop_resize&cropH=1448&cropW=1086&xPos=744&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T21:11:22+00:00"
-  },
-  {
-   "title": "Skier gives up maiden podium after 'vile, hurtful and devastating' comments",
-   "link": "https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722",
-   "source": "ABC News AU",
-   "country": "Australia",
-   "category": "Top stories",
-   "summary": "French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made reluctantly after…",
-   "image": "https://live-production.wcms.abc-cdn.net.au/b5b3e95262d54974abc311c1e086fae9?impolicy=wcms_crop_resize&cropH=3333&cropW=2500&xPos=1341&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T21:10:26+00:00"
-  },
-  {
-   "title": "Swapping the Chancellor's hat for something more festive! John Healey dons Christmas attire for the darts",
-   "link": "https://www.dailymail.com/news/article-16383869/swapping-Chancellors-hat-festive-Healey-dons-Christmas-attire-darts.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "The Chancellor was pictured enjoying the second round match between Japan's Haruki Muramatsu and England's Andrew Gilding - while wearing a darts-themed Christmas jumper.",
-   "image": "https://i.dailymail.com/1s/2026/12/20/17/113196831-0-image-a-2_1797787442362.jpg",
-   "published": "2026-12-20T21:06:29+00:00",
-   "title_dv": "ޗާންސެލަރުގެ ޓޮޕު އިތުރަށް އުފާވެރި އެއްޗަކަށް ބަދަލުކުރުން! ޖޯން ހީލީ ޑާރޓްސް އަށް ކްރިސްމަސް ހެދުމެއް ލައިގެން ހުރެއެވެ",
-   "summary_dv": "ޗާންސެލާގެ ފޮޓޯ ފެނިގެން ދިޔައީ ޖަޕާނުގެ ހާރޫކީ މުރަމަޓްސޫ އާއި އިނގިރޭސިވިލާތުގެ އެންޑްރޫ ގިލްޑިންގް ބައްދަލުކުރި ދެވަނަ ބުރުގެ މެޗުން އުފާކުރަމުން - ޑާޓްސް ތީމްގެ ކްރިސްމަސް ޖަމްޕަރެއް ލައިގެންނެވެ."
+   "image": null,
+   "published": "2026-12-20T21:08:14.577941+00:00"
   },
   {
    "title": "US Senate passes new chip export controls",
@@ -543,27 +1223,9 @@
    "category": "Tech",
    "summary": "The House could take up the bill on Monday.",
    "image": null,
-   "published": "2026-12-20T21:05:06+00:00"
-  },
-  {
-   "title": "Prince William retrieves Christmas tree in festive family photos",
-   "link": "https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520",
-   "source": "ABC News AU",
-   "country": "Australia",
-   "category": "Top stories",
-   "summary": "The Prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.",
-   "image": "https://live-production.wcms.abc-cdn.net.au/255c78909f0f6faebe9a350ec34c913a?impolicy=wcms_crop_resize&cropH=1440&cropW=1080&xPos=0&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T21:01:20+00:00"
-  },
-  {
-   "title": "Upgraded Monaro Street reopens in Queanbeyan after delays",
-   "link": "https://www.abc.net.au/news/2026-12-21/queanbeyan-monaro-street-reopens-after-nine-months-roadwork/107521212",
-   "source": "ABC News AU",
-   "country": "Australia",
-   "category": "Top stories",
-   "summary": "Queanbeyan's main street reopens to traffic nine months after the beginning of a major roadworks project, which came in over budget and over time.",
-   "image": "https://live-production.wcms.abc-cdn.net.au/d7997288becf9b2e639628acf0a6a683?impolicy=wcms_crop_resize&cropH=1080&cropW=810&xPos=342&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T21:00:46+00:00"
+   "published": "2026-12-20T21:05:06+00:00",
+   "title_dv": "އެމެރިކާގެ ސެނެޓުން އާ ޗިޕް އެކްސްޕޯޓް ކޮންޓްރޯލްތަކެއް ފާސްކޮށްފި އެވެ",
+   "summary_dv": "ހޯމަ ދުވަހު މަޖިލީހަށް ބިލް ބަލައިގަނެވިދާނެ އެވެ."
   },
   {
    "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
@@ -573,27 +1235,9 @@
    "category": "Gadgets",
    "summary": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.",
    "image": "https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg",
-   "published": "2026-12-20T21:00:00+00:00"
-  },
-  {
-   "title": "ފިނި މޫސުމުގައި އީރާނަށް ހަކަތައިގެ ކާރިސާއެއް",
-   "link": "https://sun.mv/232273",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T20:57:52.123576+00:00"
-  },
-  {
-   "title": "Rihanna flies commercial! A-lister hangs out with flight crew as she ditches private jet ahead of holiday charity event",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16383927/rihanna-flies-commercial-stockton-california-charity.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "The 38-year-old pop star appeared in a TikTok clip shared by a Southwest flight attendant's daughter on Saturday.",
-   "image": "https://i.dailymail.com/1s/2026/12/20/18/113197695-0-image-a-33_1797792886095.jpg",
-   "published": "2026-12-20T20:48:05+00:00"
+   "published": "2026-12-20T21:00:00+00:00",
+   "title_dv": "އައިފޯނުގެ ހިދުމަތް ގެއްލުމުން ޓްރައި ކުރަން ޖެހޭ 5 އެޕަލް ކާޕްލޭ ވޯކްއަރައުންޑްސް",
+   "summary_dv": "ސެލް ސާވިސް ނެތް ތަނަކަށް ދުއްވަން ޖެހިއްޖެ ހާލަތެއްގައި އައިފޯނަށް ޑައުންލޯޑް ކުރެވޭނެ މަދު ކަންތައްތަކެއް އެބަހުއްޓެވެ. ސިރީ، ހިތާމައަކީ، ގިނައިން ގެއްލިފައިވާ ސަބަބެކެވެ."
   },
   {
    "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
@@ -603,37 +1247,9 @@
    "category": "World",
    "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
    "image": null,
-   "published": "2026-12-20T20:47:08+00:00"
-  },
-  {
-   "title": "Japanese man who 'married' a 16-year-old hologram is awarded a 'Medal of Honour for donating money on his wedding anniversary'",
-   "link": "https://www.dailymail.com/news/article-16383913/Japanese-man-married-hologram-awarded-Medal-Honour.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "country": "UK",
-   "category": "Top stories",
-   "summary": "Akihiko Kondo, 43, made headlines in 2018 when he tied the knot with Hatsune Miku, a computer-generated pop star with enormous blue eyes and ankle-length turquoise pigtails.",
-   "image": "https://i.dailymail.com/1s/2026/12/20/19/113197835-0-image-m-22_1797795442588.jpg",
-   "published": "2026-12-20T20:45:37+00:00"
-  },
-  {
-   "title": "އެޕޯލޯ ޓަވަރުގެ ބެލްކަނީގައި އަލިފާން ރޯވެއްޖެ",
-   "link": "https://sun.mv/232264",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T20:42:52.123577+00:00"
-  },
-  {
-   "title": "9yo helps teenager open up about poking croc in the eye to survive attack",
-   "link": "https://www.abc.net.au/news/2026-12-21/girl-wins-humanitarian-award-for-helping-crocodile-attack-victim/107476948",
-   "source": "ABC News AU",
-   "country": "Australia",
-   "category": "Top stories",
-   "summary": "A nine-year-old Darwin girl has been recognised with a humanitarian award for helping a crocodile attack survivor, aged 13, open up about the trauma of his ordeal.",
-   "image": "https://live-production.wcms.abc-cdn.net.au/50a07b8e50405443fac21396f046f2bd?impolicy=wcms_crop_resize&cropH=1536&cropW=1152&xPos=440&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T20:41:20+00:00"
+   "published": "2026-12-20T20:47:08+00:00",
+   "title_dv": "ހަނގުރާމައިގެ ތެރޭގައި ޣައްޒާގައި ކްރިސްމަސް ދުވަހުގެ ކުރިން ބާއްވާ މާސް ލީޑް ކުރައްވަނީ ގުދުސްގެ ލެޓިން ޕެޓްރިއާކް އެވެ",
+   "summary_dv": "ޤުދުސްގެ ލެޓިން ޕެޓްރިއާކް ކާޑިނަލް ޕިއްޒާބަލާ އިސްކޮށް ހުންނަވައިގެން ޣައްޒާގައި ކްރިސްމަސް ދުވަހުގެ ކުރިން ބޭއްވި މާސްގައި އިސްކޮށް އުޅުއްވިއެވެ."
   },
   {
    "title": "Local New York governments sue Trump over Lake Ontario name change",
@@ -643,17 +1259,9 @@
    "category": "World",
    "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
    "image": null,
-   "published": "2026-12-20T20:40:02+00:00"
-  },
-  {
-   "title": "Extra emissions approved for NT gas hub despite concerns over carcinogens",
-   "link": "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804",
-   "source": "ABC News AU",
-   "country": "Australia",
-   "category": "Top stories",
-   "summary": "FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens…",
-   "image": "https://live-production.wcms.abc-cdn.net.au/fb19c85925ad84b14b14d1a301c14dc7?impolicy=wcms_crop_resize&cropH=3333&cropW=2500&xPos=1250&yPos=0&width=862&height=1149",
-   "published": "2026-12-20T20:34:05+00:00"
+   "published": "2026-12-20T20:40:02+00:00",
+   "title_dv": "ލޭކް އޮންޓޭރިއޯގެ ނަން ބަދަލުކުރުމާ ގުޅިގެން ނިއުޔޯކްގެ ލޯކަލް ސަރުކާރުތަކުން ޓްރަމްޕްގެ މައްޗަށް ދައުވާ ކުރެ އެވެ",
+   "summary_dv": "މި ލޭކް އޮންނަނީ އެމެރިކާއާއި ކެނެޑާ ބޯޑަރުގައި ކަމަށާއި، މި ލޭކްގެ އިންޑިޖެންސް ނަން ދެގައުމުގެ ކުރިން ވެސް ގަރުނަކަށް ވުރެ ގިނަ ދުވަސްވެފައިވާ ކަމަށެވެ."
   },
   {
    "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
@@ -663,17 +1271,9 @@
    "category": "Gadgets",
    "summary": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.",
    "image": "https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg",
-   "published": "2026-12-20T20:30:00+00:00"
-  },
-  {
-   "title": "'ކީއްވެ'ގެ ވަދާއީ ޝޯތައް މި ހަފުތާގެ ފަހުކޮޅުގައި!",
-   "link": "https://sun.mv/232263",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T20:27:52.123579+00:00"
+   "published": "2026-12-20T20:30:00+00:00",
+   "title_dv": "އެޕަލްގެ އައިއޯއެސް އިން ތިބާއަށް ވަކި ބަސްތަކާއި އިބާރާތްތައް އޮޓޯކަރެކްޓް ނުކުރާނެ — މިއީ ކީއްވެގެން ކަމެއް",
+   "summary_dv": "އައިއޯއެސްގެ ތެރެއިން އައިއޯއެސްގެ ތެރެއިން އައިފޯނަށް ވަކި ބަސްތަކާއި އިބާރާތްތައް ލަފާ ނުކުރެވޭ ސިއްރު ލިސްޓެއް ދިރާސާވެރިއަކު ހޯދި އެވެ. މިއޮތީ މިހާތަނަށް އަޅުގަނޑުމެންނަށް އެކަމާ ބެހޭގޮތުން އެނގިފައިވާ އެއްޗެކެވެ."
   },
   {
    "title": "Who is Iran’s new oil minister, Hamid Bovard?",
@@ -683,57 +1283,9 @@
    "category": "World",
    "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
    "image": null,
-   "published": "2026-12-20T20:19:08+00:00"
-  },
-  {
-   "title": "Indian-origin researcher quits Google, warns of ‘AI Chernobyl’",
-   "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-researcher-quits-google-warns-of-ai-chernobyl/articleshow/136904508.cms",
-   "source": "Times of India",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "Neel Nanda’s departure from Google DeepMind came with a stark warning: AI development was outrunning the science needed to keep it safe. He argued that hidden model reasoning was making incidents harder to diagnose,…",
-   "image": "https://static.toiimg.com/photo/msid-136904632,imgsize-80904.cms",
-   "published": "2026-12-20T20:16:56+00:00"
-  },
-  {
-   "title": "‘Incompetent’ oppn ‘unconcerned’ with national interest govt’s biggest hurdle: Shah",
-   "link": "https://timesofindia.indiatimes.com/india/incompetent-oppn-unconcerned-with-national-interest-govts-biggest-hurdle-amit-shah/articleshow/136904505.cms",
-   "source": "Times of India",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "Speaking to BJP leaders, Amit Shah presented Narendra Modi’s tenure since 2014 as a period of development backed by stable government. He pointed to the party’s strength in Bihar, West Bengal and Odisha, and attacked…",
-   "image": "https://static.toiimg.com/photo/msid-136904622,imgsize-104690.cms",
-   "published": "2026-12-20T20:13:32+00:00"
-  },
-  {
-   "title": "ގެދޮރު އިމާރާތްކުރުމާއި ގަތުމުގެ ސްކީމަށް 2،000އެއްހާ ފޯމު",
-   "link": "https://sun.mv/232260",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T20:12:52.123580+00:00"
-  },
-  {
-   "title": "‘Sonia’s name may’ve been put in roll without her knowledge’: Priyanka Gandhi",
-   "link": "https://timesofindia.indiatimes.com/india/sonias-name-mayve-been-put-in-roll-without-her-knowledge-priyanka-gandhi/articleshow/136904503.cms",
-   "source": "Times of India",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "Congress called Sonia Gandhi’s FIR over 1980 voter enrolment conjectural, saying no records were available. Priyanka Gandhi said Sonia may have been added without her knowledge and did not vote in 1983. She cited…",
-   "image": "https://static.toiimg.com/photo/msid-136904607,imgsize-132736.cms",
-   "published": "2026-12-20T20:12:11+00:00"
-  },
-  {
-   "title": "Washout forecast for winter, and it’s frosty in opposition camp",
-   "link": "https://timesofindia.indiatimes.com/india/washout-forecast-for-winter-and-its-frosty-in-opposition-camp/articleshow/136904502.cms",
-   "source": "Times of India",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "A divided opposition entered Parliament’s session amid disputes over attendance and priorities. Congress and Left parties called for debates on voter deletions, delimitation and tribal rights. Rahul Gandhi and…",
-   "image": "https://static.toiimg.com/photo/msid-136904590,imgsize-223206.cms",
-   "published": "2026-12-20T20:08:52+00:00"
+   "published": "2026-12-20T20:19:08+00:00",
+   "title_dv": "އީރާނުގެ އާ ތެޔޮ މިނިސްޓަރު ހާމިދު ބޮވާޑް އަކީ ކާކު؟",
+   "summary_dv": "އެމެރިކާގެ ދަތިކުރުމުގެ ފިޔަވަޅުތަކާއި ހަކަތައަށް ކުރާ ޕްރެޝަރުތައް އިތުރުވަމުންދާ ދަނޑިވަޅެއްގައި އީރާނުގެ ޕާލަމެންޓުން ތެޔޮ މިނިސްޓަރު ކަމަށް ހާމިދު ބޮވާޑްއަށް ރުހުން ދީފި އެވެ."
   },
   {
    "title": "Trade deals will unlock markets worth Rs 1,500 lakh crore for India: PM Modi",
@@ -743,7 +1295,9 @@
    "category": "Top stories",
    "summary": "At a BJP meeting, Prime Minister Narendra Modi urged the party to align its approach with India’s fast-changing aspirations. He said trade agreements now span 45% of the global economy and markets worth Rs 1,500 lakh…",
    "image": "https://static.toiimg.com/photo/msid-136904581,imgsize-176486.cms",
-   "published": "2026-12-20T20:05:30+00:00"
+   "published": "2026-12-20T20:05:30+00:00",
+   "title_dv": "ވިޔަފާރީގެ ޑީލްތަކުގެ ސަބަބުން އިންޑިއާއަށް 1،500 ލައްކަ ކްރޯޑް ރުޕީސްގެ މާކެޓްތައް ހުޅުވޭނެ: ޕީއެމް މޯދީ",
+   "summary_dv": "ބީޖޭޕީގެ ބައްދަލުވުމެއްގައި ބޮޑުވަޒީރު ނަރެންދުރަ މޯދީ ވަނީ އިންޑިއާގެ ހަލުވިކަމާއެކު ބަދަލުވަމުން އަންނަ އުންމީދުތަކާ އެ ޕާޓީގެ އުސޫލު އެއްގޮތް ކުރުމަށް އިލްތިމާސް ކުރައްވާފަ އެވެ. އޭނާ ވިދާޅުވީ ވިޔަފާރީގެ އެއްބަސްވުންތައް މިހާރު ދުނިޔޭގެ އިގްތިސާދުގެ %45 އާއި 1،500 ލައްކަ ރުފިޔާގެ މާކެޓްތަކުގައި ހިމެނޭ ކަމަށެވެ."
   },
   {
    "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
@@ -753,7 +1307,9 @@
    "category": "World",
    "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
    "image": null,
-   "published": "2026-12-20T20:01:23+00:00"
+   "published": "2026-12-20T20:01:23+00:00",
+   "title_dv": "އެމެރިކާގެ ސެނެޓުން ޑިފެންސް ޕޮލިސީ ބަޖެޓް ފާސް ނުކުރެވުމަކީ ފަހަރެއްގައި 65 އަހަރުގެ ސްޓްރީކް މުގުރާލާނެ ކަމެއް ކަމަށް ވެދާނެ އެވެ",
+   "summary_dv": "1.15 ޓްރިލިއަން ޑޮލަރުގެ ޑިފެންސް ބިލަށް ގާނޫނު ހަދާ މަޖިލީހުގެ މެމްބަރުން ދެކޮޅު ހަދައި، މިއީ މި މަހު ކޮންގްރެސް އިން ލިބުނު ހަތަރު ވަނަ ބަލިވުމެވެ."
   },
   {
    "title": "Weather disturbance near Sri Lanka dissipates",
@@ -789,16 +1345,6 @@
    "summary_dv": "ފުރަތަމަ ނަޒަރުން ބަލާއިރު، ތިބާގެ ޖީންތަކުގެ %75 އާ ގާތްކުރާ އަދަދަކަށް ބޮޓްރިލަސް ކިޔާ ކަނޑުގެ އިންވަރޓެބްރޭޓަކާ ހިއްސާކުރާކަން އެނގުމުން ތިބާ ހައިރާންވެދާނެއެވެ. ކޮންމެއަކަސް އެއީ ބުރަކަށި ނެތް މަޚްލޫޤެއް ކަމުން ކޮލޯނީތައް އުފެދެނީ..."
   },
   {
-   "title": "Why resilience must be built into the UAE's next phase of business growth",
-   "link": "https://gulfnews.com/business/why-resilience-must-be-built-into-the-uaes-next-phase-of-business-growth-1.500788856",
-   "source": "Gulf News",
-   "country": "UAE",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://media.assettype.com/gulfnews/2026-12-18/tmw6xx61/SAPSergio-Maccotta-SVP-MEA-South.jpg?w=280",
-   "published": "2026-12-20T20:00:00+00:00"
-  },
-  {
    "title": "5 signs you need to replace your home security camera",
    "link": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
    "source": "Engadget",
@@ -806,17 +1352,21 @@
    "category": "Gadgets",
    "summary": "Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.",
    "image": "https://www.engadget.com/img/gallery/5-signs-you-need-to-replace-your-home-security-camera/l-intro-1796989326.jpg",
-   "published": "2026-12-20T20:00:00+00:00"
+   "published": "2026-12-20T20:00:00+00:00",
+   "title_dv": "ގޭގެ ސެކިއުރިޓީ ކެމެރާ ބަދަލުކުރަން ޖެހޭ 5 ނިޝާން",
+   "summary_dv": "ތިބާގެ ސެކިއުރިޓީ ކެމެރާއިން ހަގީގަތުގައި ތިބާ ރައްކާތެރިކުރަނީ ހެއްޔެވެ؟ ގްރޭނީ ވީޑިއޯ އާއި ކްރިޓިކަލް ސެކިއުރިޓީ ގޭޕްތަކަކީ ސިސްޓަމް އަޕްގްރޭޑް ކުރަންވީ ވަގުތު އައިސްފައިވާ ސާފު ފަސް ނިޝާނެކެވެ."
   },
   {
-   "title": "އެޑިއުކޭޝަން މިނިސްޓަރު އިސްތިއުފާ ދެއްވައިފި",
-   "link": "https://sun.mv/232259",
-   "source": "Sun.mv",
-   "country": "Maldives",
+   "title": "Kochi Water Metro steps up services for Christmas–New Year rush",
+   "link": "https://www.thehindu.com/news/national/kerala/kochi-water-metro-steps-up-services-for-christmasnew-year-rush/article71839121.ece",
+   "source": "The Hindu",
+   "country": "India",
    "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T19:57:52.123582+00:00"
+   "summary": "The highest number of services will operate from the High Court hub",
+   "image": "https://th-i.thgim.com/public/incoming/s1q8q7/article71839155.ece/alternates/LANDSCAPE_1200/10018_11_10_2025_18_49_53_1_MATTANCHERRY_WATER_METRO_07.JPG",
+   "published": "2026-12-20T19:55:40+00:00",
+   "title_dv": "ކޮޗީ ވޯޓާ މެޓްރޯ އިން ކްރިސްމަސް–އައު އަހަރު ދުއްވާ މީހުންނަށް ޚިދުމަތްތައް އިތުރުކޮށްފި އެވެ",
+   "summary_dv": "އެންމެ ގިނަ ހިދުމަތް ދޭނީ ހައިކޯޓު ހަބުންނެވެ"
   },
   {
    "title": "AMPRS develops plant-based mosquito-repellent cream",
@@ -829,16 +1379,6 @@
    "published": "2026-12-20T19:55:38+00:00",
    "title_dv": "އެމްޕީއާރުއެސް އިން އުފައްދަނީ ގަސްގަހާގެހިން މަދިރި ދުރުކުރާ ކްރީމެކެވެ",
    "summary_dv": "ހަތަރު ވަހެއްގައި ލިބެން ހުންނަ ކްރީމަކީ މަދުވެގެން ތިން ގަޑިއިރު ވަންދެން މަދިރި ފަޅުތެރޭގައި ބެހެއްޓޭނެ އެއްޗެއް ކަމަށް ދައުވާ ކުރެ އެވެ"
-  },
-  {
-   "title": "Brazilian police chiefs praise Dubai’s smart policing model",
-   "link": "https://gulfnews.com/uae/dubai/brazilian-police-chiefs-praise-dubais-smart-policing-model-1.500790769",
-   "source": "Gulf News",
-   "country": "UAE",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://media.assettype.com/gulfnews/2026-12-20/s0084tor/Rodrigo-Souza-Kolbe-Brazil-.?w=280",
-   "published": "2026-12-20T19:47:03+00:00"
   },
   {
    "title": "ޗާލު ދިވެހިރާއްޖޭގެ އެންމެ ޝަރަފްވެރި ވަނަތައް 4 ރަށަކަށް",
@@ -875,16 +1415,6 @@
    "summary_dv": "ޖީޓީއޭ6 ކުޅެވޭނެ ގާބިލްކަމަކީ ތިބާގެ އެކްސްބޮކްސް ސީރީޒް އެކްސްގެ އެންމެ މުހިންމު ފީޗާ ކަމަށް ވެދާނެ ނަމަވެސް މައިކްރޮސޮފްޓްގެ ކޮންސޯލްގައި ކުދިކުދި މަދު ޓްރިކްތަކެއް ވެސް ހުރެ އެވެ."
   },
   {
-   "title": "ހައިވޭ އިން ހުޅުމާލެއަށް އަރާ މަގުގެ އެއްފަޅި ބަންދުކުރަނީ",
-   "link": "https://sun.mv/232258",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T19:42:52.123583+00:00"
-  },
-  {
    "title": "Cochin Carnival celebrations kick off",
    "link": "https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece",
    "source": "The Hindu",
@@ -897,28 +1427,16 @@
    "summary_dv": "ފޯކައިދޫ ދާއިރާގެ މެމްބަރު މުހައްމަދު ޝިޔާސް ކާނިވަލް ދިދަ އުފުއްލަވައިފި އެވެ"
   },
   {
-   "title": "UAE claims individual, team gold as FEI Endurance World Championship concludes in Abu Dhabi",
-   "link": "https://gulfnews.com/sport/horse-racing/uae-claims-individual-team-gold-as-fei-endurance-world-championship-concludes-in-abu-dhabi-1.500790784",
-   "source": "Gulf News",
-   "country": "UAE",
+   "title": "Tourism stakeholders flag delay in renovating Chinese fishing nets on Fort Kochi beachfront",
+   "link": "https://www.thehindu.com/news/national/kerala/tourism-stakeholders-flag-delay-in-renovating-chinese-fishing-nets-on-fort-kochi-beachfront/article71838638.ece",
+   "source": "The Hindu",
+   "country": "India",
    "category": "Top stories",
-   "summary": "UAE claims individual, team gold as FEI Endurance World Championship concludes in Abu Dhabi",
-   "image": "https://media.assettype.com/gulfnews/2026-12-20/n3annewi/Hamdan.jpg?w=280",
-   "published": "2026-12-20T19:33:24+00:00",
-   "title_dv": "އެފްއީއައި އެންޑަރަންސް ވޯލްޑް ޗެމްޕިއަންޝިޕް އަބޫދާބީގައި ނިންމާލާއިރު ޔޫއޭއީ އިން އިންޑިވިޖުއަލް، ޓީމް ގޯލްޑް ހޯދައިފި އެވެ",
-   "summary_dv": "އެފްއީއައި އެންޑަރަންސް ވޯލްޑް ޗެމްޕިއަންޝިޕް އަބޫދާބީގައި ނިންމާލާއިރު ޔޫއޭއީ އިން އިންޑިވިޖުއަލް، ޓީމް ގޯލްޑް ހޯދައިފި އެވެ"
-  },
-  {
-   "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-   "source": "Al Jazeera",
-   "country": "World",
-   "category": "World",
-   "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
-   "image": null,
-   "published": "2026-12-20T19:32:57+00:00",
-   "title_dv": "ހިޒްބުاللهގެ އެއްވުމަކަށް ފަހު ބެއިރޫތުގައި ބަޑިޖަހައި އެކަކު މަރުވެއްޖެ އެވެ",
-   "summary_dv": "ހިޒްބުاللهގެ ސަޕޯޓަރުންގެ ބޮޑު އެއްވުމަކަށް ފަހު ބެއިރޫތުގައި ބަޑިޖެހުމުގެ ސަބަބުން އެކަކު މަރުވެ އެތައް ބަޔަކު ޒަހަމްވެފައިވެ އެވެ."
+   "summary": "Garbage and debris occupy much of Fort Kochi beachfront as the peak tourist season sets in",
+   "image": "https://th-i.thgim.com/public/incoming/3fsqol/article71838954.ece/alternates/LANDSCAPE_1200/Standalone_4colGPKGUDABQ.3.jpg.jpg",
+   "published": "2026-12-20T19:35:37+00:00",
+   "title_dv": "ފޯރި ކޮޗީގެ ގޮނޑުދޮށުގައި ޗައިނާގެ މަސްވެރިކަމުގެ ވަޅުތައް މަރާމާތު ކުރުން ލަސްވި ކަމަށް ޓޫރިޒަމް ސްޓޭކްހޯލްޑަރުން ދިދަ ދައްކަނީ",
+   "summary_dv": "ފަތުރުވެރިންގެ ޕީކް ސީޒަން ފެށުމާއެކު ފޯޓް ކޮޗީގެ ބީޗްފްރަންޓްގެ ބޮޑު ބައެއް ކުނި އާއި ކުނިތައް ހިފާފައިވެ އެވެ"
   },
   {
    "title": "ޗާލު ދިވެހިރާއްޖޭގެ 2 ވަނަ ސީޒަން އިފުތިތާޙުކޮށްފި",
@@ -941,16 +1459,6 @@
    "published": "2026-12-20T19:30:00+00:00",
    "title_dv": "އެޕަލް ވޮޗްގައި ޓްރައި ކުރެވޭނީ 3 ފިނި އެއައި ފީޗާސް އެވެ",
    "summary_dv": "އެޕަލް އިންޓެލިޖެންސް އިން ވަނީ އެޕަލް ވޮޗަށް މަގުފަހިކޮށްދީފަ އެވެ. މިއީ އެންމެ ފަހުގެ މޮޑެލްތަކުގައި ޓްރައި ކުރުމަށް ތިން އޭއައި ފީޗާއަކާއި އެ މޮޑެލްތައް ހިންގަން ބޭނުންވާ ކަންތައްތަކެވެ."
-  },
-  {
-   "title": "''ފްރެންޗް ބީ''ގެ ދަތުރުތައް ރާއްޖެއަށް ފަށައިފި",
-   "link": "https://sun.mv/232257",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T19:27:52.123585+00:00"
   },
   {
    "title": "Quaid-i-Azam University disputes reports on campus clash, blames students",
@@ -1000,16 +1508,6 @@
    "title_dv": "ބޯޓިން އެވޯޑްސްގައި އާލިއާ އަށް ތިން ޝަރަފެއް ލިބިއްޖެ އެވެ"
   },
   {
-   "title": "Govt explores desi operating system for smartphones, PCs",
-   "link": "https://timesofindia.indiatimes.com/business/india-business/govt-explores-desi-operating-system-for-smartphones-pcs/articleshow/136903928.cms",
-   "source": "Times of India",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "C-DAC is seeking industry partners to develop an indigenous operating system for devices across India. The initiative aims to reduce reliance on foreign software and give India greater control over updates and security.…",
-   "image": "https://static.toiimg.com/photo/msid-136904273,imgsize-113920.cms",
-   "published": "2026-12-20T19:15:54+00:00"
-  },
-  {
    "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
    "link": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
    "source": "Dawn",
@@ -1041,17 +1539,9 @@
    "category": "Top stories",
    "summary": "Tata Sons may appoint N Chandrasekaran as additional director if its AGM misses the deadline. Its August AGM was adjourned for lack of quorum, prompting an extension through December 31. If missed, Tata Sons and…",
    "image": "https://static.toiimg.com/photo/msid-136904257,imgsize-105076.cms",
-   "published": "2026-12-20T19:13:28+00:00"
-  },
-  {
-   "title": "މިދިޔަ މަހު ގިނައީ ކުޑަކުދިންނަށް އިހުމާލުވުމުގެ މައްސަލަ",
-   "link": "https://sun.mv/232256",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T19:12:52.123587+00:00"
+   "published": "2026-12-20T19:13:28+00:00",
+   "title_dv": "އޭޖީއެމްގެ ސުންގަޑި ގެއްލިއްޖެ ނަމަ ޓާޓާ ސަންސް އިން ޗަންދްރާ އިތުރު ޑިރެކްޓަރެއްގެ ގޮތުގައި ހިމެނިދާނެ އެވެ",
+   "summary_dv": "ޓާޓާ ސަންސްގެ އާންމު ޖަލްސާގައި މުއްދަތު ހަމަނުވާނަމަ އިތުރު ޑިރެކްޓަރަކަށް އެން ޗަންދްރަސެކަރަން އައްޔަން ކުރެވިދާނެ އެވެ. ކޯރަމް ނެތުމުން އެ ޖަމިއްޔާގެ އޮގަސްޓް މަހުގެ އަހަރީ އާންމު ޖަލްސާ މެދުކަނޑާލުމުން ޑިސެމްބަރު 31 ގެ ނިޔަލަށް މުއްދަތު އިތުރު ކުރަން ޖެހުނެވެ."
   },
   {
    "title": "Briefings against King over Lords plan must stop, says No 10",
@@ -1075,28 +1565,6 @@
    "image": "https://edition.mv/cdn-cgi/image/width=270,height=174,fit=cover,format=webp/https://images.mihaaru.com/photos/2026/04/16/439982_3_846995207304cac0cab59afa7f852796b1c87097_large.jpeg",
    "published": "2026-12-20T19:01:17.751487+00:00",
    "title_dv": "ޝިޔާމްގެ މުސާރައިގެ އިސްތިއުނާފު އަޑުއެހުން ތާވަލްކޮށްފި އެވެ"
-  },
-  {
-   "title": "How to hide your notification previews on Mac",
-   "link": "https://www.engadget.com/2345364/hide-notification-previews-on-mac/",
-   "source": "Engadget",
-   "country": "Tech",
-   "category": "Gadgets",
-   "summary": "If you're sharing your screen, giving a presentation or simply working in public, you may not want every incoming iMessage to pop up for people to read.",
-   "image": "https://www.engadget.com/img/gallery/how-to-hide-your-notification-previews-on-mac/l-intro-1796918757.jpg",
-   "published": "2026-12-20T19:00:00+00:00",
-   "title_dv": "މެކްގައި ނޮޓިފިކޭޝަން ޕްރިވިއުތައް ފޮރުވާނެ ގޮތް",
-   "summary_dv": "ސްކްރީން ހިއްސާކުރާނަމަ، ޕްރެޒެންޓޭޝަނެއް ދޭނަމަ ނުވަތަ ހަމައެކަނި އާންމު ތަންތަނުގައި މަސައްކަތް ކުރާނަމަ، އަންނަ ކޮންމެ އައިމެސެޖެއް މީހުން ކިޔުމަށް ޕޮޕްއަޕް ވާކަށް ބޭނުން ނުވެދާނެ އެވެ."
-  },
-  {
-   "title": "ވައި ތަގައްޔަރުވުމުގައި ދިވެހިންގެ ދައުރެއް ވެސް ހިމެނޭ",
-   "link": "https://sun.mv/232254",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T18:57:52.123588+00:00"
   },
   {
    "title": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
@@ -1147,52 +1615,6 @@
    "summary_dv": "ސައިބަރ އިންޓްރޫޝަންގެ ޓެކްނިކަލް ކަންތައްތައް، އޭގެ މަސްދަރު ހިމެނޭ ގޮތަށް، އެތިކަލް ހެކަރުންނާއި ޓެކްނިކަލް މާހިރުންގެ އެހީތެރިކަމާއެކު ފުލުހުން ދަނީ ބަލަމުންނެވެ."
   },
   {
-   "title": "This common mistake could be eating gigabytes of your MacBook's storage",
-   "link": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/",
-   "source": "Engadget",
-   "country": "Tech",
-   "category": "Gadgets",
-   "summary": "Clear up some space by checking a storage category you might've overlooked.",
-   "image": "https://www.engadget.com/img/gallery/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/l-intro-1796914542.jpg",
-   "published": "2026-12-20T18:45:00+00:00",
-   "title_dv": "މި އާންމު ގޯހަކީ މެކްބުކްގެ ސްޓޯރޭޖްގެ ގިގަބައިޓް ކެއުމެވެ",
-   "summary_dv": "ތިބާއަށް ފާހަގަ ނުކުރެވިދާނެ ސްޓޯރޭޖް ކެޓަގަރީއެއް ޗެކްކޮށްގެން ކޮންމެވެސް ޖާގައެއް ސާފުކޮށްލާށެވެ."
-  },
-  {
-   "title": "Agriculture success in India but challenges remain",
-   "link": "https://www.thehindu.com/opinion/op-ed/agriculture-success-in-india-but-challenges-remain/article71838757.ece",
-   "source": "The Hindu",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "Technology and regional cooperation, and support by institutions can help build resilient agricultural futures",
-   "image": "https://th-i.thgim.com/public/incoming/upzob7/article71838753.ece/alternates/LANDSCAPE_1200/30GNRAO-MAIZ%20CROP-01%203.JPG",
-   "published": "2026-12-20T18:44:05+00:00",
-   "title_dv": "އިންޑިއާގައި ދަނޑުވެރިކަން ކާމިޔާބުވި ނަމަވެސް ގޮންޖެހުންތައް އަދިވެސް އެބަހުއްޓެވެ",
-   "summary_dv": "ޓެކްނޮލޮޖީއާއި ސަރަޙައްދީ އެއްބާރުލުމާއި، މުއައްސަސާތަކުގެ އެހީތެރިކަން ލިބުމަކީ ދަނޑުވެރިކަމުގެ މުސްތަޤްބަލެއް ވަރުގަދަ ކުރުމަށް އެހީތެރިވެދޭނެ ކަމެކެވެ"
-  },
-  {
-   "title": "ކޮޅިގަނޑާ ގުޅިގެން ލަންކާއަށް ރެޑް އެލާޓް ނެރެފި",
-   "link": "https://sun.mv/232253",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T18:42:52.123590+00:00"
-  },
-  {
-   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-   "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-   "source": "Al Jazeera",
-   "country": "World",
-   "category": "World",
-   "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
-   "image": null,
-   "published": "2026-12-20T18:37:44+00:00",
-   "title_dv": "އިސްރާއީލުން ހިފާފައިވާ ހުޅަނގު އައްސޭރިއަށް ދިން ޙަމަލާތަކުގައި ފަލަސްތީނުގެ 60 އަށް ވުރެ ގިނަ މީހުން ހައްޔަރުކޮށްފި އެވެ",
-   "summary_dv": "މި ހައްޔަރުތައް ދިމާވީ ފްރާންސުން 'ޓެރަރިޒަމްގެ އަމަލުތައް' ކުށްވެރިކުރާއިރު، މުޅި ސަރަހައްދުގައި ވަޒަންވެރިންގެ ހަމަލާތަކެއް ދިނުމާ އެވެ."
-  },
-  {
    "title": "The underrated pleasures of an internet radio",
    "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
    "source": "TechCrunch",
@@ -1203,75 +1625,6 @@
    "published": "2026-12-20T18:34:00+00:00",
    "title_dv": "އިންޓަނެޓް ރޭޑިއޯއެއްގެ އަންޑަރރޭޓް ކުރެވިފައިވާ އުފާތަކެވެ",
    "summary_dv": "ޑިޖިޓަލް ބާންއައުޓް ތަހައްމަލު ކުރަމުންދާ ކޮންމެ މީހަކަށް ވެސް އިންޓަނެޓް ރޭޑިއޯއަކުން ދުނިޔޭގެ އެތައް ހާސް ސްޓޭޝަންތަކެއް އަޑުއަހާނެ ސްކްރީން ނެތް ގޮތެއް ލިބިގެންދެ އެވެ"
-  },
-  {
-   "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
-   "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
-   "source": "Al Jazeera",
-   "country": "World",
-   "category": "World",
-   "summary": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
-   "image": null,
-   "published": "2026-12-20T18:33:17+00:00",
-   "title_dv": "އާސެނަލް އަތުން ބަލިވުމުން މެންޗެސްޓާ ޔުނައިޓެޑް ޕްރިމިއާ ލީގުގެ ތާވަލުގެ ފުލުގައި",
-   "summary_dv": "ލީގުގެ އެއްވަނައިގައި 3-2 އިން މެންޗެސްޓާ ޔުނައިޓެޑް ބަލިކޮށް އާސެނަލްއިން ހަ ޕޮއިންޓުގެ ލީޑެއް ނަގައި ޕޮޗެޓީނޯގެ ޓީމު އަޑިއަށް ގޮސްފިއެވެ."
-  },
-  {
-   "title": "3 ways to reduce cord clutter in your car",
-   "link": "https://www.engadget.com/2337875/car-cord-clutter-management-tips/",
-   "source": "Engadget",
-   "country": "Tech",
-   "category": "Gadgets",
-   "summary": "You can tell a lot about a person by how organized the inside of their car is. Here are some ways to make a more put-together first impression.",
-   "image": "https://www.engadget.com/img/gallery/3-ways-to-reduce-cord-clutter-in-your-car/l-intro-1796419389.jpg",
-   "published": "2026-12-20T18:30:00+00:00",
-   "title_dv": "ކާރުގައި ކޯޑް ތަރުތީބުވުން ކުޑަކުރެވޭނެ 3 ގޮތެއް",
-   "summary_dv": "މީހެއްގެ ކާރުގެ އެތެރެ ކިހާ އިންތިޒާމު ކުރެވިފައި ހުރުމުން އެމީހެއްގެ ވާހަކަ ވަރަށް ގިނަ ކަންތައްތަކެއް ކިޔައިދެވިދާނެ އެވެ. މިއީ މާ ޕުޓް ޓުގޭދަރ ފަސްޓް އިމްޕްރެޝަން އެއް އުފެއްދުމަށް ކުރެވިދާނެ ބައެއް ގޮތްތަކެވެ."
-  },
-  {
-   "title": "Laser-lit weddings put pilots’ vision at risk near Delhi’s IGI Airport",
-   "link": "https://www.thehindu.com/news/cities/Delhi/laser-lit-weddings-put-pilots-vision-at-risk-near-delhis-igi-airport/article71838435.ece",
-   "source": "The Hindu",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "Delhi recorded 147 laser-interference incidents in 2025, accounting for nearly 30% of the incidents reported across 21 major airports; police say two to three complaints from ATC in the past 15–16 months yielded no…",
-   "image": "https://th-i.thgim.com/public/incoming/9ax9vm/article71838436.ece/alternates/LANDSCAPE_1200/20261212783L.jpg",
-   "published": "2026-12-20T18:27:54+00:00",
-   "title_dv": "ދިއްލީގެ އައިޖީއައި އެއާޕޯޓް ކައިރީގައި ލޭޒަރ ލައިޓް ޖަހާފައިވާ ކައިވެނިތަކުގެ ސަބަބުން ޕައިލެޓުންގެ ތަސައްވުރު ނުރައްކަލުގެ ތެރެއަށް ވައްޓާލަ އެވެ",
-   "summary_dv": "ދިއްލީގައި 2025 ވަނަ އަހަރު 147 ލޭޒަރ އިންޓަފެރެންސް ހާދިސާ ރެކޯޑްކޮށްފައިވާއިރު، މިއީ ބޮޑެތި 21 އެއާޕޯޓެއްގައި ރިޕޯޓްކުރި ހާދިސާތަކުގެ ގާތްގަނޑަކަށް %30 އެވެ؛ ފުލުހުން ބުނާ ގޮތުގައި ފާއިތުވި 15-16 މަސް ދުވަހުގެ ތެރޭގައި އޭޓީސީން ދެ ތިން ޝަކުވާއަކުން އެއްވެސް ޝަކުވާއެއް ނުލިބެ އެވެ."
-  },
-  {
-   "title": "'ހެލްޕް-ޓު-ބިލްޑް ސްކީމަށް މިއަދުން ފެށިގެން ކުރިމަތިލެވޭނެ",
-   "link": "https://sun.mv/232252",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T18:27:52.123592+00:00"
-  },
-  {
-   "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-   "source": "Al Jazeera",
-   "country": "World",
-   "category": "World",
-   "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
-   "image": null,
-   "published": "2026-12-20T18:25:29+00:00",
-   "title_dv": "ގުދުސް ޑެއިލީ: އައިސަންކޯޓް ސަރުކާރާ ދެކޮޅަށް އިސްރާއީލުން ކުރަމުންދާ މުޒާހަރާތައް ވަރުގަދަވެއްޖެ އެވެ",
-   "summary_dv": "އިސްރާއީލުގައި އާ ސަރުކާރާ ދެކޮޅަށް މުޒާހަރާތައް ވަރުގަދަވެ، 7،000 އަށް ވުރެ ގިނަ މުޒާހަރާވެރިން ވަނީ ޓެލް އަވީވްގެ އަޔަލޯން ހައިވޭ ބަންދުކޮށްފަ އެވެ."
-  },
-  {
-   "title": "SRMIST honours 54 distinguished alumni",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/srmist-honours-54-distinguished-alumni/article71836247.ece",
-   "source": "The Hindu",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://th-i.thgim.com/public/news/national/b5bqqj/article71838532.ece/alternates/LANDSCAPE_1200/sap.jpg",
-   "published": "2026-12-20T18:20:48+00:00",
-   "title_dv": "އެސްއާރުއެމްއައިއެސްޓީން ޝަރަފުވެރިކަން ދެނީ 54 ޝަރަފުވެރި ކުރީގެ ދަރިވަރުންނަށެވެ"
   },
   {
    "title": "Storm to cause 'problems with Christmas travel' in the US",
@@ -1296,74 +1649,6 @@
    "published": "2026-12-20T18:16:13.723138+00:00"
   },
   {
-   "title": "Street musicians take centre stage at GCC’s ‘Awesome Weekend’",
-   "link": "https://www.thehindu.com/news/cities/chennai/street-musicians-take-centre-stage-at-gccs-awesome-weekend/article71835899.ece",
-   "source": "The Hindu",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "The Chennai Corporation is seeking to widen participation beyond existing groups and encourage more bands and local musicians to apply for permission to perform at public spaces, including parks in north Chennai",
-   "image": "https://th-i.thgim.com/public/news/national/51qkrf/article71839147.ece/alternates/LANDSCAPE_1200/weekend.jpg",
-   "published": "2026-12-20T18:15:49+00:00",
-   "title_dv": "ޖީސީސީގެ ‘އޯސަމް ވީކެންޑް’ ގައި މަގުމަތީގެ މިއުޒީޝަނުން ސެންޓަރ ސްޓޭޖަށް އަރައިފި",
-   "summary_dv": "ޗެންނާއީ ކޯޕަރޭޝަނުން ދަނީ މިހާރު ހުރި ގްރޫޕްތަކަށް ވުރެ ބޮޑަށް ބައިވެރިވުން ފުޅާކޮށް، ޗެންނާއީގެ އުތުރުގެ ޕާކްތައް ހިމެނޭ ގޮތަށް އާންމު ތަންތަނުގައި ޕާފޯމް ކުރުމުގެ ހުއްދައަށް އެދި އިތުރު ބޭންޑްތަކާއި ލޯކަލް މިއުޒީޝަނުންނަށް ހިތްވަރު ދިނުމަށެވެ"
-  },
-  {
-   "title": "What are those white squares on top of traffic lights actually for?",
-   "link": "https://www.engadget.com/2345408/traffic-light-white-squares-purpose/",
-   "source": "Engadget",
-   "country": "Tech",
-   "category": "Gadgets",
-   "summary": "You might assume the mysterious white squares on top of traffic lights are watching us. And in a way, they are, but not for the reasons you think.",
-   "image": "https://www.engadget.com/img/gallery/what-are-those-white-squares-on-top-of-traffic-lights-actually-for/l-intro-1796831632.jpg",
-   "published": "2026-12-20T18:15:00+00:00",
-   "title_dv": "ޓްރެފިކް ލައިޓްތަކުގެ މަތީގައި ހުންނަ އެ ހުދު މައިދާންތަކަކީ ހަގީގަތުގައި ކޮން އެއްޗަކަށް ހެއްޔެވެ؟",
-   "summary_dv": "ޓްރެފިކް ލައިޓްތަކުގެ މަތީގައި ހުރި ސިއްރުވެރި ހުދު މައިދާންތައް އަޅުގަނޑުމެންނަށް ބަލަހައްޓައިގެން ހުރި ކަމަށް ހީވެދާނެ އެވެ. އަދި އެއްގޮތަކަށް ބުނާނަމަ އެއީ، އެކަމަކު ތިމާ ހީކުރާ ސަބަބުތަކާ ހެދިއެއް ނޫނެވެ."
-  },
-  {
-   "title": "Vaikuntha Ekadashi celebrated at Sri Parthasarathi Perumal Temple",
-   "link": "https://www.thehindu.com/news/cities/chennai/vaikuntha-ekadashi-celebrated-at-sri-parthasarathi-perumal-temple/article71838722.ece",
-   "source": "The Hindu",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "",
-   "image": null,
-   "published": "2026-12-20T18:13:39+00:00",
-   "title_dv": "ވައިކުންތާ އެކަޑަޝީ ފާހަގަކުރަނީ ސްރީ ޕާރތަސަރަތީ ޕެރޫމަލް ފައްޅީގައެވެ"
-  },
-  {
-   "title": "DMK will never act against interests of minorities: Stalin",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/dmk-will-never-act-against-interests-of-minorities-stalin/article71839031.ece",
-   "source": "The Hindu",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "He alleges that the TVK-led government has cheated people in the name of ‘change’",
-   "image": "https://th-i.thgim.com/public/incoming/3jq0y/article71839140.ece/alternates/LANDSCAPE_1200/DSC_2533.JPG",
-   "published": "2026-12-20T18:13:37+00:00",
-   "title_dv": "ދިވެހިރާއްޖެއިން ދުވަހަކުވެސް މައިނޯރިޓީތަކުގެ މަސްލަހަތާ ހިލާފަށް އަމަލު ނުކުރާނެ: ސްޓާލިން",
-   "summary_dv": "އޭނާ ތުހުމަތު ކުރަނީ ޓީވީކޭ އިސްވެ އޮންނަ ސަރުކާރުން ‘ބަދަލު’ ގެ ނަމުގައި މީހުންނަށް އޮޅުވާލާފައިވާ ކަމަށެވެ."
-  },
-  {
-   "title": "ތެލް އަވީވްގެ މުޒާހަރާ ހޫނުވެ، 43 ފުލުހުންނަށް އަނިޔާވެއްޖެ",
-   "link": "https://sun.mv/232251",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T18:12:52.123593+00:00"
-  },
-  {
-   "title": "Book with translation of Melattur Bhagavatha Mela's dance drama Parvathi Parinayamu released",
-   "link": "https://www.thehindu.com/news/cities/chennai/book-with-translation-of-melattur-bhagavatha-melas-dance-drama-parvathi-parinayamu-released/article71838886.ece",
-   "source": "The Hindu",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "",
-   "image": null,
-   "published": "2026-12-20T18:12:36+00:00",
-   "title_dv": "މެލައްޓޫރު ބަގަވަތާ މެލާގެ ޑާންސް ޑްރާމާ ޕަރްވާތީ ޕަރިނަޔަމުގެ ތަރުޖަމާ ހިމެނޭ ފޮތް ނެރެފި އެވެ"
-  },
-  {
    "title": "Maldives reveals evidence to back its claim to Chagos Islands",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZktPOTdqRmNsSkhGeU1JcHVDOUlnN2lrUnRLZTlRMXlHOWZtRDkyemNJSFNuUUVwLWticEthOFpsY3ROVUdHUlo2Zmk0OHVMTV81SFFWa3NJa2J3VEY3VFpsNjlEY0pXZUFmdHRjX1BUOXA5bUlDRWxPN1RsUGNPUUZLWEdNSktlM1lHWnFWdTE3Zkl5YjlpeVBn?oc=5",
    "source": "The Times",
@@ -1373,18 +1658,6 @@
    "image": null,
    "published": "2026-12-20T18:10:53+00:00",
    "title_dv": "މޯލްޑިވްސް އިން ޗަގޯސް އައިލެންޑްސް އަށް ކުރާ ދައުވާ އަށް ތާއީދުކުރާ ހެކިތައް ހާމަކޮށްފި އެވެ"
-  },
-  {
-   "title": "Chile suspends Anglo American copper mine after toxic river spill",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-   "source": "Al Jazeera",
-   "country": "World",
-   "category": "World",
-   "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
-   "image": null,
-   "published": "2026-12-20T18:09:55+00:00",
-   "title_dv": "ވިހަ ކޯރުތަކެއް އުކާލުމުން ޗިލީން އެންގްލޯ އެމެރިކަން ކޮޕާ މައިން ހުއްޓާލައިފި އެވެ",
-   "summary_dv": "އެންގްލޯ އެމެރިކަންގެ ލޮސް ބްރޮންސެސް ކޮޕާ މައިން މާޕޯޗޯ ކޯރު ތަޣައްޔަރު ކުރުމުން އެ މައިން ހިންގުން ހުއްޓާލުމަށް ޗިލީން އަމުރުކުރި އެވެ."
   },
   {
    "title": "The Verge’s 2026 holiday gift guide",
@@ -1411,28 +1684,6 @@
    "summary_dv": "އެމެރިކާގައި އެންމެ ބޭނުންވާ އިންވޭސިވް ސޫފިތަކުގެ ތެރެއިން އެއް ސޫފި ކަމަށްވާ ސްޕޮޓްޑް ލެންޓަންފްލައި އަކީ ކުޑަކަމުދާ ވަރުގެ ފާހަގަކޮށްލެވޭ ގޮތެކެވެ. ޗީޓާ އަށް އެއްކުރެވޭ ވަރަށް ވުރެ ބާރު ސްޕީޑެއްގައި ފަހަތުގައި އެޕެންޑޭޖެއް ވިޕްކޮށްގެން..."
   },
   {
-   "title": "Those black boxes mounted near traffic lights serve a little-known purpose",
-   "link": "https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/",
-   "source": "Engadget",
-   "country": "Tech",
-   "category": "Gadgets",
-   "summary": "Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart.",
-   "image": "https://www.engadget.com/img/gallery/those-black-boxes-mounted-near-traffic-lights-serve-a-little-known-purpose/l-intro-1796922735.jpg",
-   "published": "2026-12-20T18:00:00+00:00",
-   "title_dv": "ޓްރެފިކް ލައިޓްތަކުގެ ކައިރީގައި ބަހައްޓާފައިވާ އެ ކަޅު ފޮށިތަކަކީ މަދު ބަޔަކަށް އެނގޭ މަގުސަދެއް ހާސިލްކުރާ ފޮށިތަކެކެވެ",
-   "summary_dv": "ޓްރެފިކް ސިގްނަލެއް ކައިރީގައި ހުންނަ ކޮންމެ ކަޅު ފޮށިގަނޑަކީ އެއް ފޮށިގަނޑެއް ނޫނެވެ. އެމީހުން މަސައްކަތްކުރާ ގޮތާއި، އެމީހުންނަށް ފާހަގަކުރެވޭ ކަންކަމާއި، އުނދަގޫވާ ތަންތަނާއި، އެމީހުން ވަކިކުރާނެ ގޮތުގެ ބަޔާން ހޯދާށެވެ."
-  },
-  {
-   "title": "\"އިންޒާރާއެކު، ކުދިން ދަންވަރު ބޭރުގައި އުޅޭ މިންވަރު މަދު\"",
-   "link": "https://sun.mv/232249",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T17:57:52.123595+00:00"
-  },
-  {
    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -1443,29 +1694,6 @@
    "published": "2026-12-20T17:57:08+00:00",
    "title_dv": "ބައިރޫތުގެ މެދުތެރޭގައި ހިޒްބުالله އަށް ތާއީދުކުރާ ދިހަހާސް މީހުން ބޮޑު މުޒާހަރާއެއް ކުރެއެވެ",
    "summary_dv": "ހަތިޔާރު އެޅި ޖަމާއަތުގެ ސަޕޯޓަރުން މި މުޒާހަރާ ކުރިއަށް ގެންދަނީ ގާތްގަނޑަކަށް ދެ ދިހަ އަހަރު ދުވަހުގެ ތެރޭގައި ލުބުނާނުގެ ދައުލަތާ ކުރިމަތިލާން ޖެހިފައިވާ އެންމެ ގޯސް ދަނޑިވަޅެއްގަ އެވެ."
-  },
-  {
-   "title": "flydubai hero pilot Smit Machchhar visits Abu Dhabi’s BAPS Hindu Mandir",
-   "link": "https://gulfnews.com/uae/people/flydubai-hero-pilot-smit-machchhar-visits-abu-dhabis-baps-hindu-mandir-1.500790737",
-   "source": "Gulf News",
-   "country": "UAE",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://media.assettype.com/gulfnews/2026-12-20/lk7uqea3/captain.jpg?w=280",
-   "published": "2026-12-20T17:56:18+00:00",
-   "title_dv": "flydubai ގެ ބަޠަލު ޕައިލެޓް ސްމިޓް މަޗްޗާރ އަބޫދާބީގެ ބީއޭޕީއެސް ހިންދޫ މަންދިރަށް ޒިޔާރަތް ކުރައްވަނީ"
-  },
-  {
-   "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-   "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-   "source": "Al Jazeera",
-   "country": "World",
-   "category": "World",
-   "summary": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
-   "image": null,
-   "published": "2026-12-20T17:55:17+00:00",
-   "title_dv": "ދެ ޕާޓީގެ އެއްބަސްވުމަކުން އެމެރިކާގެ ޖާސޫސީ ބާރުތައް އާކުރުން ސާފުވެ، ޓްރަމްޕްގެ މޭޒަށް މިސްރާބު ޖެހި އެވެ",
-   "summary_dv": "ޕްރައިވެސީ އާއި ގައުމީ ސަލާމަތާ ގުޅޭ ކަންބޮޑުވުންތަކާ ގުޅިގެން ހޫނު ބަހުސްތަކެއް ކުރެވެމުންދާ ދަނޑިވަޅެއްގައި ޖާސޫސީ ބާރުތައް އިތުރުކޮށް، ފީސާ އާކުރުމަށް އެމެރިކާގެ ސެނެޓުން ފާސްކޮށްފި އެވެ."
   },
   {
    "title": "Ehbasvun baathil kuriyas vaki hamathakehge mathin masakathuge hama agu dheyn jeheyne: HC",
@@ -1491,40 +1719,6 @@
    "title_dv": "މަރުވި އެކްސިޑެންޓެއްގެ ހަތް އަހަރު ފަހުން ޑްރައިވަރެއްގެ މައްޗަށް ކުށް ސާބިތުވެއްޖެ އެވެ"
   },
   {
-   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
-   "link": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "country": "World",
-   "category": "World",
-   "summary": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
-   "image": null,
-   "published": "2026-12-20T17:46:07+00:00",
-   "title_dv": "ކިއުބާ ‘މަޝްވަރާއަށް ތައްޔާރަށް’ ކަމަށް އދ",
-   "summary_dv": "މި ވާހަކަތައް ދައްކާފައިވަނީ ކިއުބާގެ ސަރުކާރު ވައްޓާލުމަށް ވޮޝިންޓަނުން އަސްކަރީ އޮޕަރޭޝަނެއް ހިންގަން ރާވާފައިވާ ކަމަށް ޝައްކުތައް ބޮޑުވަމުން ދަނިކޮށެވެ."
-  },
-  {
-   "title": "Change these settings on your Blink security cameras right away",
-   "link": "https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/",
-   "source": "Engadget",
-   "country": "Tech",
-   "category": "Gadgets",
-   "summary": "Ensure your footage is secure, and stop your camera from draining its battery.",
-   "image": "https://www.engadget.com/img/gallery/change-these-settings-on-your-blink-security-cameras-right-away/l-intro-1796843986.jpg",
-   "published": "2026-12-20T17:45:00+00:00",
-   "title_dv": "ބްލިންކް ސެކިއުރިޓީ ކެމެރާތަކުގައި މި ސެޓިންގްސްތައް ވަގުތުން ބަދަލުކޮށްލާށެވެ",
-   "summary_dv": "ފޫޓޭޖް ރައްކާތެރިކަން ޔަގީންކޮށް، ކެމެރާގެ ބެޓެރީ ހުސްވުން ހުއްޓުވާށެވެ."
-  },
-  {
-   "title": "ސުކޫލުގެ ފްލައިޓު މޫދަށް ވެއްޓުނު ހާދިސާ ތަހުގީގު ކުރަނީ",
-   "link": "https://sun.mv/232248",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T17:42:52.123596+00:00"
-  },
-  {
    "title": "ފިނި މޫސުމާ ދިމާކޮށް އެއާ ފްރާންސުން ރާއްޖެއަށް ދަތުރުތައް އަލުން ފަށައިފި",
    "link": "https://psmnews.mv/195114",
    "source": "PSM News",
@@ -1533,18 +1727,6 @@
    "summary": "",
    "image": null,
    "published": "2026-12-20T17:42:49.480770+00:00"
-  },
-  {
-   "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-   "source": "Al Jazeera",
-   "country": "World",
-   "category": "World",
-   "summary": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
-   "image": null,
-   "published": "2026-12-20T17:39:17+00:00",
-   "title_dv": "އިބޯލާގެ އަސަރު ކުރި އިރުމަތީ ޑީއާރުސީއަށް ކުރައްވާ ދަތުރުފުޅުގައި ހަނގުރާމަ ހުއްޓާލުމަށް ޑަބްލިއުއެޗްއޯގެ ވެރިޔާ ގޮވާލައްވައިފި އެވެ",
-   "summary_dv": "ޑަބްލިޔުއެޗްއޯގެ ވެރިޔާ ވަނީ ޑީއާރުސީގެ އިރުމަތީ ސަރަހައްދުގެ އިބޯލާގެ އަސަރުގަދަ ޑިސްޓްރިކްޓަކަށް ކުރައްވަމުން ގެންދަވާ ދަތުރުފުޅުގައި ހަނގުރާމަ ހުއްޓާލުމަށް ގޮވާލައްވާފައެވެ."
   },
   {
    "title": "Baby dies of cold in Gaza, fourth since November",
@@ -1556,16 +1738,6 @@
    "image": "https://edition.mv/cdn-cgi/image/width=96,height=96,fit=cover,format=webp/https://images.mihaaru.com/photos/2026/12/20/453850_3_01ea8dd4ba40946ab0f1b12cd73c2866b452f0fc_large.jpg",
    "published": "2026-12-20T17:31:17.751494+00:00",
    "title_dv": "ޣައްޒާގައި ފިނިހޫނުމިނުގައި ތުއްތު ކުއްޖަކު މަރުވެފައިވާއިރު، މިއީ ނޮވެމްބަރު މަހުގެ ފަހުން ހަތަރު ވަނަ ދުވަހެވެ"
-  },
-  {
-   "title": "ބޯޓުން ކަރަންޓު ކެނޑުން: \"އަގުތަކަށް ބަދަލެއް ނާންނާނެ\"",
-   "link": "https://sun.mv/232246",
-   "source": "Sun.mv",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": "https://sun.mv/public/assets/placeholder.gif",
-   "published": "2026-12-20T17:27:52.123598+00:00"
   },
   {
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -1670,18 +1842,6 @@
    "published": "2026-12-20T16:49:13+00:00",
    "title_dv": "ޕެރާ ވެހިކަލް ނުބައިކޮށް ބޭނުން ކުރި ކަމަށް ތުހުމަތު ކުރެވޭ ޕަންޖާބުގެ އޮފިޝަލް ސަސްޕެންޑްކޮށްފި އެވެ",
    "summary_dv": "ލ. ޑިސެމްބަރު 18 ވަނަ ދުވަހު ނެރުނު އަމުރެއްގެ ދަށުން އެ އޮތޯރިޓީން އަމުރުކޮށްފައި ވަނީ..."
-  },
-  {
-   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-   "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-   "source": "Al Jazeera",
-   "country": "World",
-   "category": "World",
-   "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
-   "image": null,
-   "published": "2026-12-20T16:46:28+00:00",
-   "title_dv": "ރަޝިޔާ އާއި ޔޫކްރޭންގެ ހަނގުރާމައިގެ އަސަރު: ކަޅު ކަނޑުގައި ބޯޓުތަކުގެ ހަމަލާތައް ބޮޑުވަމުން އަންނަނީ ކީއްވެގެން ހެއްޔެވެ؟",
-   "summary_dv": "ޖުލައި މަހުން ފެށިގެން ކަޅު ކަނޑާއި އަޒޯވް ކަނޑުގައި ވިޔަފާރި ބޯޓުފަހަރަށް 170 އަށް ވުރެ ގިނަ ހަމަލާ ދީފައިވާ ކަމަށް ރިޕޯޓްތައް ބުނެ އެވެ."
   },
   {
    "title": "France holds teens on terror charges over suspected plot",
@@ -1987,6 +2147,18 @@
    "summary_dv": "ނައިބު ރައީސް މިހެން ވިދާޅުވީ 2025 ވަނަ އަހަރު ބަޑިޖަހައި މަރާލި އޭނާގެ ގާތް އެކުވެރިޔާ ޗާލީ ކިރްކް ކުރިން ހިންގާ ޖަމިއްޔާ ޓާނިން ޕޮއިންޓް ޔޫއެސްއޭ އިން ކުރިއަށް ގެންދިޔަ އެމެރިކާފެސްޓްގައި ވާހަކަ ދައްކަވަމުންނެވެ."
   },
   {
+   "title": "'Stay happy, enjoy my death': 19-year-old student dies by suicide at Kota hostel",
+   "link": "https://timesofindia.indiatimes.com/city/jaipur/stay-happy-enjoy-my-death-19-year-old-student-dies-by-suicide-at-kota-hostel/articleshow/136898727.cms",
+   "source": "Times of India",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "A Madhya Pradesh student was found dead in a Kota hostel, with police suspecting suicide. Suresh Meda studied biology at an institute and had lived at the hostel since 2019. His note blamed nobody and urged roommate…",
+   "image": "https://static.toiimg.com/photo/msid-136899250,imgsize-99430.cms",
+   "published": "2026-12-20T15:26:31+00:00",
+   "title_dv": "'އުފާކޮށް ތިބޭ، އަހަރެންގެ މަރު އުފާކޮށްލަން': ކޮޓާ ހޮސްޓެލްގައި 19 އަހަރުގެ ދަރިވަރަކު އަމިއްލައަށް މަރުވެގެން މަރުވެއްޖެ އެވެ",
+   "summary_dv": "މަދްޔަ ޕްރަދޭޝްގެ ދަރިވަރަކު މަރުވެފައި އޮއްވާ ފެނުނީ ކޮޓާ ހޮސްޓެލްގައި ކަމަށާއި، ފުލުހުން އަމިއްލައަށް މަރުވި ކަމަށް ޝައްކު ކުރެވިފައިވާ ކަމަށެވެ. ސުރޭޝް މެޑާ އިންސްޓިޓިއުޓެއްގައި ބަޔޮލޮޖީ ކިޔަވައިގެން 2019 ވަނަ އަހަރުން ފެށިގެން އެ ހޮސްޓެލްގައި ދިރިއުޅެމުން އަންނައިރު އޭނާގެ ނޯޓުގައި އެއްވެސް މީހެއްގެ މައްޗަށް ތުހުމަތު ނުކޮށް ރޫމްމޭޓަށް އިލްތިމާސްކޮށްފައިވެ އެވެ..."
+  },
+  {
    "title": "Senate burns the midnight oil in last gasp of 119th Congress",
    "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
    "source": "NPR",
@@ -2138,7 +2310,7 @@
    "title_dv": "މަރަދޫނާ މަރާލީ އިހުމާލުވި ޑޮކްޓަރުން ހެއްޔެވެ؟ ކޯޓުން ހުކުމް ކުރަން ނިންމައިފި އެވެ"
   },
   {
-   "title": "Chagos Islands deal threatened by 450-year-old letter by Maldivian king",
+   "title": "Chagos deal threatened by 450-year-old letter by Maldivian king",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdURETkpTU3QwOTJmem9pR0dqQjlTbWZxNmd1eG15S3pJRW9IdE5tS0tiQVVVRjV6TlQyWDhkU3k1VWlQR0ZhblFfaWJuQm5zVDFMc19uSkJDbkowa2MyeEpHbVlZaWtOdldXdVUxYnlWbFRTUVVnU3Nwa1NjMVdONW5FYmFzMmZGUm9KYm9mRS1qdjJ5RUlFOGNNcTNFQkpfU0tnUFdLQ0E?oc=5",
    "source": "Daily Mail",
    "country": "Maldives",
@@ -2351,6 +2523,18 @@
    "summary_dv": "ވިންޓްރީ ހާލަތުގައި އާ ހަފްތާ ފެށޭނީ އީދު ދުވަސްވަރު ނަމަވެސް މަޑު ވައިރޯޅިއެއް ޚުދު ކްރިސްމަސް އަށް ވެސް ދަތުރު ކުރަމުންދާ ކަމަށް ވެސް ވިދާޅުވި އެވެ"
   },
   {
+   "title": "NY brothers bought 147 acres of forest in 1973; protect it forever 53 years on",
+   "link": "https://timesofindia.indiatimes.com/world/us/two-brothers-bought-147-acres-of-adirondack-forest-in-new-york-in-1973-and-53-years-later-alvin-and-richard-figiel-have-made-sure-it-can-never-be-developed-protecting-land-used-by-black-bears-moose-and-bobcats/articleshow/136873315.cms",
+   "source": "Times of India",
+   "country": "India",
+   "category": "Top stories",
+   "summary": "Alvin and Richard Figiel placed a 147-acre Ticonderoga forest under conservation through a donated easement. Accepted in December 2026, it bars development and subdivision while keeping ownership private. Bordering…",
+   "image": "https://static.toiimg.com/photo/msid-136873339,imgsize-1392023.cms",
+   "published": "2026-12-20T13:33:39+00:00",
+   "title_dv": "NY ބްރަދާސް އިން 1973 ވަނަ އަހަރު 147 އަކަމީޓަރުގެ ފަޅު ގަތެވެ؛ އަބަދަށްޓަކައި ރައްކާތެރިކޮށްދޭތާ 53 އަހަރު ފަހުންނެވެ",
+   "summary_dv": "އެލްވިން އާއި ރިޗަޑް ފިގިއެލް ވަނީ ހަދިޔާކުރި އީޒްމަންޓެއްގެ ތެރެއިން 147 އަކަމީޓަރުގެ ޓިކޮންޑެރޯގާ ފަޅެއް ކޮންޒަވޭޝަންގެ ދަށަށް ގެނެސްފަ އެވެ. ޑިސެމްބަރު 2026 ގައި ބަލައިގަތް މި ތަނުގައި ތަރައްގީ އާއި ސަބްޑިވިޝަން މަނާކޮށްފައިވާއިރު މިލްކުވެރިކަން އަމިއްލައަށް ބެހެއްޓިފައިވެ އެވެ. ބޯޑަރިންގ..."
+  },
+  {
    "title": "William drags Christmas tree as family laugh in festive photos",
    "link": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -2361,18 +2545,6 @@
    "published": "2026-12-20T13:33:23+00:00",
    "title_dv": "އާއިލާ ހޭން ތިއްބާ ވިލިއަމް ކްރިސްމަސް ޓްރީ ދަމައިގަންނަނީ އުފާވެރި ފޮޓޯތަކެއްގަ އެވެ",
    "summary_dv": "އެ އާއިލާއިން ނަގާފައިވާ ހަ މީހުންގެ ތެރެއިން އެއް ފޮޓޯއިން ފެންނަނީ ކުރިއަށް އޮތް ބަންދު ދުވަސް ފާހަގަ ކުރުމަށް ތައްޔާރުވަމުންދާތަނެވެ."
-  },
-  {
-   "title": "PM Shehbaz to embark on 2-day Oman visit on Monday",
-   "link": "https://www.dawn.com/news/2052577/pm-shehbaz-to-embark-on-2-day-oman-visit-on-monday",
-   "source": "Dawn",
-   "country": "Pakistan",
-   "category": "Top stories",
-   "summary": "Prime Minister Shehbaz Sharif will undertake a two-day official visit to Oman from Dec 21, the Foreign Office (FO) said on Sunday. In a statement, the FO said the premier would visit the Middle Eastern country at the…",
-   "image": "https://i.dawn.com/thumbnail/2026/11/30141349debfaa4.webp",
-   "published": "2026-12-20T13:31:00+00:00",
-   "title_dv": "ޕީއެމް ޝެހްބާޒް 2 ދުވަހުގެ އޮމާން ދަތުރުފުޅެއްގައި ހޯމަ ދުވަހު ފައްޓަވައިފިއެވެ",
-   "summary_dv": "ޑިސެމްބަރު 21 އިން ފެށިގެން ބޮޑުވަޒީރު ޝެހްބާޒް ޝަރީފް އޮމާނަށް ދެ ދުވަހުގެ ރަސްމީ ދަތުރުފުޅެއް ކުރައްވާނެ ކަމަށް ފޮރިން އޮފީސް (އެފްއޯ) އިން އާދީއްތަ ދުވަހު ބުނެފި އެވެ. އެފްއޯ ނެރުނު ބަޔާނެއްގައި ބުނީ ޕްރިމިއާ މެދުއިރުމަތީގެ ގައުމަށް ޒިޔާރަތް ކުރައްވާނީ..."
   },
   {
    "title": "19 youths arrested with drugs in raid on Facebook-organised party in Udawalawe",
@@ -2417,7 +2589,7 @@
    "country": "Science",
    "category": "UK",
    "summary": "Group greenlights Xuewu Liu, who calls himself ‘an independent inventor’, using chlorine dioxide on 100 people The US Food and Drug Administration (FDA) has given the green light to a clinical trial in which highly…",
-   "image": "https://i.guim.co.uk/img/media/cc199185147afdd154fe78c7b6968f499bdf90f3/1451_0_4549_3642/master/4549.jpg?width=140&quality=85&auto=format&fit=max&s=39555ef738db6a7aca790967c2651b47",
+   "image": "https://i.guim.co.uk/img/media/9ca835658fe28e3cd7f1004fc60c6d503841d5ca/0_0_4782_3827/master/4782.jpg?width=140&quality=85&auto=format&fit=max&s=7ea74a249ffd38f973a5935b25031c7d",
    "published": "2026-12-20T13:10:23+00:00",
    "title_dv": "ކެންސަރު ބަލި މީހުންނަށް ބްލީޗް އިންޖެކްޓް ކުރުމަށް ޗައިނާގެ ރައްޔިތަކަށް ކްލިނިކަލް ޓްރައިއަލްއެއް ހަދަން އެފްޑީއޭ އިން ފާސްކޮށްފި: ‘މިއީ މޮޔަކަމެއް’",
    "summary_dv": "ގްރޫޕް ގްރީންލައިޓް ދީފައިވަނީ އަމިއްލައަށް ‘މިނިވަން އީޖާދުވެރިއެއް’ ކަމަށް ބުނާ ޒުއެވޫ ލިއު އަށް ކްލޮރިން ޑައިއޮކްސައިޑް ބޭނުންކޮށްގެން 100 މީހުންނަށް އެމެރިކާގެ ފުޑް އެންޑް ޑްރަގް އެޑްމިނިސްޓްރޭޝަން (އެފްޑީއޭ) އިން ވަނީ ވަރަށް ބޮޑަށް..."
@@ -2855,17 +3027,6 @@
    "summary_dv": "ޝަރީފް ވިދާޅުވި ގޮތުގައި ޝަފީއު އިސްތިއުފާ ދެއްވީ އޭނާގެ އަމިއްލަ ހާލަތުގެ ސަބަބުން އޭނާގެ އަމިއްލަ ކަންކަމަށް އިތުރު ވަގުތު ހޭދަކުރަން ބޭނުންވެގެންނެވެ."
   },
   {
-   "title": "French bee launches non-stop Paris-Maldives flights, boosting European connectivity at VIA",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1neERaNXowUnNhYnJaTGxkRGxjNTdyU083NzJKemR2cmliMWVsN19SMmFMME5PWlh4VGJR?oc=5",
-   "source": "Howl.link",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": null,
-   "published": "2026-12-20T10:59:31+00:00",
-   "title_dv": "ފްރެންޗް ބީ އިން ހުއްޓުމެއް ނެތި ޕެރިސް-މޯލްޑިވްސް ދަތުރުތައް ފަށައި، ވީއައިއޭގައި ޔޫރަޕްގެ ގުޅުން އިތުރުކޮށްދީފި އެވެ"
-  },
-  {
    "title": "Two men die on M6 after lorry hits broken-down van",
    "link": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -3039,18 +3200,6 @@
    "published": "2026-12-20T10:00:29.317029+00:00"
   },
   {
-   "title": "4 million Americans have no vote in Congress. Who represents them?",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-   "source": "NPR",
-   "country": "USA",
-   "category": "Top stories",
-   "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
-   "image": null,
-   "published": "2026-12-20T10:00:00+00:00",
-   "title_dv": "އެމެރިކާގެ 4 މިލިއަން މީހުންގެ ކޮންގްރެސްގައި ވޯޓެއް ނެތެވެ. އެމީހުން ތަމްސީލުކުރަނީ ކާކު ހެއްޔެވެ؟",
-   "summary_dv": "ގުއާމް، އެމެރިކަން ސަމޯއާ، ނޯތަން މަރިއާނާ އައިލެންޑްސް، ޔޫއެސް ވާޖިން އައިލެންޑްސް، ޕުއެރްޓޯ ރީކޯ އަދި ވޮޝިންޓަން ޑީސީގެ ރައްޔިތުން އިގްތިސާދަށް ޙިއްޞާކޮށް އަސްކަރިއްޔާގައި ޚިދުމަތް ކުރާ ނަމަވެސް ކޮންގްރެސްގައި ވޯޓެއް ނެތެވެ."
-  },
-  {
    "title": "What to know about Trump Accounts — and their $1,000 gift",
    "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
    "source": "NPR",
@@ -3061,6 +3210,18 @@
    "published": "2026-12-20T10:00:00+00:00",
    "title_dv": "ޓްރަމްޕް އެކައުންޓްސް އާއި ބެހޭ ގޮތުން އެނގެންޖެހޭ ކަންތައްތައް — އަދި އޭގެ 1،000 ޑޮލަރުގެ ހަދިޔާ",
    "summary_dv": "ބައެއް ބެލެނިވެރިން އެކައުންޓްތައް ކްލެއިމް ނުކޮށް ދޫކޮށްލަނީ ރައީސް ޓްރަމްޕާ ގުޅުން އޮތުމާއި ޕްރައިވެސީގެ ކަންބޮޑުވުންތަކުގެ ސަބަބުންނެވެ."
+  },
+  {
+   "title": "4 million Americans have no vote in Congress. Who represents them?",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+   "source": "NPR",
+   "country": "USA",
+   "category": "Top stories",
+   "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+   "image": null,
+   "published": "2026-12-20T10:00:00+00:00",
+   "title_dv": "އެމެރިކާގެ 4 މިލިއަން މީހުންގެ ކޮންގްރެސްގައި ވޯޓެއް ނެތެވެ. އެމީހުން ތަމްސީލުކުރަނީ ކާކު ހެއްޔެވެ؟",
+   "summary_dv": "ގުއާމް، އެމެރިކަން ސަމޯއާ، ނޯތަން މަރިއާނާ އައިލެންޑްސް، ޔޫއެސް ވާޖިން އައިލެންޑްސް، ޕުއެރްޓޯ ރީކޯ އަދި ވޮޝިންޓަން ޑީސީގެ ރައްޔިތުން އިގްތިސާދަށް ޙިއްޞާކޮށް އަސްކަރިއްޔާގައި ޚިދުމަތް ކުރާ ނަމަވެސް ކޮންގްރެސްގައި ވޯޓެއް ނެތެވެ."
   },
   {
    "title": "Vijitha Herath meets Sri Lankans living in Russia",
@@ -3085,16 +3246,6 @@
    "published": "2026-12-20T09:55:22+00:00",
    "title_dv": "އޮސްޓްރޭލިއާގެ ޓްރެވިސް ހެޑް ޕީއެސްއެލްގެ ރެކޯޑް ޑީލެއް މުލްތާން ސުލްޓަންސް އިން ހުށަހެޅި ކަމަށް ރިޕޯޓްތައް ބުނެ އެވެ",
    "summary_dv": "އޮސްޓްރޭލިއާގެ ބެޓަރު ޓްރެވިސް ހެޑް އަށް 2028 ވަނަ އަހަރުން ފެށިގެން ޕާކިސްތާން ސުޕަ ލީގު (ޕީއެސްއެލް) ފްރެންޗައިޒް މުލްތާން ސުލްޓަންސް އިން 15 މިލިއަން ޑޮލަރުގެ ތިން އަހަރުގެ ކޮންޓްރެކްޓެއް ހުށަހަޅައިފި އެވެ."
-  },
-  {
-   "title": "Girl thought to be dying got 5 lakh Christmas cards in 1960; she's now 75",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-9-year-old-virginia-girl-thought-to-be-dying-in-1960-received-more-than-half-a-million-christmas-cards-so-many-that-an-air-force-plane-had-to-carry-them-she-survived-and-at-75-she-would-still-love-to-get-one/articleshow/136893335.cms",
-   "source": "Times of India",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "At nine, Virginia’s Dorothy Ridgeway wished for Christmas cards while receiving treatment in 1960. Her request crossed borders, bringing more than half a million cards that overwhelmed Hardy’s post office. An Air Force…",
-   "image": "https://static.toiimg.com/photo/msid-136893497,imgsize-30630.cms",
-   "published": "2026-12-20T09:54:00+00:00"
   },
   {
    "title": "Houthinge drone akun Jeddah ge gas facility akah hamalaadheefi",
@@ -3141,16 +3292,6 @@
    "published": "2026-12-20T09:42:00+00:00",
    "title_dv": "ލޯ ޕްރެޝަރ ސިސްޓަމެއް ރާއްޖެ ކައިރިއަށް އައުމާއެކު ބައެއް ސަރަހައްދުތަކަށް ބޯކޮށް ވާރޭވެހޭނެ ކަމަށް ލަފާކުރެވެ އެވެ",
    "summary_dv": "ބެންގަލް ފަޅުގެ ހުޅަނގު ދެކުނުގެ ލޯ ޕްރެޝަރ ސަރަހައްދެއް ހުޅަނގަށް ދަތުރުކުރާއިރު، ޖަޒީރާގެ ދެކުނު އައްސޭރިފަށާ އެއްވަރަށް 100 މިލިމީޓަރަށްވުރެ ބޯކޮށް ވާރޭވެހޭނެ ކަމަށް ޑިޕާޓްމަންޓް އޮފް މީޓިއޮރޮލޮޖީން..."
-  },
-  {
-   "title": "Bengal girl, 9, sets record playing 28 songs on mouth organ in an hour",
-   "link": "https://timesofindia.indiatimes.com/life-style/people/meet-toshani-khatua-the-nine-year-old-west-bengal-girl-who-played-the-tunes-of-28-hindi-and-bengali-songs-on-a-mouth-organ-in-one-continuous-hour-and-earned-a-record-from-the-india-book-of-records/articleshow/136893198.cms",
-   "source": "Times of India",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "Toshani Khatua, a Class 3 student from West Bengal, earned India Book of Records recognition after performing 28 Hindi and Bengali songs on the harmonica in one hour on October 23, 2026. She learned the instrument from…",
-   "image": "https://static.toiimg.com/photo/msid-136893275,imgsize-745856.cms",
-   "published": "2026-12-20T09:38:04+00:00"
   },
   {
    "title": "Indian fishing boat seized with over two tonnes of beedi leaves off Chilaw",
@@ -3343,16 +3484,6 @@
    "published": "2026-12-20T08:49:43+00:00"
   },
   {
-   "title": "For discerning guests of this private island resort, one visit is never enough. I set out to find out why",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaVIyUC1jdnFZbUQ1SU9IYjZCMEowNEJFMDlyMS1paVZyZmw1NktNMHA2QThlYXRiQllnNjNyU21WeHNmbm9USUE5cTE3Q1ppQ0hBeVNEdUFDT2FlNUo3NGdzLUlIa2hjbUtIMnk4d3ZpU2VVMTRUdi1UckJzOWt6dkwyRHBMVjlwRFk4?oc=5",
-   "source": "Homes To Love",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": null,
-   "published": "2026-12-20T08:49:27+00:00"
-  },
-  {
    "title": "މާޅޮހު ބަނދަރުގެ މަސައްކަތް ނިމުމަކާ ގާތަށް",
    "link": "https://psmnews.mv/195190",
    "source": "PSM News",
@@ -3460,18 +3591,6 @@
    "published": "2026-12-20T07:56:19+00:00"
   },
   {
-   "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
-   "link": "https://www.dawn.com/news/2052554/vance-calls-out-hecklers-at-conservative-event-lambastes-illegal-immigrants-corporate-america",
-   "source": "Dawn",
-   "country": "Pakistan",
-   "category": "Top stories",
-   "summary": "US Vice President JD Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the US-Iran…",
-   "image": "https://i.dawn.com/thumbnail/2026/12/20123434f47ac21.webp",
-   "published": "2026-12-20T07:45:42+00:00",
-   "title_dv": "ކޮންޒަވޭޓިވް އިވެންޓެއްގައި ވެންސް ގޮވާލަނީ ހެކްލަރސް އަށް، ގަވާއިދާ ހިލާފަށް އުޅޭ މީހުން، ކޯޕަރޭޓް އެމެރިކާ އަށް ލަމްބާސްޓް ކުރައްވައެވެ",
-   "summary_dv": "އެމެރިކާގެ ނައިބު ރައީސް ޖޭޑީ ވެންސް އަށް ހޮނިހިރު ދުވަހު ފީނިކްސްގައި ޒުވާން ކޮންޒަވޭޓިވުންގެ ބޮޑު ޖަލްސާއެއްގައި ވާހަކަފުޅު ދައްކަވަމުން ތަކުރާރުކޮށް ހެކްލިންގ އާއި އެކި ދިމަދިމާލަށް ކުރިމަތިވި ބޫސްތަކާ ކުރިމަތިލާން ޖެހުނެވެ."
-  },
-  {
    "title": "Doctors could have saved my husband's life - but they let him die",
    "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -3532,26 +3651,6 @@
    "summary_dv": "މޯލްޑިވިއަންގެ ކަރަންޓުގެ ހިދުމަތަށް 77 އަހަރު ފުރުމުގެ މުނާސަބަތުގައި އަލުން ޑިޒައިންކޮށްފައިވާ ވެބްސައިޓާއި އެހެނިހެން މަސައްކަތްތައް ސްޓެލްކޯއިން ތައާރަފްކޮށްފި އެވެ."
   },
   {
-   "title": "އަލް މަނާސިކް ގްރޫޕްގެ ހަވާލުގައި ގިނަ ބަޔަކު މި މަހު އުމްރާއަށް",
-   "link": "https://mihaaru.com/news/163972",
-   "source": "Mihaaru",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": null,
-   "published": "2026-12-20T06:58:24+00:00"
-  },
-  {
-   "title": "އެންޑްރިކް ރެއާލް ދޫކޮށް ދިއުމުގެ ދޮރު ބަންދުވެއްޖެ: މޮރީނިއޯ",
-   "link": "https://mihaaru.com/world_sports/163974",
-   "source": "Mihaaru",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": null,
-   "published": "2026-12-20T06:51:47+00:00"
-  },
-  {
    "title": "Foalhavahi 2 mastherey Mauritius ah dheyn UK in reyvumun Raajje in adu gadha kohlaifi",
    "link": "https://dhauru.com/post/news/47451",
    "source": "Dhauru",
@@ -3588,16 +3687,6 @@
    "summary_dv": "އިސްރާއީލުގައި ސަރުކާރާ ދެކޮޅު އެތައް ހާސް ބަޔަކު ބޮޑު ހައިވޭއެއް ބަންދުކޮށް އަލިފާން ރޯކޮށްލިއިރު، މި މަހުގެ ކުރީކޮޅު ބޮޑުވަޒީރު ގާޑީ އައިސެންކޯޓް ވެރިކަމާ ހަވާލުވެވަޑައިގެންނެވި ފަހުން މިހާތަނަށް ބޭއްވި އެންމެ ބޮޑު އެއްވުމުގައި ހޮނިހިރު ދުވަހުގެ ރޭ..."
   },
   {
-   "title": "ފްލައިން ސްކޫލްގެ މަތިންދާބޯޓު މޫދަށް ވެއްޓުނު ހާދިސާގެ ތަހުގީގު ކަމާބެހޭ އިދާރާތަކުން ފަށައިފި",
-   "link": "https://mihaaru.com/news/163969",
-   "source": "Mihaaru",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": null,
-   "published": "2026-12-20T06:22:33+00:00"
-  },
-  {
    "title": "License nethi ulhadhu thah dhuhvaa bidheyseen vaguthun deport kuranee",
    "link": "https://dhauru.com/post/news/47450",
    "source": "Dhauru",
@@ -3630,16 +3719,6 @@
    "summary": "",
    "image": null,
    "published": "2026-12-20T06:00:33.388580+00:00"
-  },
-  {
-   "title": "Las Vegas homeowners challenge rental rules; judge strikes down key provisions",
-   "link": "https://timesofindia.indiatimes.com/world/us/las-vegas-area-homeowners-challenged-clark-countys-short-term-rental-rules-after-struggling-to-obtain-licences-a-federal-judge-found-the-licensing-process-and-inspection-provisions-unconstitutional-but-upheld-many-limits/articleshow/136890303.cms",
-   "source": "Times of India",
-   "country": "India",
-   "category": "Top stories",
-   "summary": "A Nevada court ruled Clark County’s short-term rental licensing system violated due process and found residential inspections breached Fourth Amendment protections absent pre-compliance review. The county’s application…",
-   "image": "https://static.toiimg.com/photo/msid-136890377,imgsize-1558239.cms",
-   "published": "2026-12-20T05:52:46+00:00"
   },
   {
    "title": "Israel ge aa sarukaara dhekolhah varugadha muzaaharathakeh",
@@ -3708,17 +3787,6 @@
    "published": "2026-12-20T05:22:02+00:00",
    "title_dv": "އެއާ ފްރާންސް އިން ވިންޓާ ސީޒަނަށް ސީދާ ޕެރިސް ދަތުރުތައް މާލޭއަށް އަލުން ފަށައިފި އެވެ",
    "summary_dv": "އެއާ ފްރާންސް އިން ވިންޓަރ އަށް ހަފްތާއަކު ދެ ފަހަރު ސީދާ ޕެރިސް-މާލޭ ދަތުރުތައް އަލުން ފަށާއިރު، ފަތުރުވެރިކަމުގެ ޕީކް ސީޒަންގައި ފްރާންސް-މޯލްޑިވްސް ގުޅުން އިތުރުވެގެންދެއެވެ."
-  },
-  {
-   "title": "Pakistan rushes 100 tonnes of relief aid to cyclone-hit Maldives",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5GYmRMWlRiYjhVM0Z1WW9zSlNMcFlZZWZXcHdmOFROaFJTanVOajJIdVhNcW5LdHlzaTRJ?oc=5",
-   "source": "Howl.link",
-   "country": "Maldives",
-   "category": "Top stories",
-   "summary": "",
-   "image": null,
-   "published": "2026-12-20T05:06:07+00:00",
-   "title_dv": "ތޫފާނުގެ އަސަރު ކުރި މޯލްޑިވްސް އަށް ޕާކިސްތާނުން 100 ޓަނުގެ ރިލީފް އެހީ އަވަސްކޮށްލައިފި އެވެ"
   },
   {
    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
@@ -3845,6 +3913,18 @@
    "summary_dv": "މި މަތިންދާބޯޓު ޕައިލެޓް ކުރަމުން ދިޔައީ އެކަޑަމީގައި ނަންނޯޓް ކުރި އިންޑިއާ ދަރިވަރެކެވެ."
   },
   {
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "country": "World",
+   "category": "Science & Tech",
+   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+   "published": "2026-12-20T00:40:33+00:00",
+   "title_dv": "އަހަރެންގެ ފޯނު ކޯލްތައް ކުރަން އެއައި ބޮޓެއް ގާތު އެދުނީމެވެ. މިއޮތީ ވީގޮތް",
+   "summary_dv": "އެއައި ބޮޓްތަކުން އިންސާނުންގެ ފަރާތުން ފޯނު ކޯލްތައް ކުރަމުންދަނީ އެމީހުންގެ އެތައް މިލިއަން ބަޔަކު - އެކަމަކު އިންޒާރެއް އެބައޮތެވެ."
+  },
+  {
    "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
    "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
    "source": "NPR",
@@ -3869,26 +3949,28 @@
    "summary_dv": "ބީބީސީގެ ވިކްޓޯރިއާ ގިލް ވިސްނާލަނީ ދޫނި ލަވައިން އިންސާނުންނަށް އަރާމު ލިބިގެންދާނެ ގޮތުގެ ފަހަތުގައިވާ ސައިންސްއާ މެދުގައެވެ."
   },
   {
-   "title": "The year AI got better, and the backlash got worse",
-   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "source": "The Verge",
-   "country": "Tech",
-   "category": "Gadgets",
-   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…",
-   "image": null,
-   "published": "2026-12-20T00:06:08+00:00"
+   "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+   "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "country": "World",
+   "category": "World",
+   "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d44/live/6839c040-fc04-11f1-857b-116d6e26972c.jpg",
+   "published": "2026-12-20T00:16:54+00:00",
+   "title_dv": "ބައްލަވާ: ޓެލްއަވީވްގެ މަގުތަކަށް އެތައް ހާސް ބަޔަކު މުޒާހަރާގެ ބައިވެރިން ނުކުމެފައިވަނީ ކީއްވެގެންތޯ",
+   "summary_dv": "ވެރިކަމުން ދުރުކޮށްފައިވާ ބޮޑުވަޒީރު ބެންޖަމިން ނަތަންޔާހޫ ވަނީ އަލަށް އިންތިހާބުވި ގާދީ އައިސަންކޯޓް ވައްޓާލުމަށް މުޅި ގައުމުގައި މުޒާހަރާތައް ބާއްވަން ގޮވާލައްވައިފަ އެވެ."
   },
   {
-   "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
-   "source": "NPR",
-   "country": "USA",
-   "category": "Top stories",
-   "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
-   "image": null,
-   "published": "2026-12-19T22:31:42+00:00",
-   "title_dv": "'ކެތްތެރިކަން ޕެކްކޮށްލައްވާ،' ތޫފާންތަކުގެ ސަބަބުން ޗުއްޓީ ދަތުރުތަކަށް ނުރައްކާވާތީ ޑީއޯޓީން ބުނެ އެވެ",
-   "summary_dv": "އަންގާރަ ދުވަހުން ފެށިގެން އެމެރިކާގެ މެދުތެރެއާއި އިރުމަތީ ސަރަހައްދުތަކުގައި ސްނޯއާއި ވައިރޯޅިއާއި ގަދަ ގުގުރުމާއެކު ވައިގެ މަގުތަކާއި އެއްގަމު ދަތުރުފަތުރުގެ ސަބަބުން އެތައް މިލިއަނެއްހާ މީހުންނަށް ގެއްލުން ލިބިދާނެއެވެ."
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "country": "World",
+   "category": "Science & Tech",
+   "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+   "published": "2026-12-19T23:05:29+00:00",
+   "title_dv": "އޭނާގެ އިމްތިހާނުގެ ތަފާތު ނަތީޖާތަކުން އޭއައި އިން މަކަރު ހަދާފައިވާ ކަމުގެ ޝައްކު އުފެދުނެވެ - ދެން އޭނާ ފެނުނީ މަރުވެފައި އޮއްވަ އެވެ",
+   "summary_dv": "ސްޓަޑީ ކޯޗު ލީ ޖިން ވޫގެ މަރުގެ ސަބަބުން ކޮރެއާގެ ޒުވާނުންގެ މުސްތަގުބަލު ކަނޑައެޅުމުގައި އިމްތިހާނުތަކުން އަދާކުރާ ބޮޑު ދައުރަށް ސަމާލުކަން ލިބެ އެވެ."
   },
   {
    "title": "Google Pixel 11a makes a surprising appearance in an electronics store in Australia",
@@ -3903,6 +3985,18 @@
    "summary_dv": "ރެޑިޓަރަކު އޮސްޓްރޭލިއާގެ ބޮޑެތި އިލެކްޓްރޯނިކްސް ރީޓެއިލް ވިޔަފާރިކުރާ ޖޭބީ ހައި-ފައިގެ ތެރެއަށް ވަދެ، ފިހާރައިގެ އެކި ހިސާބުތަކުގައި އެކި ދިމަދިމާލުގައި ހުރި އިންޓަރެކްޓިވް ފޯނު ކޮމްޕެރިޝަން ސްކްރީންތަކުން ކުރިއަށް އޮތް ގޫގުލް ޕިކްސެލް 11a ފެނުނެވެ. އެ ތަސްވީރު އެއްގޮތްވާހެން ހީވަނީ..."
   },
   {
+   "title": "King's Christmas message to come from Highgrove for first time",
+   "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce3/live/afa1fc30-fbbf-11f1-9370-d5018922a27d.jpg",
+   "published": "2026-12-19T22:02:29+00:00",
+   "title_dv": "ކިންގްގެ ކްރިސްމަސް މެސެޖު ފުރަތަމަ ފަހަރަށް ހައިގްރޯވް އިން އަންނަނީ",
+   "summary_dv": "ގިނަ ފަހަރަށް ރަސްގެފާނު ވަގުތު ހޭދަކުރައްވަނީ ކްރިސްމަސް ދުވަހުގެ ކުރިން ދުވަސްތަކުގައި ގްލޯސްޓާޝަޔަރގައި ހުންނަ އަމިއްލަ ގެކޮޅުގަ އެވެ."
+  },
+  {
    "title": "Gravitational wave discoveries reveal black hole mysteries",
    "link": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
    "source": "Phys.org",
@@ -3913,6 +4007,18 @@
    "published": "2026-12-19T22:00:01+00:00",
    "title_dv": "ގްރެވިޓޭޝަނަލް ރާޅު ހޯދުމުން ކަޅުވަޅީގެ ސިއްރުތައް ހާމަވެގެންދެއެވެ",
    "summary_dv": "ޔުނިވާސިޓީ އޮފް ބާމިންހަމްގެ އެސްޓްރޯފިޒިސިސްޓުންނަކީ ބައިނަލްއަގްވާމީ އެއްބާރުލުމެއްގެ ބައެކެވެ."
+  },
+  {
+   "title": "Strictly Come Dancing crowns its latest winner",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "country": "UK",
+   "category": "Top stories",
+   "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f3/live/4df56ab0-fbf3-11f1-b462-6bbda1ac84cb.jpg",
+   "published": "2026-12-19T21:49:01+00:00",
+   "title_dv": "ސްޓްރިކްޓްލީ ކަމް ޑާންސިންގެ އެންމެ ފަހުގެ ވަނަ ހޯދި ފަރާތަށް ތަށި އުފުލާލައިފި އެވެ",
+   "summary_dv": "ބާކީ ތިބި ތިން ދެމަފިރިން ވަނީ ހޮނިހިރު ދުވަހު ބީބީސީ ވަން ޝޯގެ ފައިނަލަށް ޑާންސް ފްލޯރަށް ނުކުމެފަ އެވެ."
   },
   {
    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
@@ -3975,6 +4081,18 @@
    "summary_dv": "ރާއްޖޭގެ ބައެއް ހިސާބުތައް ހިއްކާ ހާލަތުގައި ޖުމްލަ 148 ދުވަހު އޮތެވެ."
   },
   {
+   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "country": "World",
+   "category": "World",
+   "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+   "published": "2026-12-19T19:12:38+00:00",
+   "title_dv": "އެމެރިކާއިން އިސްރާއީލަށް ހަ ބިލިއަން ޑޮލަރުގެ ހަތިޔާރު ފޮނުވަން ރާވާފައިވާތީ ޓޮޕް ޑިމޮކްރެޓުން 'ރުޅިގަދަވެއްޖެ' އެވެ",
+   "summary_dv": "އެމެރިކާގެ ޑިޕާޓްމަންޓް އޮފް ސްޓޭޓް އިން ބުނީ އެކުވެރި ހަތަރު ގައުމަކަށް 7.8 ބިލިއަން ޑޮލަރު (6.1 ބިލިއަން ޕައުންޑް) ހަތިޔާރު ވިއްކާނެ ކަމަށެވެ."
+  },
+  {
    "title": "Deal: the Samsung Galaxy S26 Ultra is under $1,000 again",
    "link": "https://www.gsmarena.com/deal_the_samsung_galaxy_s26_ultra_is_under_1000_again-news-75976.php",
    "source": "GSMArena",
@@ -3999,16 +4117,27 @@
    "summary_dv": "ޔުނިވާސިޓީ އޮފް ވާސޯގެ ފެކަލްޓީ އޮފް ފިޒިކްސްގެ ޓީމަކުން ވްރޮކްލޯ ޔުނިވާސިޓީ އޮފް ސައިންސް އެންޑް ޓެކްނޮލޮޖީގެ ސައިންސްވެރިންނާއި މުންސްޓާ، ޕްރާގް އަދި ގްރެނޯބްލްގެ ރިސާޗް ސެންޓަރުތަކުގެ ސައިންސްވެރިންނާ ގުޅިގެން..."
   },
   {
-   "title": "Our favorite Installer things of 2026",
-   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "source": "The Verge",
-   "country": "Tech",
-   "category": "Gadgets",
-   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This…",
+   "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+   "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+   "source": "The Guardian",
+   "country": "World",
+   "category": "World",
+   "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains…",
+   "image": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=801169ae24ac3ce3c5a42560cfd09b8d",
+   "published": "2026-12-19T18:33:08+00:00",
+   "title_dv": "އެލް ނީނޯގެ ސަބަބުން ތެޔޮ ޖަހާފައިވާ ކާރިސާވެރި ވާރޭގައި އިކުއެޑޯގައި 12 މީހަކު މަރުވެއްޖެ އެވެ",
+   "summary_dv": "އައްސޭރިފަށުގެ ރަށެއް ކަމަށްވާ ސެން ވިސެންޓޭ އާއި އެހެނިހެން ސަރަހައްދުތަކަށް މެދުނުކެނޑި ވާރޭވެހި ފްލެޝް ފްލަޑިންގްގެ ސަބަބުން މުޖުތަމައުތައް ހަލާކުވެފައިވާ ކަމަށް ވެސް ވިދާޅުވި އެވެ."
+  },
+  {
+   "title": "Chagos Islands deal in doubt as Maldives makes fresh sovereignty claim",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY1hmaWZoTHBaVGl0TEVuMVBnX1pxa0diUUpCdDRCR2hPRHVfMW1SclVaUDBncVE1Q0E1NGhVMjB4OElqQ2lfNl9EeXMxWk1kNU1BYy0tUE9Ed01tc2k1M09vT3hCU3YwdjFDT19KZGtoSi1SR0Uwd0RfY2RrZWgyTHlSb3JUUXVWaTJ2RDEtQW9wSElMWkt6SWQ0dEwwVWF4bWxNa1d0SmMybEtCV290VlhhRQ?oc=5",
+   "source": "The Independent",
+   "country": "Maldives",
+   "category": "Top stories",
+   "summary": "",
    "image": null,
-   "published": "2026-12-19T18:42:05+00:00",
-   "title_dv": "އަޅުގަނޑުމެން އެންމެ ގަޔާވާ 2026 ވަނަ އަހަރުގެ އިންސްޓޯލަރ ކަންތައްތައް",
-   "summary_dv": "ހައި، ރައްޓެހިން! ދުނިޔޭގެ އެންމެ ރަނގަޅު އަދި ވަރޖް-އިސްޓް ތަކެތީގެ ގައިޑް ކަމަށްވާ އިންސްޓޯލަރ ނަންބަރު 156 އަށް މަރުހަބާ. (މިތަނަށް އަލަށް ވަންނަނަމަ މަރުހަބާ ކިޔަން، ހޫނުގަދަކޮށް ތިބޭ، އަދި ހަމައެހެންމެ އިންސްޓޯލަރ ހޯމްޕޭޖުން ކުރީގެ ހުރިހާ އެޑިޝަންތަކެއް ކިޔައިލެވޭނެއެވެ.) މި..."
+   "published": "2026-12-19T18:27:00+00:00",
+   "title_dv": "މޯލްޑިވްސް އިން ތާޒާ އިސްތިގުލާލީ ދައުވާ ކުރާއިރު ޗަގޯސް އައިލެންޑްސް އާއި މެދު ޝައްކު އުފެދިފައިވެ އެވެ"
   },
   {
    "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
@@ -4059,6 +4188,18 @@
    "summary_dv": "ދަތުރުކުރުމަކީ ސްޓްރެސް ބޮޑު އަދި ވަރުބަލި ކަމެއް ކަމުގައި ވެދާނެ ކަމަށާއި ހާއްސަކޮށް ދިގު ދަތުރުތަކުގައި ނުވަތަ ރޯޑްޓްރިޕްތަކުގައި ވެސް ރަނގަޅު ގެޖެޓްތަކާއި އެކްސެސަރީޒްތައް ހުރުމަކީ ކޮންމެ ދަތުރެއް ވެސް އަރާމު އަދި ފަސޭހަ ކަމަކަށް ވެދާނެ އެވެ."
   },
   {
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "country": "World",
+   "category": "World",
+   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+   "published": "2026-12-19T17:22:40+00:00",
+   "title_dv": "ރޫމިނިއާ އިން ތުހުމަތު ކުރަނީ ނޭޓޯ ގައުމުގެ ކަނޑުގެ ސަރަހައްދުގައި މުދާ އުފުލާ ތިން ބޯޓަކަށް ރަޝިޔާއިން ހަމަލާދީފައިވާ ކަމަށެވެ",
+   "summary_dv": "ޔޫކްރޭނަށް ތާއީދުކުރާ ގައުމުތަކާ ދެކޮޅަށް ރަޝިޔާއިން އަޅާފައިވާ ފިޔަވަޅުތަކާ ގުޅިގެން މުޅި ޔޫރަޕްގައި ދަނީ ކަންބޮޑުވުން ބޮޑުވަމުންނެވެ."
+  },
+  {
    "title": "Genomes reveal the unique history of Norway's ancient brewing yeast",
    "link": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
    "source": "Phys.org",
@@ -4067,6 +4208,29 @@
    "summary": "For thousands of years, people have relied on the yeast species Saccharomyces cerevisiae to make food and drink. Kveik is a distinctive variety of this yeast that has been used to brew beer in Western Norway for…",
    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/detail-of-a-yeast-ring.jpg",
    "published": "2026-12-19T17:00:02+00:00"
+  },
+  {
+   "title": "Chagos deal threatened by 450-year-old royal letter",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN254UlJoVXhVZXdhMGt2UmpRRDZoSUtZQTFhLThCQTAySjA3akE1djJoMFg4X0tPbHRVMjg1VzR1eFMyTm13dGhUWjZjYWFyQUpvQ2kxeGxheGhMUHlDQnpmbmdzSXhxa2IzYkMyTUVkMl9FME1KLVQ2MFAwSVlPM1k3bzN6RTZyQlhr?oc=5",
+   "source": "The Telegraph",
+   "country": "Maldives",
+   "category": "Top stories",
+   "summary": "",
+   "image": null,
+   "published": "2026-12-19T16:42:00+00:00",
+   "title_dv": "ޗާގޯސް ޑީލް އަށް އިންޒާރު ދީފައި ވަނީ 450 އަހަރު ދުވަހުގެ ޝާހީ ސިޓީއަކުންނެވެ"
+  },
+  {
+   "title": "Redmi Turbo 6 Max may not be called that after all",
+   "link": "https://www.gsmarena.com/redmi_turbo_6_max_may_not_be_called_that_after_all-news-75989.php",
+   "source": "GSMArena",
+   "country": "Tech",
+   "category": "Phones",
+   "summary": "The upcoming successor to the Redmi Turbo 5 Max, which launched in January, has had a bunch of details leaked so far, but now there's a possible twist. According to a new post from Digital Chat Station on Weibo, the…",
+   "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-turbo-6-max-name/-184x111/gsmarena_000.jpg",
+   "published": "2026-12-19T16:09:02+00:00",
+   "title_dv": "ރެޑްމީ ޓާބޯ 6 މެކްސް އަށް ކޮންމެ ގޮތެއްވިޔަސް އެގޮތަށް ނުކިޔާފާނެ އެވެ",
+   "summary_dv": "ޖެނުއަރީ މަހު ނެރުނު ރެޑްމީ ޓާބޯ 5 މެކްސްގެ ފަހަތުން އަންނަ ފިލްމުގެ ތަފްސީލުތަކެއް މިހާތަނަށް ލީކުވެފައިވީ ނަމަވެސް މިހާރު އެބައޮތް ޓްވިސްޓެއް އުފެދިދާނެ އެވެ. ވެއިބޯގައި ޑިޖިޓަލް ޗެޓް ސްޓޭޝަނުން ކުރި އާ ޕޯސްޓެއްގައިވާ ގޮތުން، އެ..."
   },
   {
    "title": "Removing short polymer chains helps organic semiconductors perform more consistently",
@@ -4112,7 +4276,8 @@
    "category": "Education",
    "summary": "",
    "image": null,
-   "published": "2026-12-19T13:00:05+00:00"
+   "published": "2026-12-19T13:00:05+00:00",
+   "title_dv": "ކުޅިވަރު: ކޮބޫގާބޭ ބޭނުން ކުރަން މޯލްޑިވްސް އެކްސްޕޯޝަރ ވޯލްޑް ޔުނިވަރސިޓީގައި"
   },
   {
    "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
@@ -4589,18 +4754,6 @@
    "summary_dv": "ޖިމް އަލް ޚަލީލީ އަކީ ތިއަރީ ފިޒިކްސްގެ ޕްރޮފެސަރެއްގެ އިތުރުން ލިޔުންތެރިއެއް އަދި ބްރޯޑްކާސްޓަރެކެވެ. މިއަހަރު އޭނާ ދެއްވާނީ ޝަރަފުވެރި ރޯޔަލް އިންސްޓިޓިއުޝަނަށް ކްރިސްމަސް ލެކްޗަރތަކެއް ކަމަށާއި، އެ ލެކްޗަރތަކުގައި އޭނާ ތަހުގީގު ކުރައްވާނީ ބިރުވެރި ސައިންސްގެ..."
   },
   {
-   "title": "2026 expected to be UK's warmest year on record, Met Office says",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Science",
-   "country": "Science",
-   "category": "UK",
-   "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6345/live/3c05d070-f9ef-11f1-857b-116d6e26972c.jpg",
-   "published": "2026-12-17T00:51:09+00:00",
-   "title_dv": "2026 ވަނަ އަހަރަކީ އިނގިރޭސިވިލާތުގައި ރެކޯޑް ކުރެވިފައިވާ އެންމެ ހޫނު އަހަރު ކަމަށް ލަފާކުރެވޭ ކަމަށް މެޓް އޮފީހުން ބުނެފި އެވެ",
-   "summary_dv": "މި އަހަރު ޖެހިޖެހިގެން ދެވަނަ އަހަރަށް ރެކޯޑް އެވްރެޖް އަހަރީ ފިނިހޫނުމިން ފަހަނައަޅައި ދާނެ ކަމަށް ބެލެވެ އެވެ."
-  },
-  {
    "title": "2 min read Villa College Hosts Global Entrepreneurship Week Maldives 2026 To Advance Collaborative Innovation 22 Nov 2026",
    "link": "https://villacollege.edu.mv/villa-college-hosts-global-entrepreneurship-week-maldives-2026-to-advance-collaborative-innovation/997",
    "source": "Villa College",
@@ -4861,6 +5014,17 @@
    "title_dv": "ޑީޔޫ މިހާރު ނިސްބަތްވަނީ ތިޔަބޭފުޅުންނަށްވެސް ކަމަށް ރައީސް ފަޚުރުލް މޯލްޑިވްސް ކައުންޓަރޕާރޓް ގާތު ވިދާޅުވެއްޖެ"
   },
   {
+   "title": "Maldives President receives honorary Doctor of Laws degree from DU",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yNUsyVnF0RlVuSGhkSC1HRlpWYVpVVmd4MWJRWU4wbU0xZWQteTFIeTRZTGZic1dSZ2FqNG5NbTlHZXdsNXFwSVFvc1I3VkVncHJfcVU3QlFTNXc?oc=5",
+   "source": "https://www.businesstimes-bd.com/",
+   "country": "Courses",
+   "category": "Education",
+   "summary": "",
+   "image": null,
+   "published": "2026-12-15T07:08:53+00:00",
+   "title_dv": "މޯލްޑިވްސް ރައީސުލްޖުމްހޫރިއްޔާއަށް ޑީޔޫއިން ޝަރަފުވެރި ޑޮކްޓަރ އޮފް ލޯސްގެ ޑިގްރީ ލިބިއްޖެއެވެ"
+  },
+  {
    "title": "Let kindness take root",
    "link": "https://mnu.edu.mv/let-kindness-take-root/",
    "source": "Maldives National University",
@@ -4901,7 +5065,8 @@
    "category": "Education",
    "summary": "",
    "image": null,
-   "published": "2026-12-14T10:06:19+00:00"
+   "published": "2026-12-14T10:06:19+00:00",
+   "title_dv": "ބަންގްލަދޭޝް، މޯލްޑިވްސް އިން އެއްބާރުލުން ފުޅާކުރުމަށް 11 އެމްއޯޔޫ ބަދަލުކޮށްފި އެވެ"
   },
   {
    "title": "Bangladesh-Maldives education cooperation agreement signed",
@@ -4990,17 +5155,6 @@
    "image": null,
    "published": "2026-12-13T06:21:16+00:00",
    "title_dv": "މަޖުބޫދޫދީން ދަނާލް – 2027 ގެ ޓާމް 1 (އަލަށް ކިޔަވާ ދަރިވަރުންނަށް އެކަނި) އެޕްލިކޭޝަން ހުޅުވާލައިފި"
-  },
-  {
-   "title": "First Manta Ray Nursery in the Maldives Confirmed",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOemI2SGo5a1czT283VnlrS3puZkpXaHVRVENwOXFFcU1kcjNxUk8tX3d5UDRzRlJXMjVodjd3Z3dlQWxvSm9BR2RsZmJCeWRWTFVKT08wZFVFMkZsZHhEMi1JeVJEanFXVUtkYTFZMEo3RkNJSHpOYU1QaVVGN0xlNVdSYjM2NEJfT2Q5RA?oc=5",
-   "source": "Denkstrom",
-   "country": "Courses",
-   "category": "Education",
-   "summary": "",
-   "image": null,
-   "published": "2026-12-12T08:00:00+00:00",
-   "title_dv": "މޯލްޑިވްސްގައި ފުރަތަމަ މަންޓާ ރޭ ނާސަރީ ކޮންފަރމް ވެއްޖެއެވެ"
   }
  ]
 }
