@@ -13,8 +13,16 @@
   const SPRING_SOFT = "cubic-bezier(.22,1.12,.36,1)";
   const PANEL_SEL = [
     "header",
+    ".nav-cluster",
     ".countries-shell",
     ".ticker-wrap",
+    "#hero",
+    "#overview",
+    "#sourcesStrip",
+    "#dash",
+    "#showcase",
+    "#feedSplit",
+    "#pager",
     "#list",
     "footer",
     "#dock",
