@@ -64,7 +64,7 @@
     if (nav) {
       nav.classList.add("has-tab-pill");
       const active = nav.querySelector("button[aria-pressed='true']");
-      placePill(nav, null);
+      placePill(nav, active);
     }
     updateCountriesFade();
     const dock = document.getElementById("dock");
