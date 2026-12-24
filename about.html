@@ -1,11 +1,13 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <script>try{if(localStorage.theme!="dark")document.documentElement.dataset.theme="light";if(+localStorage.fontScale)document.documentElement.style.setProperty("--scale",localStorage.fontScale)}catch(e){document.documentElement.dataset.theme="light"}</script><script src="brand.js"></script><script src="i18n.js"></script>
 <title>Dawnline – About</title><link rel="icon" href="dawnline-favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="favicon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="Dawnline"><meta property="og:description" content="Dawnline — Maldives local news plus world, tech, science, courses and announcements, updated every 30 minutes. Made by Fathimath Malaak Jaufar."><meta property="og:image" content="https://reseachrandomv.github.io/raajje-digest/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="About Dawnline — Maldives local news plus world, tech, science, courses and announcements, updated every 30 minutes. Made by Fathimath Malaak Jaufar.">
+<link rel="canonical" href="https://reseachrandomv.github.io/raajje-digest/about.html">
+<meta property="og:title" content="Dawnline"><meta property="og:description" content="Dawnline — Maldives local news plus world, tech, science, courses and announcements, updated every 30 minutes. Made by Fathimath Malaak Jaufar."><meta property="og:image" content="https://reseachrandomv.github.io/raajje-digest/og.png"><meta property="og:url" content="https://reseachrandomv.github.io/raajje-digest/about.html"><meta name="twitter:card" content="summary_large_image">
 
 <link rel="preload" href="fonts/Faruma.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/plus-jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script>try{var _r=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;var _f=new URLSearchParams(location.search).get("intro")==="1";if(_f||(!_r&&!sessionStorage.dawnlineIntro)){document.documentElement.dataset.intro="pending";if(!_f)sessionStorage.dawnlineIntro="1";setTimeout(function(){if(document.documentElement.dataset.intro==="pending")delete document.documentElement.dataset.intro},2500)}}catch(e){}</script><style>html{background:#07080D}html[data-theme=light]{background:#DDE4F2}html[data-intro=pending]:before{content:"";position:fixed;inset:0;z-index:3990;background:#07080D;pointer-events:none}html[data-theme=light][data-intro=pending]:before{background:#DDE4F2}</style>
+<script>try{var _r=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;var _f=new URLSearchParams(location.search).get("intro")==="1";if(_f||(!_r&&!sessionStorage.dawnlineIntro)){document.documentElement.dataset.intro="pending";if(!_f)sessionStorage.dawnlineIntro="1";setTimeout(function(){if(document.documentElement.dataset.intro==="pending")delete document.documentElement.dataset.intro},2500)}}catch(e){}</script><style>html{background:#1b1e26}html[data-theme=light]{background:#e6e8ec}html[data-intro=pending]:before{content:"";position:fixed;inset:0;z-index:3990;background:#1b1e26;pointer-events:none}html[data-theme=light][data-intro=pending]:before{background:#e6e8ec}</style>
 <link rel="stylesheet" href="styles.css"><script src="intro.js" defer></script></head><body class="about">
 <div class="ambient-bg" aria-hidden="true">
   <div class="jelly jelly-1"></div>
@@ -62,7 +64,6 @@
             <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
           </filter>
         </defs>
-        <circle cx="32" cy="28.2" r="13.4" fill="var(--logo-glow)" opacity=".55" filter="url(#logo-glow)"/>
         <circle cx="32" cy="28.2" r="12" fill="url(#logo-sun)"/>
         <circle cx="32" cy="28.2" r="12" fill="none" stroke="url(#logo-rim)" stroke-width="1.2"/>
         <ellipse cx="27.4" cy="23.4" rx="3.8" ry="2.3" fill="var(--logo-sheen)" opacity=".78"/>
@@ -99,7 +100,7 @@
   </div>
   <h2 data-t="feat"></h2>
   <div class="grid" id="grid"></div>
-  <div class="contact"><strong data-t="contactH"></strong><br>WhatsApp <a href="https://wa.me/9609424572" rel="noopener" dir="ltr">+960 9424572</a> · <span data-t="email"></span> <a href="mailto:malaak.office@gmail.com">malaak.office@gmail.com</a></div>
+  <div class="contact"><strong data-t="contactH"></strong><br>WhatsApp <a href="https://wa.me/9609424572" rel="noopener noreferrer" dir="ltr">+960 9424572</a> · <span data-t="email"></span> <a href="mailto:malaak.office@gmail.com">malaak.office@gmail.com</a></div>
 </main>
 <script>
 Object.assign(STR.en,{read:"Explore the news",skip:"Go to the news",feat:"What you'll find inside",contactH:"Say hello",
@@ -132,4 +133,4 @@ const go=e=>{safeSet('introSeen','1');location.href='index.html'};
 $('go').onclick=e=>{e.preventDefault();go()};
 $('go2').onclick=go;
 draw();
-</script><script src="dock.js"></script><script src="glass.js"></script></body></html>
+</script><script src="dock.js" defer></script><script src="glass.js" defer></script></body></html>
